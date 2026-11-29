@@ -1,22 +1,22 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "attempts": 1,
   "rejected": [],
   "status": "pending",
   "current_candidate": {
-    "topic": "Bottled water safety and bacterial contamination",
-    "category": "health_lifestyle",
-    "why_relevant": "The recent news highlights a major crackdown on bottled water after bacterial samples were found in popular brands, making everyone double-check their drinking water.\nTemplate: Drake Hotline Bling\nSource: https://news.google.com/rss/articles/CBMisgFBVV95cUxPVVo0MmV3VWE5bkFxdlExTW5Qa1VRUm4tcHZnbmJKbmNwSjJiNjVuRFlwbHZqcFJYR2pHekJKdFptbDJlekZ0Z0VSRTV3bm5ydUNNNmdLMU5sZkFMLU95SVpnNW9MaXNPNllyZFJleUFWcHEteFZGczZzNHdBY1o3bERlTVp6a3lvd0E1RjFZNXNmRVFpdVVkNVR3MVpJa1dsVW0zcGVTM1I5UmRBVU5icmdB?oc=5",
+    "topic": "Playing Wordle daily and struggling with the puzzle",
+    "category": "lifestyle",
+    "why_relevant": "Reflects the daily routine of solving Wordle puzzles and the struggle when hints and answers drop every morning.\nTemplate: Drake Hotline Bling\nSource: https://news.google.com/rss/articles/CBMigwFBVV95cUxPM2x2LU5Da0VFbTc0eGlrbEZILVRjSE11dXdwV2dDTElyVU9DTTk4c2FVMy0yWXRHaGViNy1NOXBhVV9YNjRuRy11UVVES3ljXzJEU1YwQjhQanZ5WnRMMlctVVFyOENVMk5odkVVMTNhc2gyaHp4N3g5VHB2aHJ1OXpPaw?oc=5",
     "template_id": "181913649",
     "panel_text": [
-      "Drinking normal tap water at home",
-      "Buying branded bottled water after reading the news"
+      "Doing daily chores on time",
+      "Struggling to solve morning Wordle puzzle"
     ],
-    "caption": "Pani ki purity check karte karte khud ki sanity test ho rahi hai! Stay safe out there.",
-    "source_id": "news_2",
+    "caption": "When morning Wordle puzzle ruins your entire confidence: 'Ab toh dictionary kholni padegi!'",
+    "source_id": "news_17",
     "safety_score": 10,
     "relatability_score": 9,
-    "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVVo0MmV3VWE5bkFxdlExTW5Qa1VRUm4tcHZnbmJKbmNwSjJiNjVuRFlwbHZqcFJYR2pHekJKdFptbDJlekZ0Z0VSRTV3bm5ydUNNNmdLMU5sZkFMLU95SVpnNW9MaXNPNllyZFJleUFWcHEteFZGczZzNHdBY1o3bERlTVp6a3lvd0E1RjFZNXNmRVFpdVVkNVR3MVpJa1dsVW0zcGVTM1I5UmRBVU5icmdB?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM2x2LU5Da0VFbTc0eGlrbEZILVRjSE11dXdwV2dDTElyVU9DTTk4c2FVMy0yWXRHaGViNy1NOXBhVV9YNjRuRy11UVVES3ljXzJEU1YwQjhQanZ5WnRMMlctVVFyOENVMk5odkVVMTNhc2gyaHp4N3g5VHB2aHJ1OXpPaw?oc=5",
     "template": {
       "id": "181913649",
       "name": "Drake Hotline Bling",
@@ -24,13 +24,13 @@
       "panels": 2,
       "source": "Imgflip popularity feed; not verified India trends"
     },
-    "template_fetched_at": "2026-11-28T12:10:28.140053+00:00",
-    "id": "meme_20261128_1",
-    "date": "2026-11-28",
+    "template_fetched_at": "2026-11-29T12:23:47.311734+00:00",
+    "id": "meme_20261129_1",
+    "date": "2026-11-29",
     "attempt": 1,
-    "image_path": "generated/meme_20261128_1.jpg",
-    "public_image_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261128_1.jpg",
-    "telegram_message_id": 33
+    "image_path": "generated/meme_20261129_1.jpg",
+    "public_image_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261129_1.jpg",
+    "telegram_message_id": 34
   },
   "approved_candidate": null
 }
