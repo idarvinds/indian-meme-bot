@@ -1,22 +1,22 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "attempts": 1,
   "rejected": [],
   "status": "pending",
   "current_candidate": {
-    "topic": "Playing Wordle daily and struggling with the puzzle",
-    "category": "lifestyle",
-    "why_relevant": "Reflects the daily routine of solving Wordle puzzles and the struggle when hints and answers drop every morning.\nTemplate: Drake Hotline Bling\nSource: https://news.google.com/rss/articles/CBMigwFBVV95cUxPM2x2LU5Da0VFbTc0eGlrbEZILVRjSE11dXdwV2dDTElyVU9DTTk4c2FVMy0yWXRHaGViNy1NOXBhVV9YNjRuRy11UVVES3ljXzJEU1YwQjhQanZ5WnRMMlctVVFyOENVMk5odkVVMTNhc2gyaHp4N3g5VHB2aHJ1OXpPaw?oc=5",
+    "topic": "Stock market rally led by IT and banking stocks",
+    "category": "finance_markets",
+    "why_relevant": "Reflects the market surge headline where Sensex rallied massively, making every investor feel like a temporary stock market guru.\nTemplate: Drake Hotline Bling\nSource: https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ3VHdWo2S0NnYmd2VjEzTXFxX0NyMTNwdjZkeUw2RzBEYWVrel9VSTM0eXJ1bmVPSHcwNk00ZF81MURFdV83MzMxYzJQMjdqRVljQXBycGd3WUZESGktYnRPRXFSaVZGZDFiNUxNbmlta2NwVHBsME9feFJXZXQ1TDVCNTgtQ2dVb2tvYVZzVTJ5VlJvblFFZmw5YndpVG44YWxPNmRJZ3VnYmdtX3VTdWdGUllUb3liSlNhUF8tMllFdWZGa0dv0gHOAUFVX3lxTE9taEExYURBZVp5TW1MSXVuZTJRY01fcVNWWnNTX01qLVNzWVFhYzJ5cDBjRzNlQmlSS1BlTEtXT050WklqMDFObjNBSWdfREhUNXZJMmhWOG0xN0dTUlF0azFrV05DbjF0X0pGWUJaOC1YWGhacVRIRklIejEyN2xnTDJsUWpZOFpNd2NyREZjMHVmdEdZbThaY0lhZ01jbjZHRVFfR0RSbFQzS01UUGRLWWx2Sk80WHQwX2RJd0VlM2lVLWxxUUZvbG9qa1hR?oc=5",
     "template_id": "181913649",
     "panel_text": [
-      "Doing daily chores on time",
-      "Struggling to solve morning Wordle puzzle"
+      "Checking portfolio after green arrows everywhere",
+      "Giving free stock market gyaan to everyone"
     ],
-    "caption": "When morning Wordle puzzle ruins your entire confidence: 'Ab toh dictionary kholni padegi!'",
-    "source_id": "news_17",
+    "caption": "Market green hote hi sab Warren Buffett ban jaate hain! 📈💸 #StockMarket #Relatable",
+    "source_id": "news_16",
     "safety_score": 10,
     "relatability_score": 9,
-    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM2x2LU5Da0VFbTc0eGlrbEZILVRjSE11dXdwV2dDTElyVU9DTTk4c2FVMy0yWXRHaGViNy1NOXBhVV9YNjRuRy11UVVES3ljXzJEU1YwQjhQanZ5WnRMMlctVVFyOENVMk5odkVVMTNhc2gyaHp4N3g5VHB2aHJ1OXpPaw?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ3VHdWo2S0NnYmd2VjEzTXFxX0NyMTNwdjZkeUw2RzBEYWVrel9VSTM0eXJ1bmVPSHcwNk00ZF81MURFdV83MzMxYzJQMjdqRVljQXBycGd3WUZESGktYnRPRXFSaVZGZDFiNUxNbmlta2NwVHBsME9feFJXZXQ1TDVCNTgtQ2dVb2tvYVZzVTJ5VlJvblFFZmw5YndpVG44YWxPNmRJZ3VnYmdtX3VTdWdGUllUb3liSlNhUF8tMllFdWZGa0dv0gHOAUFVX3lxTE9taEExYURBZVp5TW1MSXVuZTJRY01fcVNWWnNTX01qLVNzWVFhYzJ5cDBjRzNlQmlSS1BlTEtXT050WklqMDFObjNBSWdfREhUNXZJMmhWOG0xN0dTUlF0azFrV05DbjF0X0pGWUJaOC1YWGhacVRIRklIejEyN2xnTDJsUWpZOFpNd2NyREZjMHVmdEdZbThaY0lhZ01jbjZHRVFfR0RSbFQzS01UUGRLWWx2Sk80WHQwX2RJd0VlM2lVLWxxUUZvbG9qa1hR?oc=5",
     "template": {
       "id": "181913649",
       "name": "Drake Hotline Bling",
@@ -24,13 +24,13 @@
       "panels": 2,
       "source": "Imgflip popularity feed; not verified India trends"
     },
-    "template_fetched_at": "2026-11-29T12:23:47.311734+00:00",
-    "id": "meme_20261129_1",
-    "date": "2026-11-29",
+    "template_fetched_at": "2026-11-30T14:13:52.322002+00:00",
+    "id": "meme_20261130_1",
+    "date": "2026-11-30",
     "attempt": 1,
-    "image_path": "generated/meme_20261129_1.jpg",
-    "public_image_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261129_1.jpg",
-    "telegram_message_id": 34
+    "image_path": "generated/meme_20261130_1.jpg",
+    "public_image_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261130_1.jpg",
+    "telegram_message_id": 35
   },
   "approved_candidate": null
 }
