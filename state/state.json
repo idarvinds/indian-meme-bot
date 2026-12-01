@@ -1,22 +1,22 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "attempts": 1,
   "rejected": [],
   "status": "pending",
   "current_candidate": {
-    "topic": "Stock market rally led by IT and banking stocks",
-    "category": "finance_markets",
-    "why_relevant": "Reflects the market surge headline where Sensex rallied massively, making every investor feel like a temporary stock market guru.\nTemplate: Drake Hotline Bling\nSource: https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ3VHdWo2S0NnYmd2VjEzTXFxX0NyMTNwdjZkeUw2RzBEYWVrel9VSTM0eXJ1bmVPSHcwNk00ZF81MURFdV83MzMxYzJQMjdqRVljQXBycGd3WUZESGktYnRPRXFSaVZGZDFiNUxNbmlta2NwVHBsME9feFJXZXQ1TDVCNTgtQ2dVb2tvYVZzVTJ5VlJvblFFZmw5YndpVG44YWxPNmRJZ3VnYmdtX3VTdWdGUllUb3liSlNhUF8tMllFdWZGa0dv0gHOAUFVX3lxTE9taEExYURBZVp5TW1MSXVuZTJRY01fcVNWWnNTX01qLVNzWVFhYzJ5cDBjRzNlQmlSS1BlTEtXT050WklqMDFObjNBSWdfREhUNXZJMmhWOG0xN0dTUlF0azFrV05DbjF0X0pGWUJaOC1YWGhacVRIRklIejEyN2xnTDJsUWpZOFpNd2NyREZjMHVmdEdZbThaY0lhZ01jbjZHRVFfR0RSbFQzS01UUGRLWWx2Sk80WHQwX2RJd0VlM2lVLWxxUUZvbG9qa1hR?oc=5",
+    "topic": "Google untangling search history from AI training",
+    "category": "tech_startup",
+    "why_relevant": "Reflects the recent news headline about Google separating personal search history from AI training due to user privacy backlash.\nTemplate: Drake Hotline Bling\nSource: https://news.google.com/rss/articles/CBMidkFVX3lxTFB2eUVEUWpUZmE5b0ZjV1FhZ1F2Y1ZqQnhNbmVYY090OWpkWHkxZGJwam1mX0JpaWk1aks0MHYtV3NDQWx1N21aTE1zSkRvU0VXanA1U0pOa29yaWd0RXBVSnpMTVRxVmlpMkZsdnJYb2JmZ2RhS2c?oc=5",
     "template_id": "181913649",
     "panel_text": [
-      "Checking portfolio after green arrows everywhere",
-      "Giving free stock market gyaan to everyone"
+      "Google using search history for AI training without asking",
+      "Google untangling search history after privacy backlash"
     ],
-    "caption": "Market green hote hi sab Warren Buffett ban jaate hain! 📈💸 #StockMarket #Relatable",
-    "source_id": "news_16",
+    "caption": "Incognito mode finally feels safe again, or so we hope! 🕵️‍♂️",
+    "source_id": "news_18",
     "safety_score": 10,
     "relatability_score": 9,
-    "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ3VHdWo2S0NnYmd2VjEzTXFxX0NyMTNwdjZkeUw2RzBEYWVrel9VSTM0eXJ1bmVPSHcwNk00ZF81MURFdV83MzMxYzJQMjdqRVljQXBycGd3WUZESGktYnRPRXFSaVZGZDFiNUxNbmlta2NwVHBsME9feFJXZXQ1TDVCNTgtQ2dVb2tvYVZzVTJ5VlJvblFFZmw5YndpVG44YWxPNmRJZ3VnYmdtX3VTdWdGUllUb3liSlNhUF8tMllFdWZGa0dv0gHOAUFVX3lxTE9taEExYURBZVp5TW1MSXVuZTJRY01fcVNWWnNTX01qLVNzWVFhYzJ5cDBjRzNlQmlSS1BlTEtXT050WklqMDFObjNBSWdfREhUNXZJMmhWOG0xN0dTUlF0azFrV05DbjF0X0pGWUJaOC1YWGhacVRIRklIejEyN2xnTDJsUWpZOFpNd2NyREZjMHVmdEdZbThaY0lhZ01jbjZHRVFfR0RSbFQzS01UUGRLWWx2Sk80WHQwX2RJd0VlM2lVLWxxUUZvbG9qa1hR?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2eUVEUWpUZmE5b0ZjV1FhZ1F2Y1ZqQnhNbmVYY090OWpkWHkxZGJwam1mX0JpaWk1aks0MHYtV3NDQWx1N21aTE1zSkRvU0VXanA1U0pOa29yaWd0RXBVSnpMTVRxVmlpMkZsdnJYb2JmZ2RhS2c?oc=5",
     "template": {
       "id": "181913649",
       "name": "Drake Hotline Bling",
@@ -24,13 +24,13 @@
       "panels": 2,
       "source": "Imgflip popularity feed; not verified India trends"
     },
-    "template_fetched_at": "2026-11-30T14:13:52.322002+00:00",
-    "id": "meme_20261130_1",
-    "date": "2026-11-30",
+    "template_fetched_at": "2026-12-01T21:49:14.214920+00:00",
+    "id": "meme_20261202_1",
+    "date": "2026-12-02",
     "attempt": 1,
-    "image_path": "generated/meme_20261130_1.jpg",
-    "public_image_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261130_1.jpg",
-    "telegram_message_id": 35
+    "image_path": "generated/meme_20261202_1.jpg",
+    "public_image_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261202_1.jpg",
+    "telegram_message_id": 36
   },
   "approved_candidate": null
 }
