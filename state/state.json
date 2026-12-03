@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "attempts": 1,
   "rejected": [],
   "status": "pending",
   "current_candidate": {
-    "topic": "Google untangling search history from AI training",
-    "category": "tech_startup",
-    "why_relevant": "Reflects the recent news headline about Google separating personal search history from AI training due to user privacy backlash.\nTemplate: Drake Hotline Bling\nSource: https://news.google.com/rss/articles/CBMidkFVX3lxTFB2eUVEUWpUZmE5b0ZjV1FhZ1F2Y1ZqQnhNbmVYY090OWpkWHkxZGJwam1mX0JpaWk1aks0MHYtV3NDQWx1N21aTE1zSkRvU0VXanA1U0pOa29yaWd0RXBVSnpMTVRxVmlpMkZsdnJYb2JmZ2RhS2c?oc=5",
+    "topic": "Indian womens cricket team winning historic gold at Asian Games",
+    "category": "sports_popculture",
+    "why_relevant": "The Indian womens cricket team won a historic first gold medal at the Asian Games, sparking massive pride and celebration across cricket fans.\nTemplate: Drake Hotline Bling\nSource: https://news.google.com/rss/articles/CBMixwFBVV95cUxPbXc4Z3B2OXhlUVRLVnQwc2VRbnp3MXhxWG1YNy1yTi1mWk1yNG11MWRyNVNPSlVuQjdEQ0FCSXBEdW9vUm02ZENvaUZ6M3ZFT21OYkt4eTNaN3o1ZzRCOVJNMzNwMDFwWHRiRjFJTW5uSGJaUHpZR3VNNFhhTUE1bVF2QTZPVVNvLUJZMXUzajl4STRKMVpCMExsT0s3NkFIMThFeHBnQlhMSkNlY2o3QXlzVDU4VC1UbVItaHpRY1hHU0pqN2p3?oc=5",
     "template_id": "181913649",
     "panel_text": [
-      "Google using search history for AI training without asking",
-      "Google untangling search history after privacy backlash"
+      "Normal cricket matches",
+      "Indian womens team winning historic gold at Asian Games!"
     ],
-    "caption": "Incognito mode finally feels safe again, or so we hope! 🕵️‍♂️",
-    "source_id": "news_18",
+    "caption": "History created! Absolute proud moment for Indian cricket. Chak de India! 🇮🇳",
+    "source_id": "news_1",
     "safety_score": 10,
     "relatability_score": 9,
-    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2eUVEUWpUZmE5b0ZjV1FhZ1F2Y1ZqQnhNbmVYY090OWpkWHkxZGJwam1mX0JpaWk1aks0MHYtV3NDQWx1N21aTE1zSkRvU0VXanA1U0pOa29yaWd0RXBVSnpMTVRxVmlpMkZsdnJYb2JmZ2RhS2c?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbXc4Z3B2OXhlUVRLVnQwc2VRbnp3MXhxWG1YNy1yTi1mWk1yNG11MWRyNVNPSlVuQjdEQ0FCSXBEdW9vUm02ZENvaUZ6M3ZFT21OYkt4eTNaN3o1ZzRCOVJNMzNwMDFwWHRiRjFJTW5uSGJaUHpZR3VNNFhhTUE1bVF2QTZPVVNvLUJZMXUzajl4STRKMVpCMExsT0s3NkFIMThFeHBnQlhMSkNlY2o3QXlzVDU4VC1UbVItaHpRY1hHU0pqN2p3?oc=5",
     "template": {
       "id": "181913649",
       "name": "Drake Hotline Bling",
@@ -24,13 +24,13 @@
       "panels": 2,
       "source": "Imgflip popularity feed; not verified India trends"
     },
-    "template_fetched_at": "2026-12-01T21:49:14.214920+00:00",
-    "id": "meme_20261202_1",
-    "date": "2026-12-02",
+    "template_fetched_at": "2026-12-03T02:56:02.227255+00:00",
+    "id": "meme_20261203_1",
+    "date": "2026-12-03",
     "attempt": 1,
-    "image_path": "generated/meme_20261202_1.jpg",
-    "public_image_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261202_1.jpg",
-    "telegram_message_id": 36
+    "image_path": "generated/meme_20261203_1.jpg",
+    "public_image_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261203_1.jpg",
+    "telegram_message_id": 37
   },
   "approved_candidate": null
 }
