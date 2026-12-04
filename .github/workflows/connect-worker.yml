@@ -34,7 +34,7 @@ jobs:
           TELEGRAM_MODERATOR_USER_ID: ${{ secrets.TELEGRAM_MODERATOR_USER_ID }}
         run: |
           python3 - <<'PY'
-          import hashlib, json, os, sys, urllib.request
+          import hashlib, json, os, sys, urllib.error, urllib.request
           def fail(msg):
               print('::error::' + msg); sys.exit(1)
           for name in ('GH_DISPATCH_TOKEN', 'TELEGRAM_BOT_TOKEN', 'TELEGRAM_MODERATOR_USER_ID'):
@@ -42,8 +42,12 @@ jobs:
                   fail('Add repository secret ' + name)
           url = (os.environ.get('WORKER_URL_INPUT') or json.load(open('config/worker.json'))['url']).rstrip('/')
           def call(req):
-              with urllib.request.urlopen(req, timeout=30) as r:
-                  return json.load(r)
+              req.add_header('User-Agent', 'indian-meme-bot-connect')
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as r:
+                      return json.load(r)
+              except urllib.error.HTTPError as error:
+                  fail(req.full_url.split('?')[0].replace(os.environ['TELEGRAM_BOT_TOKEN'], '***') + ' answered HTTP ' + str(error.code) + ': ' + error.read().decode(errors='replace')[:300])
           oidc = call(urllib.request.Request(os.environ['ACTIONS_ID_TOKEN_REQUEST_URL'] + '&audience=indian-meme-bot-worker',
                                              headers={'Authorization': 'Bearer ' + os.environ['ACTIONS_ID_TOKEN_REQUEST_TOKEN']}))['value']
           body = json.dumps({'telegram_bot_token': os.environ['TELEGRAM_BOT_TOKEN'], 'telegram_moderator_user_id': os.environ['TELEGRAM_MODERATOR_USER_ID'],

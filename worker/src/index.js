@@ -39,23 +39,41 @@ function b64url(segment) {
   return Uint8Array.from(atob(s + '='.repeat((4 - (s.length % 4)) % 4)), (c) => c.charCodeAt(0));
 }
 
-export async function verifyGithubOidc(jwt, repo, fetchImpl = fetch, now = Date.now() / 1000) {
+// Returns the verified claims, or throws an Error whose message says why (no secrets in it).
+export async function checkGithubOidc(jwt, repo, fetchImpl = fetch, now = Date.now() / 1000) {
   const parts = String(jwt || '').split('.');
-  if (parts.length !== 3) return null;
+  if (parts.length !== 3) throw new Error('not a JWT');
   const [h, p, s] = parts;
   const header = JSON.parse(new TextDecoder().decode(b64url(h)));
   const claims = JSON.parse(new TextDecoder().decode(b64url(p)));
-  if (header.alg !== 'RS256') return null;
-  const jwks = await (await fetchImpl(`${OIDC_ISSUER}/.well-known/jwks`)).json();
+  if (header.alg !== 'RS256') throw new Error('unexpected alg');
+  const response = await fetchImpl(`${OIDC_ISSUER}/.well-known/jwks`, { headers: { 'user-agent': 'indian-meme-bot-worker', accept: 'application/json' } });
+  if (!response.ok) throw new Error(`jwks fetch HTTP ${response.status}`);
+  const jwks = await response.json();
   const jwk = (jwks.keys || []).find((k) => k.kid === header.kid);
-  if (!jwk) return null;
+  if (!jwk) throw new Error('signing key not found');
   const key = await crypto.subtle.importKey('jwk', { kty: jwk.kty, n: jwk.n, e: jwk.e, alg: 'RS256', ext: true },
     { name: 'RSASSA-PKCS1-v1_5', hash: 'SHA-256' }, false, ['verify']);
-  const valid = await crypto.subtle.verify('RSASSA-PKCS1-v1_5', key, b64url(s), new TextEncoder().encode(`${h}.${p}`));
-  const ok = valid && claims.iss === OIDC_ISSUER && claims.aud === OIDC_AUDIENCE && claims.repository === repo
-    && claims.ref === 'refs/heads/main' && claims.exp > now && (claims.nbf || 0) <= now + 60
-    && String(claims.workflow_ref || '').includes('/.github/workflows/connect-worker.yml@');
-  return ok ? claims : null;
+  if (!(await crypto.subtle.verify('RSASSA-PKCS1-v1_5', key, b64url(s), new TextEncoder().encode(`${h}.${p}`)))) throw new Error('bad signature');
+  const checks = {
+    issuer: claims.iss === OIDC_ISSUER,
+    audience: claims.aud === OIDC_AUDIENCE,
+    repository: claims.repository === repo,
+    branch: claims.ref === 'refs/heads/main',
+    expiry: claims.exp > now && (claims.nbf || 0) <= now + 60,
+    workflow: String(claims.workflow_ref || '').includes('/.github/workflows/connect-worker.yml@'),
+  };
+  const failed = Object.keys(checks).filter((k) => !checks[k]);
+  if (failed.length) throw new Error(`claim mismatch: ${failed.join(', ')}`);
+  return claims;
+}
+
+export async function verifyGithubOidc(jwt, repo, fetchImpl = fetch, now = Date.now() / 1000) {
+  try {
+    return await checkGithubOidc(jwt, repo, fetchImpl, now);
+  } catch {
+    return null;
+  }
 }
 
 async function telegram(cfg, method, body) {
@@ -120,8 +138,12 @@ async function handleTelegram(request, env, ctx, cfg) {
 
 async function handleSetup(request, env) {
   const token = (request.headers.get('authorization') || '').replace(/^Bearer\s+/i, '');
-  const claims = await verifyGithubOidc(token, env.GITHUB_REPO).catch(() => null);
-  if (!claims) return new Response('forbidden', { status: 403 });
+  let claims;
+  try {
+    claims = await checkGithubOidc(token, env.GITHUB_REPO);
+  } catch (error) {
+    return new Response(`forbidden: ${error.message}`, { status: 403 });
+  }
   const body = await request.json();
   const cfg = {
     TELEGRAM_BOT_TOKEN: String(body.telegram_bot_token || ''),
