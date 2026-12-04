@@ -10,7 +10,7 @@ crons = ["*/10 * * * *"]
 # Stores button taps until the GitHub run picks them up. The deploy workflow fills in the id.
 [[kv_namespaces]]
 binding = "INBOX"
-id = "__KV_ID__"
+id = "865b2151647d413397bca7cbeaff3cca"
 
 [vars]
 GITHUB_REPO = "idarvinds/indian-meme-bot"
