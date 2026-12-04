@@ -1,5 +1,4 @@
 """Bounded retries for templates that cannot fit a full-width layout."""
-import json
 from src.full_width_layout import layout_plan
 
 MAX_TEMPLATE_ATTEMPTS = 3
@@ -27,12 +26,8 @@ def select_fitting_concept(build, load_picture, rejected):
         return idea
     raise RuntimeError('No fitting template after three selections; no candidate was delivered or published. Retry generation later.')
 
-def concept(signals, rejected, request):
+def concept(signals, rejected, request, recent=None):
     from src.visual_memes import concept as original_concept, picture
     def build(history, excluded):
-        def constrained_request(prompt):
-            if excluded:
-                prompt += '\nLAYOUT CONSTRAINT: These template IDs were too tall and MUST NOT be selected again: ' + json.dumps(excluded) + '. Choose a different supplied template and rewrite its panel captions to fit.'
-            return request(prompt)
-        return original_concept(signals, history, constrained_request)
+        return original_concept(signals, history, request, recent=recent, exclude=excluded)
     return select_fitting_concept(build, picture, rejected)

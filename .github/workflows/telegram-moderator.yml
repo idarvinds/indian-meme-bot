@@ -1,10 +1,15 @@
 name: Telegram moderation and Instagram publishing
+# One run = generate today's meme if due, then listen to Telegram buttons live for
+# ~25 minutes (Reject -> a new meme arrives within a minute or two). While a decision
+# is still pending, the run re-dispatches itself so someone is always listening;
+# GitHub's own cron is too unreliable for this (it was firing only 2-4 times a day).
 on:
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '*/30 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: meme-pipeline
   cancel-in-progress: false
@@ -13,7 +18,7 @@ env:
 jobs:
   moderate:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
@@ -22,25 +27,61 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
-      - name: Handle Telegram decisions and approved publishing
+      - name: Generate if due and react to Telegram decisions live
+        id: listen
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_MODERATOR_USER_ID: ${{ secrets.TELEGRAM_MODERATOR_USER_ID }}
-          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
-          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
-          INSTAGRAM_PUBLISH_ENABLED: ${{ vars.INSTAGRAM_PUBLISH_ENABLED }}
           PUBLIC_BASE_URL: https://idarvinds.github.io/indian-meme-bot
-        run: python -m src.moderation
-      - name: Save moderation state even after errors
+          LISTEN_SECONDS: '1500'
+        run: python -m src.moderation run
+      - name: Save state and images
         if: always()
         run: |
           mkdir -p generated state
           git config user.name 'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add generated state
+          git add -A generated state
           if ! git diff --cached --quiet; then
-            git commit -m 'Save Telegram moderation state'
-            git push origin HEAD:main
+            git commit -m 'Save meme pipeline state'
+            for i in 1 2 3; do
+              git push origin HEAD:main && break
+              git pull --rebase -X theirs origin main || true
+              sleep 3
+            done
+          fi
+      - name: Publish approved meme to Instagram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          INSTAGRAM_PUBLISH_ENABLED: ${{ vars.INSTAGRAM_PUBLISH_ENABLED }}
+          PUBLIC_BASE_URL: https://idarvinds.github.io/indian-meme-bot
+        run: python -m src.moderation publish
+      - name: Save state after publishing
+        if: always()
+        run: |
+          mkdir -p generated state
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add -A generated state
+          if ! git diff --cached --quiet; then
+            git commit -m 'Save meme pipeline state'
+            for i in 1 2 3; do
+              git push origin HEAD:main && break
+              git pull --rebase -X theirs origin main || true
+              sleep 3
+            done
+          fi
+      - name: Keep listening while a decision is pending
+        if: steps.listen.outcome == 'success' && !cancelled()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if python -m src.moderation should-continue; then
+            gh workflow run telegram-moderator.yml --ref main -R "$GITHUB_REPOSITORY"
+            echo 'Decision still pending; next listener dispatched'
           fi

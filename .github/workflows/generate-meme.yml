@@ -1,42 +1,19 @@
 name: Generate daily meme candidate
+# Kicks the moderation workflow at 9:00 IST. That workflow generates the day's meme
+# and stays online for Approve / Reject clicks (keeps everything in one queue, so
+# runs never cancel each other or race on state.json).
 on:
   schedule:
     - cron: '30 3 * * *'
   workflow_dispatch:
 permissions:
-  contents: write
-concurrency:
-  group: meme-pipeline
-  cancel-in-progress: false
-env:
-  GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+  actions: write
 jobs:
-  generate:
+  kick:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 2
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: pip install -r requirements.txt
-      - name: Generate and send meme candidate
+      - name: Start the generate-and-listen run
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          PUBLIC_BASE_URL: https://idarvinds.github.io/indian-meme-bot
-        run: python -m src.pipeline generate
-      - name: Save generated files and state
-        if: always()
-        run: |
-          mkdir -p generated state
-          git config user.name 'github-actions[bot]'
-          git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add generated state
-          if ! git diff --cached --quiet; then
-            git commit -m 'Save meme generation state'
-            git push origin HEAD:main
-          fi
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run telegram-moderator.yml --ref main -R "$GITHUB_REPOSITORY"

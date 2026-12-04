@@ -7,7 +7,7 @@ on:
       - '.github/workflows/deploy-images.yml'
       - 'generated/**'
   workflow_run:
-    workflows: ['Generate daily meme candidate', 'Telegram moderation and Instagram publishing']
+    workflows: ['Telegram moderation and Instagram publishing']
     types: [completed]
     branches: [main]
 permissions:

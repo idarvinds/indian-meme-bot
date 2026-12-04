@@ -1,10 +1,10 @@
 # Picture-template library
 
-The generator fetches up to 25 one/two-caption formats from Imgflip's free popularity feed on each candidate request, then asks Gemini for short panel text. Popularity is NOT proof of current Indian virality. No Imgflip account or paid image-generation API is used.
+Each candidate offers Gemini a weighted random shortlist of 8 templates from Imgflip's free popularity feed plus the curated desi templates in catalog.json (weighted 3x). Templates used in the last 12 candidates (`state/history.json`) and anything rejected today are skipped. Popularity is NOT proof of current Indian virality. No Imgflip account or paid image-generation API is used.
 
 ## Custom Indian templates
 
-Upload permitted blank JPEG/PNG images under templates/ and add entries to catalog.json:
+Add entries to catalog.json, either with an `image_url` on i.imgflip.com or a local file uploaded under templates/ (`path`):
 
 ```json
 [{
@@ -12,6 +12,7 @@ Upload permitted blank JPEG/PNG images under templates/ and add entries to catal
   "name": "My permitted two-panel reaction",
   "path": "templates/my-reaction.jpg",
   "panels": 2,
+  "usage": "When to use this format (helps Gemini pick it for the right joke)",
   "boxes": [[0.52, 0.04, 0.46, 0.42], [0.52, 0.54, 0.46, 0.42]],
   "source": "Record permission or license here"
 }]
@@ -26,5 +27,4 @@ Boxes are normalized x/y/width/height within the image. They must match its actu
 - Source URL must match a supplied headline published within 24 hours. This validates provenance, not the truth of every joke.
 - Digit-containing image text and captions are blocked to avoid unsupported numerical price/score claims.
 - No Google Drive sync is installed. Connected chat authorization does not automatically grant GitHub Actions Drive access.
-- Old pending memes are not reset. Reject an existing candidate and process moderation to generate a picture-based replacement.
-- Additional Change Template/Rewrite Joke controls are not installed in this version. Existing Approve/Reject stays unchanged.
+- The bundled desi templates are Imgflip user uploads of film stills; review them and their rights, and remove any you don't want.
