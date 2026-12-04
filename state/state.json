@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "attempts": 1,
   "rejected": [],
   "status": "pending",
   "current_candidate": {
-    "topic": "Indian womens cricket team winning historic gold at Asian Games",
-    "category": "sports_popculture",
-    "why_relevant": "The Indian womens cricket team won a historic first gold medal at the Asian Games, sparking massive pride and celebration across cricket fans.\nTemplate: Drake Hotline Bling\nSource: https://news.google.com/rss/articles/CBMixwFBVV95cUxPbXc4Z3B2OXhlUVRLVnQwc2VRbnp3MXhxWG1YNy1yTi1mWk1yNG11MWRyNVNPSlVuQjdEQ0FCSXBEdW9vUm02ZENvaUZ6M3ZFT21OYkt4eTNaN3o1ZzRCOVJNMzNwMDFwWHRiRjFJTW5uSGJaUHpZR3VNNFhhTUE1bVF2QTZPVVNvLUJZMXUzajl4STRKMVpCMExsT0s3NkFIMThFeHBnQlhMSkNlY2o3QXlzVDU4VC1UbVItaHpRY1hHU0pqN2p3?oc=5",
-    "template_id": "181913649",
+    "topic": "RBI Repo Rate Decision and loan EMIs",
+    "category": "money_shopping",
+    "why_relevant": "The recent news about the RBI repo rate decision and whether home and car loans will become more expensive directly worries every common household tracking their monthly EMIs.\nTemplate: Bernie I Am Once Again Asking For Your Support\nSource: https://news.google.com/rss/articles/CBMivgFBVV95cUxQell3VFlPVjZDa05hcjZqZ2s4WlNVZGdRZjhnclFoNlEtVEUwUXNMZlZ0bHBJU2ZOY2RPNUQ0dmhzWWU5X2M3c1NTNmNlWHh6NDVFaU9vWW5aOG11VzJYczQxZVowOE15WkZvTkVVTkxOMjdtS2JqNlRHTmhDeEZVSTF0Vy1iQ2tseGJPcjFwLVVZc3R3cWwxaEkyNi1mNDNxa2VKQ2ZqSTctZ29ZRW9GdzZ0YTFJQlZyTEFtTDRR0gHGAUFVX3lxTFBRaXlYY2owOEdFT1JxaXJoSUFYVnlUWU5tWGJlWHY1WGFsbmw3b3FJSk9MM0hlN2VPZ2J1SkM0ZHk2N1Nrc1FReWsyVDBGT081WDN1LUJRX2dLRmVOOHFRTks2RDdpc0ZVNzVRa3JZcGJHaVpOWldGbXRoNnFPQ0hIVjhmM1RGeFpkUmt5OTN4SUtiRlNBZFh1UTVwdUtuRHVEYmI2SXh5UmJSQmp3d2VybDJNdDRqbTNtV3p2WHN3N3dVX2ZUQQ?oc=5",
+    "template_id": "222403160",
     "panel_text": [
-      "Normal cricket matches",
-      "Indian womens team winning historic gold at Asian Games!"
+      "I am once again asking for...",
+      "lower home loan EMIs from RBI."
     ],
-    "caption": "History created! Absolute proud moment for Indian cricket. Chak de India! 🇮🇳",
-    "source_id": "news_1",
+    "caption": "Jab bhi RBI ki policy meeting aati hai, dil ki dhadkan alag hi speed pakad leti hai! 📉💸",
+    "source_id": "news_14",
     "safety_score": 10,
     "relatability_score": 9,
-    "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbXc4Z3B2OXhlUVRLVnQwc2VRbnp3MXhxWG1YNy1yTi1mWk1yNG11MWRyNVNPSlVuQjdEQ0FCSXBEdW9vUm02ZENvaUZ6M3ZFT21OYkt4eTNaN3o1ZzRCOVJNMzNwMDFwWHRiRjFJTW5uSGJaUHpZR3VNNFhhTUE1bVF2QTZPVVNvLUJZMXUzajl4STRKMVpCMExsT0s3NkFIMThFeHBnQlhMSkNlY2o3QXlzVDU4VC1UbVItaHpRY1hHU0pqN2p3?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQell3VFlPVjZDa05hcjZqZ2s4WlNVZGdRZjhnclFoNlEtVEUwUXNMZlZ0bHBJU2ZOY2RPNUQ0dmhzWWU5X2M3c1NTNmNlWHh6NDVFaU9vWW5aOG11VzJYczQxZVowOE15WkZvTkVVTkxOMjdtS2JqNlRHTmhDeEZVSTF0Vy1iQ2tseGJPcjFwLVVZc3R3cWwxaEkyNi1mNDNxa2VKQ2ZqSTctZ29ZRW9GdzZ0YTFJQlZyTEFtTDRR0gHGAUFVX3lxTFBRaXlYY2owOEdFT1JxaXJoSUFYVnlUWU5tWGJlWHY1WGFsbmw3b3FJSk9MM0hlN2VPZ2J1SkM0ZHk2N1Nrc1FReWsyVDBGT081WDN1LUJRX2dLRmVOOHFRTks2RDdpc0ZVNzVRa3JZcGJHaVpOWldGbXRoNnFPQ0hIVjhmM1RGeFpkUmt5OTN4SUtiRlNBZFh1UTVwdUtuRHVEYmI2SXh5UmJSQmp3d2VybDJNdDRqbTNtV3p2WHN3N3dVX2ZUQQ?oc=5",
     "template": {
-      "id": "181913649",
-      "name": "Drake Hotline Bling",
-      "image_url": "https://i.imgflip.com/30b1gx.jpg",
+      "id": "222403160",
+      "name": "Bernie I Am Once Again Asking For Your Support",
+      "image_url": "https://i.imgflip.com/3oevdk.jpg",
       "panels": 2,
       "source": "Imgflip popularity feed; not verified India trends"
     },
-    "template_fetched_at": "2026-12-03T02:56:02.227255+00:00",
-    "id": "meme_20261203_1",
-    "date": "2026-12-03",
+    "template_fetched_at": "2026-12-04T04:42:46.435333+00:00",
+    "id": "meme_20261204_1",
+    "date": "2026-12-04",
     "attempt": 1,
-    "image_path": "generated/meme_20261203_1.jpg",
-    "public_image_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261203_1.jpg",
-    "telegram_message_id": 37
+    "image_path": "generated/meme_20261204_1.jpg",
+    "public_image_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261204_1.jpg",
+    "telegram_message_id": 38
   },
   "approved_candidate": null
 }
