@@ -1,0 +1,17 @@
+name = "indian-meme-bot"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+# Free plan: wakes the GitHub workflow every 10 minutes so batches and post slots run on time.
+[triggers]
+crons = ["*/10 * * * *"]
+
+# Stores button taps until the GitHub run picks them up. The deploy workflow fills in the id.
+[[kv_namespaces]]
+binding = "INBOX"
+id = "__KV_ID__"
+
+[vars]
+GITHUB_REPO = "idarvinds/indian-meme-bot"
+WORKFLOW_FILE = "bot.yml"

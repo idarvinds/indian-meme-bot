@@ -7,6 +7,7 @@ Sources (all free, no keys, every one fail-soft):
 - Hot posts from Indian meme subreddits (humour/slang signal only, never copied)
 """
 import json
+import os
 import re
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -139,6 +140,7 @@ def collect_signals():
     for key, url in NEWS_FEEDS.items():
         signals[key] = _safe(key, lambda url=url: parse_rss(_get(url).text, 20), [])
     signals['google_trends'] = _safe('google_trends', lambda: parse_google_trends(_get(GOOGLE_TRENDS_RSS).text), [])
-    signals['meme_chatter'] = fetch_meme_chatter()
+    # Reddit blocks GitHub's servers (HTTP 403), so meme-community chatter is opt-in.
+    signals['meme_chatter'] = fetch_meme_chatter() if os.getenv('REDDIT_CHATTER') == 'true' else []
     print('Signals:', {k: len(v) for k, v in signals.items() if isinstance(v, list)})
     return signals

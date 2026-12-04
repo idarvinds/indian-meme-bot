@@ -1,15 +1,12 @@
 name: Deploy meme images to GitHub Pages
+# Publishes only generated/*.jpg and *.mp4 (never source, state or secrets) so Instagram
+# can fetch them. Started by the bot after it creates new media.
 on:
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - '.github/workflows/deploy-images.yml'
-      - 'generated/**'
-  workflow_run:
-    workflows: ['Telegram moderation and Instagram publishing']
-    types: [completed]
-    branches: [main]
 permissions:
   contents: read
   pages: write
@@ -28,18 +25,17 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Stage images only; exclude source, state and credentials
+      - name: Stage media only; exclude source, state and credentials
         shell: bash
         run: |
           mkdir -p "$RUNNER_TEMP/meme-site/generated"
-          find generated -maxdepth 1 -type f -name '*.jpg' -exec cp {} "$RUNNER_TEMP/meme-site/generated/" \;
-          test -n "$(find "$RUNNER_TEMP/meme-site/generated" -name '*.jpg' -print -quit)"
+          find generated -maxdepth 1 -type f \( -name '*.jpg' -o -name '*.mp4' \) -exec cp {} "$RUNNER_TEMP/meme-site/generated/" \;
           touch "$RUNNER_TEMP/meme-site/.nojekyll"
           printf '%s' '<!doctype html><title>Meme images</title>' > "$RUNNER_TEMP/meme-site/index.html"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ runner.temp }}/meme-site
-      - name: Deploy images
+      - name: Deploy media
         id: deployment
         uses: actions/deploy-pages@v4

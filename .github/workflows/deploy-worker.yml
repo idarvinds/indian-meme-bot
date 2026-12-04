@@ -1,0 +1,83 @@
+name: Deploy Cloudflare worker
+# Run once (Actions tab -> this workflow -> Run workflow) after adding these repository secrets:
+#   CLOUDFLARE_API_TOKEN   Cloudflare API token from the "Edit Cloudflare Workers" template
+#   CLOUDFLARE_ACCOUNT_ID  shown on the Cloudflare dashboard (Workers & Pages, right side)
+#   GH_DISPATCH_TOKEN      GitHub fine-grained token for this repo with "Actions: Read and write"
+# It creates the free KV store, deploys the worker, points the Telegram webhook at it, and
+# writes config/worker.json so the bot switches from polling to instant webhook mode.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: meme-pipeline
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      GH_DISPATCH_TOKEN: ${{ secrets.GH_DISPATCH_TOKEN }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_MODERATOR_USER_ID: ${{ secrets.TELEGRAM_MODERATOR_USER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check required secrets
+        run: |
+          missing=0
+          for v in CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID GH_DISPATCH_TOKEN TELEGRAM_BOT_TOKEN TELEGRAM_MODERATOR_USER_ID; do
+            if [ -z "${!v}" ]; then echo "::error::Add repository secret $v"; missing=1; fi
+          done
+          exit $missing
+      - name: Create the KV store if needed
+        working-directory: worker
+        run: |
+          npx --yes wrangler@4 kv namespace list > namespaces.json
+          id=$(node -e "const l=require('./namespaces.json');const n=l.find(x=>x.title==='MEME_INBOX'||x.title.endsWith('-MEME_INBOX'));process.stdout.write(n?n.id:'')")
+          if [ -z "$id" ]; then
+            npx --yes wrangler@4 kv namespace create MEME_INBOX | tee created.txt
+            id=$(grep -oE '[0-9a-f]{32}' created.txt | head -1)
+          fi
+          test -n "$id"
+          sed -i "s/__KV_ID__/$id/" wrangler.toml
+      - name: Deploy the worker
+        working-directory: worker
+        run: |
+          npx --yes wrangler@4 deploy 2>&1 | tee deploy.txt
+          url=$(grep -oE 'https://[a-zA-Z0-9.-]+\.workers\.dev' deploy.txt | head -1)
+          if [ -z "$url" ]; then echo "::error::No workers.dev URL. Open Cloudflare dashboard > Workers & Pages once to pick your free workers.dev subdomain, then re-run."; exit 1; fi
+          echo "WORKER_URL=$url" >> "$GITHUB_ENV"
+          printf '%s' "$TELEGRAM_BOT_TOKEN" | npx --yes wrangler@4 secret put TELEGRAM_BOT_TOKEN
+          printf '%s' "$TELEGRAM_MODERATOR_USER_ID" | npx --yes wrangler@4 secret put TELEGRAM_MODERATOR_USER_ID
+          printf '%s' "$GH_DISPATCH_TOKEN" | npx --yes wrangler@4 secret put GH_DISPATCH_TOKEN
+      - name: Check the worker answers
+        run: |
+          for i in 1 2 3 4 5 6; do curl -fsS "$WORKER_URL/health" && exit 0; sleep 5; done
+          echo "::error::Worker did not answer at $WORKER_URL/health"; exit 1
+      - name: Point the Telegram webhook at the worker
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, urllib.request
+          token = os.environ['TELEGRAM_BOT_TOKEN']
+          body = json.dumps({'url': os.environ['WORKER_URL'] + '/telegram', 'allowed_updates': ['callback_query', 'message'],
+                             'secret_token': hashlib.sha256(('webhook:' + token).encode()).hexdigest()}).encode()
+          req = urllib.request.Request('https://api.telegram.org/bot' + token + '/setWebhook', data=body, headers={'content-type': 'application/json'})
+          result = json.load(urllib.request.urlopen(req))
+          print('setWebhook:', result.get('ok'), result.get('description'))
+          assert result.get('ok'), result
+          PY
+      - name: Switch the bot to webhook mode
+        run: |
+          printf '{\n  "url": "%s"\n}\n' "$WORKER_URL" > config/worker.json
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add config/worker.json
+          git diff --cached --quiet || { git commit -q -m 'Use Cloudflare worker for Telegram and scheduling'; git pull -q --rebase origin main; git push -q origin HEAD:main; }
+          echo "Worker live at $WORKER_URL. Button taps are now instant and the schedule runs every 10 minutes."

@@ -35,8 +35,8 @@ def layout_plan(size, panel_count, has_boxes=False):
     return image_width, image_height, 1350, band
 
 
-def render(idea, output_path):
-    from src.visual_memes import picture, text_box
+def render(idea, output_path, watermark_text=''):
+    from src.visual_memes import picture, text_box, watermark
     template = idea.get('template')
     if not template:
         raise RuntimeError('Picture template metadata is required')
@@ -65,5 +65,6 @@ def render(idea, output_path):
         text_box(draw, panels[0], (0, top - band, 1080, band))
         if len(panels) == 2:
             text_box(draw, panels[1], (0, top + image_height, 1080, band))
+    watermark(ImageDraw.Draw(canvas), watermark_text, canvas.width, canvas.height)
     output_path.parent.mkdir(parents=True, exist_ok=True)
     canvas.save(output_path, 'JPEG', quality=92)

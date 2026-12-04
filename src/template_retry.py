@@ -26,8 +26,12 @@ def select_fitting_concept(build, load_picture, rejected):
         return idea
     raise RuntimeError('No fitting template after three selections; no candidate was delivered or published. Retry generation later.')
 
-def concept(signals, rejected, request, recent=None):
+def concept(signals, rejected, request, recent=None, kind='image', **options):
     from src.visual_memes import concept as original_concept, picture
+    if kind == 'reel':  # reels are always laid out on a 9:16 canvas; no tall-template check needed
+        return original_concept(signals, rejected, request, recent=recent, kind=kind, **options)
+    pinned_exclude = set(options.pop('exclude', ()))
+
     def build(history, excluded):
-        return original_concept(signals, history, request, recent=recent, exclude=excluded)
+        return original_concept(signals, history, request, recent=recent, exclude=pinned_exclude | set(excluded), kind=kind, **options)
     return select_fitting_concept(build, picture, rejected)

@@ -1,53 +1,97 @@
 # Indian Meme Bot
 
-Daily India-trend meme generator with Telegram human approval and Instagram publishing.
+A fully automated Indian meme page for Instagram. The only human step is approval in Telegram.
+Everything runs on free tiers.
 
-## Flow
+## How it works
 
-1. At 9:00 AM IST a tiny workflow kicks **Telegram moderation and Instagram publishing**, which does everything else in one queue.
-2. It collects what India is talking about today: Google Trends daily searches for India (with search volume), Google News India (top stories, cricket, Bollywood/OTT, viral, tech/money) and hot posts from Indian meme subreddits (used only for tone and slang).
-3. Gemini gets the trend-ranked headlines plus a **random shortlist of 8 templates**. At least 5 of them are the **latest Indian templates**, pulled live from indianmemetemplates.com every run (added in the last 120 days, newest and "Trending" ones weighted highest; political, vulgar, audio and video entries are filtered out). The rest come from evergreen desi formats in `templates/catalog.json` and Imgflip's popular formats. Templates used in the last 12 candidates, and every template rejected today, are left out, so it can't keep picking the same one.
-4. It renders the meme with Pillow and sends it to your private Telegram channel with **Approve** and **Reject & regenerate** buttons.
-5. The run then **stays online for ~25 minutes, listening to the buttons**. Reject → a new meme (different topic and template) arrives within a minute or two. While a decision is pending, the run re-dispatches itself, so someone is always listening during the day.
-6. Approve → the image is saved and published to Instagram.
-7. If Gemini or a feed fails, you get a Telegram notice and it retries automatically (up to 4 failures/day, 10 candidates/day).
+```
+ Cloudflare Worker (free)          GitHub Actions (free, public repo)                 Instagram
+ ─────────────────────────         ─────────────────────────────────────────          ─────────
+ Telegram button tap  ──instant──▶ read decisions ─▶ do what's due ─▶ save state ─▶  image posts
+ every 10 min clock   ──────────▶  • 8 AM batch: 6 memes, 10 content pillars          Reels
+                                   • post slots 13:00 / 19:30 / 21:30 IST
+                                   • stats at 24h/72h → learn what works
+                                   • urgent meme when something huge trends
+```
 
-Use a **public** repository: the listener uses Actions minutes continuously while a meme is waiting for approval, which is free only for public repos.
+1. **Morning batch (8 AM IST):** the bot reads Google Trends India and Google News (cricket, Bollywood/OTT, viral, tech/money) and makes about 6 memes. It rotates across 10 content pillars (viral trend, cricket, Bollywood/OTT, tech & money, office, college, family, food, regional, festivals/seasons), so the page appeals to every kind of Indian audience. About a third are **Reels** (GIF-style video memes).
+2. **Templates:** every shortlist includes at least 5 of the **latest Indian templates** (pulled live from indianmemetemplates.com), plus evergreen desi formats and global formats. Templates used recently are skipped.
+3. **You approve in Telegram.** Each meme has four buttons: ✅ Approve · ❌ Reject (a replacement is made) · ✍️ New caption (same template and story, new joke) · ⚡ Post now.
+4. **Approved memes join a queue** and post automatically at the time slots. Urgent and news memes go first, evergreen ones fill gaps, and reels alternate with images. News memes that are too old are dropped.
+5. **It learns.** 24h and 72h after each post it reads Instagram's stats (reach, likes, comments, shares, saves) and gives more weight to the pillars and formats your followers share and save.
+6. **Breaking trends:** if something passes 100K+ searches during the day, you get a ⚡ BREAKING meme to approve fast.
 
-Optional repository variables: `GEMINI_MODEL`, `INSTAGRAM_PUBLISH_ENABLED=true`, `GENERATE_AFTER_HOUR_IST` (default 9).
+## Telegram commands
 
-## Required GitHub secrets
+Start a private chat with your bot, send `/start`, then use:
 
-Add these under **Settings → Secrets and variables → Actions**:
+| Command | What it does |
+|---|---|
+| `/more 3` | make 3 more memes now |
+| `/queue` | approved memes waiting to post |
+| `/status` | today's numbers, queue, best-performing pillars |
+| `/batch` | run the daily batch again |
+| `/retry <id>` | re-queue a meme whose publishing failed |
+| `/pause` / `/resume` | stop / restart generating and posting |
 
-- `TELEGRAM_BOT_TOKEN`
-- `TELEGRAM_CHAT_ID`
+## Setup (all free)
+
+### 1. Repository secrets and variables
+**Settings → Secrets and variables → Actions**
+
+Secrets:
+- `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` (numeric ID of your private review channel), `TELEGRAM_MODERATOR_USER_ID` (your numeric personal ID)
 - `GEMINI_API_KEY`
-- `INSTAGRAM_ACCESS_TOKEN`
-- `INSTAGRAM_USER_ID`
+- `INSTAGRAM_ACCESS_TOKEN`, `INSTAGRAM_USER_ID`
+- `GIPHY_API_KEY` *(optional)*: a free beta key from developers.giphy.com. It adds real animated reaction GIFs to Reels. Without it, Reels animate the latest Indian still templates.
 
-`GEMINI_MODEL` defaults to `gemini-2.5-flash`.
+Variables: `INSTAGRAM_PUBLISH_ENABLED=true` to actually post; `GEMINI_MODEL` (optional).
 
-## Gemini free tier
+Keep the repository **public**: GitHub Actions minutes are free and unlimited only for public repos. GitHub Pages must be enabled (Source: GitHub Actions) so Instagram can fetch the media.
 
-The bot normally uses one Gemini request per day. Each rejected candidate uses one or two more requests (one extra if Gemini's first answer breaks a rule). The configured maximum is 10 rejections per day, so worst-case usage is roughly 25 requests daily.
+### 2. Cloudflare Worker (instant buttons + on-time schedule), about 5 minutes
+GitHub's own schedule often runs hours late, so a free Cloudflare Worker acts as the clock and receives button taps instantly. Until it's set up, the bot still works in a slower fallback mode.
 
-Check your project-specific quota at: https://aistudio.google.com/rate-limit
+1. Create a free account at dash.cloudflare.com (no card needed). Open **Workers & Pages** once and pick your free `workers.dev` subdomain.
+2. **My Profile → API Tokens → Create Token →** template **"Edit Cloudflare Workers"** → create, and copy the token.
+3. Copy your **Account ID** (Workers & Pages overview, right side).
+4. On GitHub: **Settings → Developer settings → Fine-grained tokens → Generate**. Repository access: only `indian-meme-bot`. Permissions: **Actions: Read and write**. Copy it.
+5. Add repository secrets `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `GH_DISPATCH_TOKEN`.
+6. **Actions → Deploy Cloudflare worker → Run workflow.** It creates the KV store, deploys the worker, sets the Telegram webhook and switches the bot to webhook mode.
 
-## Instagram requirements
+### 3. Tune it
+Edit `config/settings.json`:
 
-- Instagram Business or Creator account.
-- Long-lived Instagram access token generated through Meta's Instagram API setup.
-- `instagram_business_basic` and `instagram_business_content_publish` permissions.
-- GitHub Pages enabled so generated images have public HTTPS URLs.
+| Setting | Default | Meaning |
+|---|---|---|
+| `watermark` | `""` | your @handle, drawn on every meme |
+| `post_slots_ist` | 13:00, 19:30, 21:30 | when queued memes go live |
+| `batch_hour_ist` / `batch_size` / `reels_per_batch` | 8 / 6 / 2 | morning batch |
+| `pillars` | weights | raise a pillar to see more of it |
+| `breaking_min_searches` | 100000 | threshold for ⚡ breaking memes |
+| `reel_seconds` | 7 | Reel length (short clips loop to fill it) |
+
+## Free-tier budget
+
+| Service | Use per day | Free limit |
+|---|---|---|
+| GitHub Actions | ~150 short runs | unlimited for public repos |
+| Cloudflare Workers / KV | ~200 requests, ~30 writes | 100k requests, 1k writes |
+| Gemini | ~10–25 requests | check aistudio.google.com/rate-limit |
+| GIPHY (optional) | ~10 searches | 100/hour beta key |
+| Instagram API | 3–6 posts | 50–100 posts / 24h |
+
+Media older than 14 days is deleted from `generated/` so the Pages site stays small.
 
 ## Local test
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env
 python -m unittest discover -s tests
-# full run (needs secrets in .env): python -m src.moderation run --listen 120
 ```
+
+## Notes
+- Instagram's API doesn't animate GIF files, so all GIF memes are rendered as MP4 Reels (1080×1920).
+- Templates and clips are film/TV/viral stills and clips collected by third parties. Neither source grants reuse rights, and Instagram can flag copyrighted clips and audio. Review what you approve.
+- Political, religious and vulgar templates are filtered out (`BLOCKED_TEMPLATE_WORDS` in `src/visual_memes.py`), and Gemini is told to avoid those topics.

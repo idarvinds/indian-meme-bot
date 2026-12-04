@@ -1,6 +1,7 @@
 """Gemini text generation with picture templates and source-ID grounding."""
 import json
 import os
+import time
 
 import requests
 
@@ -14,6 +15,21 @@ API = 'https://generativelanguage.googleapis.com/v1beta'
 
 
 def api_request(method, resource, **kwargs):
+    """Gemini call with patient retries: the free tier often answers 503/429 under load."""
+    for wait in (0, 15, 45, 90):
+        if wait:
+            print('Gemini busy; retrying in', wait, 'seconds')
+            time.sleep(wait)
+        try:
+            return _api_request(method, resource, **kwargs)
+        except RuntimeError as error:
+            if not any(code in str(error) for code in ('HTTP 503', 'HTTP 429', 'HTTP 500', 'network request failed')):
+                raise
+            last = error
+    raise last
+
+
+def _api_request(method, resource, **kwargs):
     try:
         response = requests.request(method, API + '/' + resource, headers={'x-goog-api-key': GEMINI_API_KEY}, timeout=60, **kwargs)
     except requests.RequestException:
@@ -43,7 +59,7 @@ def available_models():
             return models
 
 
-def ask_gemini(signals, rejected, recent=None):
+def ask_gemini(signals, rejected, recent=None, **options):
     if not GEMINI_API_KEY:
         raise RuntimeError('Missing GEMINI_API_KEY secret')
     model = os.getenv('GEMINI_MODEL', '').strip().removeprefix('models/')
@@ -64,8 +80,8 @@ def ask_gemini(signals, rejected, recent=None):
         except ValueError:
             raise ValueError('response was not valid JSON') from None
 
-    return concept(signals, rejected, request, recent=recent)
+    return concept(signals, rejected, request, recent=recent, **options)
 
 
-def render_meme(idea, output_path):
-    render(idea, output_path)
+def render_meme(idea, output_path, watermark_text=''):
+    render(idea, output_path, watermark_text)

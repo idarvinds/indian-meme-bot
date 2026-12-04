@@ -1,0 +1,191 @@
+import os
+import random
+import tempfile
+import unittest
+from datetime import timedelta
+from pathlib import Path
+from unittest import mock
+
+from src import bot, store
+from src import telegram as tg
+
+CFG = dict(store.DEFAULT_SETTINGS, pillars={p: 1.0 for p in store.PILLARS}, post_slots_ist=['13:00', '19:30', '21:30'])
+
+
+class Recorder:
+    def __init__(self):
+        self.calls = []
+
+    def ui(self, method, data):
+        self.calls.append((method, data))
+        return True
+
+    def notify(self, text, chat_id=None):
+        self.calls.append(('notify', text))
+
+    def labels(self):
+        return [d['reply_markup']['inline_keyboard'][0][0]['text'] for m, d in self.calls if m == 'editMessageReplyMarkup']
+
+
+def candidate(cid, status='pending', kind='image', pillar='cricket', hours_old=1, **extra):
+    c = {'id': cid, 'date': store.today(), 'created_at': store.iso(store.utc_now() - timedelta(hours=hours_old)), 'kind': kind, 'pillar': pillar,
+         'status': status, 'topic': 'T ' + cid, 'caption': 'cap', 'panel_text': ['p'], 'template': {'id': 'tpl-' + cid, 'name': 'Tpl', 'panels': 1},
+         'telegram_message_id': 100 + int(cid.split('_')[-1]), 'timely': True, 'media_path': 'generated/' + cid + '.jpg', 'public_url': 'https://x/' + cid}
+    c.update(extra)
+    return c
+
+
+def tap(update_id, code, cid, message_id, user='42', chat='-100'):
+    return {'update_id': update_id, 'callback_query': {'id': 'cb' + str(update_id), 'data': code + ':' + cid, 'from': {'id': int(user)},
+                                                       'message': {'message_id': message_id, 'chat': {'id': int(chat)}}}}
+
+
+class EngineTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        d = Path(self.tmp.name)
+        self.rec = Recorder()
+        self.patches = [
+            mock.patch.object(store, 'CANDIDATES_FILE', d / 'candidates.json'),
+            mock.patch.object(store, 'META_FILE', d / 'meta.json'),
+            mock.patch.object(store, 'STATE_DIR', d),
+            mock.patch.object(bot, 'TELEGRAM_CHAT_ID', '-100'),
+            mock.patch.object(tg, 'ui', self.rec.ui),
+            mock.patch.object(tg, 'notify', self.rec.notify),
+            mock.patch.dict(os.environ, {'TELEGRAM_MODERATOR_USER_ID': '42', 'INSTAGRAM_PUBLISH_ENABLED': 'true'}),
+        ]
+        for p in self.patches:
+            p.start()
+        self.st = store.Store()
+        self.st.candidates = [candidate('meme_x_1'), candidate('meme_x_2', kind='reel', pillar='office')]
+        self.engine = bot.Engine(self.st, CFG, random.Random(1))
+
+    def tearDown(self):
+        for p in self.patches:
+            p.stop()
+        self.tmp.cleanup()
+
+    def test_approve_queues_and_labels(self):
+        self.engine.handle_updates([tap(1, 'a', 'meme_x_1', 101)])
+        self.assertEqual(self.st.get('meme_x_1')['status'], 'approved')
+        self.assertEqual(self.rec.labels(), ['✅ Approved · #1 in queue'])
+
+    def test_reject_generates_replacement_in_same_pillar_and_kind_without_that_template(self):
+        with mock.patch.object(self.engine, 'generate') as gen:
+            self.engine.handle_updates([tap(1, 'r', 'meme_x_2', 102)])
+        gen.assert_called_once_with('office', 'reel', exclude=['tpl-meme_x_2'])
+        self.assertEqual(self.st.get('meme_x_2')['status'], 'rejected')
+
+    def test_new_caption_keeps_template_and_source(self):
+        self.st.get('meme_x_1')['source'] = {'title': 'IND win', 'link': 'https://n/1', 'feed': 'cricket_news'}
+        with mock.patch.object(self.engine, 'generate') as gen:
+            self.engine.handle_updates([tap(1, 'c', 'meme_x_1', 101)])
+        args, kwargs = gen.call_args
+        self.assertEqual(kwargs['templates'][0]['id'], 'tpl-meme_x_1')
+        self.assertEqual(kwargs['sources'][0]['link'], 'https://n/1')
+        self.assertIn('cap', kwargs['avoid_captions'])
+
+    def test_legacy_buttons_still_work_and_duplicates_are_ignored(self):
+        with mock.patch.object(self.engine, 'generate') as gen:
+            self.engine.handle_updates([tap(7, 'reject', 'meme_x_1', 101), tap(7, 'reject', 'meme_x_1', 101)])
+        self.assertEqual(gen.call_count, 1)
+
+    def test_other_users_and_wrong_message_are_ignored(self):
+        self.engine.handle_updates([tap(1, 'a', 'meme_x_1', 101, user='99'), tap(2, 'a', 'meme_x_1', 999)])
+        self.assertEqual(self.st.get('meme_x_1')['status'], 'pending')
+
+    def test_post_now_publishes_immediately(self):
+        with mock.patch.object(self.engine, 'media_url', return_value='https://x/1.jpg'), mock.patch.object(bot, 'ig_publish', return_value='IG1') as pub:
+            self.engine.handle_updates([tap(1, 'n', 'meme_x_1', 101)])
+        pub.assert_called_once()
+        self.assertEqual(self.st.get('meme_x_1')['status'], 'posted')
+        self.assertEqual(self.st.get('meme_x_1')['ig_media_id'], 'IG1')
+
+    def test_queue_order_urgent_then_timely_then_evergreen_and_alternates_kind(self):
+        self.st.candidates = [
+            candidate('meme_x_1', 'approved', timely=False, approved_at='1'),
+            candidate('meme_x_2', 'approved', approved_at='2'),
+            candidate('meme_x_3', 'approved', kind='reel', approved_at='3'),
+            candidate('meme_x_4', 'posted', posted_at='z'),
+        ]
+        self.assertEqual([c['id'] for c in self.st.queue()], ['meme_x_2', 'meme_x_3', 'meme_x_1'])
+        self.assertEqual(self.engine.pick_next()['id'], 'meme_x_3')  # last post was an image
+        self.st.get('meme_x_1')['urgent'] = True
+        self.assertEqual(self.engine.pick_next()['id'], 'meme_x_1')
+
+    def test_slot_publishes_once_and_only_inside_its_window(self):
+        self.st.candidates = [candidate('meme_x_1', 'approved'), candidate('meme_x_2', 'approved')]
+        fake_now = store.now_ist().replace(hour=19, minute=40)
+        with mock.patch.object(bot, 'now_ist', return_value=fake_now), mock.patch.object(self.engine, 'publish', return_value=True) as pub:
+            self.engine.publish_due_slot()
+            self.engine.publish_due_slot()
+        self.assertEqual(pub.call_count, 1)  # 13:00 is >3h old so skipped; 21:30 isn't due yet
+        self.assertEqual(self.st.day()['slots_done'], ['19:30'])
+
+    def test_missed_slots_are_not_posted_in_a_burst(self):
+        self.st.candidates = [candidate('meme_x_' + str(i), 'approved') for i in range(1, 4)]
+        fake_now = store.now_ist().replace(hour=23, minute=59)
+        with mock.patch.object(bot, 'now_ist', return_value=fake_now), mock.patch.object(self.engine, 'publish', return_value=True) as pub:
+            for _ in range(3):
+                self.engine.publish_due_slot()
+        self.assertEqual(pub.call_count, 1)  # only 21:30 is within the 3-hour grace window
+
+    def test_stale_memes_expire(self):
+        self.st.candidates = [candidate('meme_x_1', hours_old=40), candidate('meme_x_2', 'approved', hours_old=50), candidate('meme_x_3', 'approved', hours_old=50, timely=False)]
+        self.engine.expire()
+        self.assertEqual([c['status'] for c in self.st.candidates], ['expired', 'expired', 'approved'])
+
+    def test_learning_boosts_pillars_that_get_shared(self):
+        posted = []
+        for i in range(8):
+            pillar = 'cricket' if i % 2 else 'office'
+            score = 50 if pillar == 'cricket' else 10
+            posted.append(candidate('meme_x_' + str(i + 1), 'posted', pillar=pillar, posted_at=store.iso(), insights_72h={'score': score}))
+        self.st.candidates = posted
+        self.engine.learn()
+        learned = self.st.meta['learned_pillars']
+        self.assertGreater(learned['cricket'], 1.0)
+        self.assertLess(learned['office'], 1.0)
+
+    def test_batch_mixes_pillars_and_kinds(self):
+        self.st.candidates = []
+        made = []
+        with mock.patch.object(self.engine, 'generate', side_effect=lambda p, k: made.append((p, k)) or True):
+            self.engine.batch(6, announce=False)
+        self.assertEqual(len({p for p, _ in made}), 6)
+        self.assertEqual(sum(k == 'reel' for _, k in made), 2)
+
+    def test_commands(self):
+        msg = lambda text: {'update_id': hash(text) % 10000, 'message': {'from': {'id': 42}, 'chat': {'id': 42}, 'text': text}}
+        with mock.patch.object(self.engine, 'batch') as batch:
+            self.engine.handle_updates([msg('/more 2')])
+        batch.assert_called_once_with(2, announce=False)
+        self.engine.handle_updates([msg('/pause')])
+        self.assertTrue(self.st.meta['paused'])
+        with mock.patch.object(self.engine, 'batch') as batch:
+            self.engine.duties()
+        batch.assert_not_called()
+
+    def test_generation_failure_is_counted_and_reported(self):
+        with mock.patch.object(bot.generator, 'collect_signals', side_effect=RuntimeError('feeds down')):
+            self.assertIsNone(self.engine.generate('cricket', 'image'))
+        self.assertEqual(self.st.day()['errors'], 1)
+        self.assertTrue(any('feeds down' in str(d) for m, d in self.rec.calls if m == 'notify'))
+
+
+class MigrationTests(unittest.TestCase):
+    def test_pending_legacy_candidate_keeps_working(self):
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            store.save_json(d / 'state.json', {'date': store.today(), 'status': 'pending', 'current_candidate': {'id': 'meme_old_3', 'topic': 'x', 'telegram_message_id': 55, 'template': {'id': '1', 'name': 'Change My Mind'}}})
+            store.save_json(d / 'history.json', [{'id': 'meme_old_1', 'date': '2026-11-01', 'topic': 'a', 'template_id': '181913649', 'template_name': 'Drake', 'status': 'expired'}])
+            with mock.patch.object(store, 'STATE_DIR', d), mock.patch.object(store, 'CANDIDATES_FILE', d / 'c.json'), mock.patch.object(store, 'META_FILE', d / 'm.json'):
+                st = store.Store()
+                self.assertEqual(st.get('meme_old_3')['status'], 'pending')
+                self.assertEqual(st.get('meme_old_1')['template']['id'], '181913649')
+                st.save()
+                self.assertFalse((d / 'state.json').exists())
+
+
+if __name__ == '__main__':
+    unittest.main()

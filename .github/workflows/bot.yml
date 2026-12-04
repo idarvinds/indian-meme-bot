@@ -1,0 +1,85 @@
+name: Meme bot
+# One run = process Telegram decisions, then do whatever is due (morning batch, the next
+# post slot, Instagram stats, breaking trends). Triggered by the Cloudflare worker on every
+# button tap and every 10 minutes. The cron below is only a fallback: GitHub often runs
+# scheduled workflows hours late.
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+    inputs:
+      task:
+        description: 'run (default) or batch (force the daily batch)'
+        required: false
+        default: 'run'
+      update:
+        description: 'Telegram update JSON, sent by the Cloudflare worker'
+        required: false
+        default: ''
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: meme-pipeline
+  cancel-in-progress: false
+env:
+  GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run the bot
+        id: bot
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GIPHY_API_KEY: ${{ secrets.GIPHY_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_MODERATOR_USER_ID: ${{ secrets.TELEGRAM_MODERATOR_USER_ID }}
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          INSTAGRAM_PUBLISH_ENABLED: ${{ vars.INSTAGRAM_PUBLISH_ENABLED }}
+          PUBLIC_BASE_URL: https://idarvinds.github.io/indian-meme-bot
+          TASK: ${{ inputs.task }}
+          UPDATE_JSON: ${{ inputs.update }}
+          LISTEN_SECONDS: '1500'   # polling mode only; ignored once the worker is deployed
+        run: python -m src.bot run
+      - name: Save state and media
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p generated state
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add -A generated state
+          if ! git diff --cached --quiet; then
+            media=$(git diff --cached --name-only -- generated | head -1)
+            git commit -q -m 'Save meme bot state'
+            for i in 1 2 3; do
+              git push -q origin HEAD:main && break
+              git pull -q --rebase -X theirs origin main || true
+              sleep 3
+            done
+            if [ -n "$media" ]; then gh workflow run deploy-images.yml --ref main -R "$GITHUB_REPOSITORY" || true; fi
+          fi
+      - name: Keep listening (polling mode only)
+        if: steps.bot.outcome == 'success' && !cancelled()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TELEGRAM_MODERATOR_USER_ID: ${{ secrets.TELEGRAM_MODERATOR_USER_ID }}
+          INSTAGRAM_PUBLISH_ENABLED: ${{ vars.INSTAGRAM_PUBLISH_ENABLED }}
+        run: |
+          if python -m src.bot should-continue; then
+            gh workflow run bot.yml --ref main -R "$GITHUB_REPOSITORY"
+            echo 'Still work to react to today; next listener dispatched'
+          fi
