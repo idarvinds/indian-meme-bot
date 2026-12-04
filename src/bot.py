@@ -4,8 +4,8 @@ Due work: the morning batch, posting at the next time slot, Instagram stats for 
 that are 24h/72h old, an urgent meme when something huge trends, expiring stale memes.
 
 Two ways decisions arrive:
-- worker mode (config/worker.json exists): a free Cloudflare Worker receives button taps
-  instantly, stores them, and triggers this workflow; the worker's cron is the clock.
+- worker mode (Telegram webhook points at the Cloudflare Worker): the free worker receives
+  button taps instantly, stores them, and triggers this workflow; its cron is the clock.
 - polling mode (fallback): this run long-polls Telegram and re-dispatches itself.
 """
 import argparse
@@ -22,11 +22,10 @@ import requests
 from src import generate_meme as generator
 from src import gifs, reels
 from src import telegram as tg
-from src.config import PUBLIC_BASE_URL, ROOT, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, load_json
+from src.config import PUBLIC_BASE_URL, ROOT, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
 from src.instagram_publisher import engagement_score, insights as ig_insights, publish as ig_publish
 from src.store import PILLARS, Store, hours_since, iso, now_ist, parse_iso, settings, today, utc_now
 
-WORKER_CONFIG = ROOT / 'config' / 'worker.json'
 MAX_ERRORS_PER_DAY = 8
 SLOT_GRACE_HOURS = 3
 PRUNE_AFTER_DAYS = 14
@@ -44,7 +43,9 @@ def derived_secret(label):
 
 
 def worker_url():
-    return str((load_json(WORKER_CONFIG, {}) or {}).get('url', '')).rstrip('/')
+    """The worker's base URL if Telegram's webhook points at it (set by the Connect workflow)."""
+    url = str(tg.call('getWebhookInfo', {}).get('url', ''))
+    return url[:-len('/telegram')] if url.endswith('/telegram') else ''
 
 
 def publishing_enabled():
@@ -464,8 +465,7 @@ def status_label(c):
 
 # ---------------------------------------------------------------- transport
 
-def fetch_inbox():
-    url = worker_url()
+def fetch_inbox(url):
     try:
         response = requests.get(url + '/inbox', headers={'Authorization': 'Bearer ' + derived_secret('inbox')}, timeout=20)
         response.raise_for_status()
@@ -476,10 +476,10 @@ def fetch_inbox():
         return [], []
 
 
-def ack_inbox(keys):
+def ack_inbox(url, keys):
     if keys:
         try:
-            requests.post(worker_url() + '/ack', headers={'Authorization': 'Bearer ' + derived_secret('inbox')}, json={'keys': keys}, timeout=20)
+            requests.post(url + '/ack', headers={'Authorization': 'Bearer ' + derived_secret('inbox')}, json={'keys': keys}, timeout=20)
         except requests.RequestException as error:
             print('Worker ack failed:', type(error).__name__)
 
@@ -498,7 +498,8 @@ def run(task='run', update_json='', listen=0):
     if not moderator_id().isdigit():
         raise RuntimeError('Add TELEGRAM_MODERATOR_USER_ID (your numeric personal Telegram user ID) to the repository secrets.')
     engine = Engine()
-    mode = 'worker' if worker_url() else 'polling'
+    base = worker_url()
+    mode = 'worker' if base else 'polling'
     print('Mode:', mode, '| task:', task, '| state:', len(engine.st.candidates), 'candidates')
     updates, keys = [], []
     if update_json.strip():
@@ -507,12 +508,10 @@ def run(task='run', update_json='', listen=0):
         except ValueError:
             print('Ignoring malformed update input')
     if mode == 'worker':
-        inbox, keys = fetch_inbox()
+        inbox, keys = fetch_inbox(base)
         updates += inbox
-    elif tg.call('getWebhookInfo', {}).get('url'):
-        raise RuntimeError('A Telegram webhook is set but config/worker.json is missing. Re-run the "Deploy Cloudflare worker" workflow.')
     engine.handle_updates(updates, answer=(mode == 'polling'))
-    ack_inbox(keys)
+    ack_inbox(base, keys)
     engine.duties(task)
     if mode == 'polling' and listen > 0:
         deadline, offset, last_duties = time.monotonic() + listen, None, time.monotonic()

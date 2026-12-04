@@ -3,11 +3,17 @@
 //  POST /telegram  Telegram webhook: answers button taps instantly, stores them, wakes GitHub
 //  GET  /inbox     the GitHub run reads stored taps/commands (bearer secret)
 //  POST /ack       the GitHub run deletes the ones it processed
+//  POST /setup     the "Connect Cloudflare worker" GitHub workflow delivers the bot secrets,
+//                  authenticated with GitHub's signed OIDC token (no shared password needed)
+//  GET  /health    is it up, and has it been connected?
 //  cron            every 10 minutes: wakes GitHub so batches and post slots run on time
 //
-// Secrets (set by the "Deploy Cloudflare worker" workflow): TELEGRAM_BOT_TOKEN,
-// TELEGRAM_MODERATOR_USER_ID, GH_DISPATCH_TOKEN. Shared secrets are derived from the bot token.
+// Secrets live in the KV namespace under "config" (TELEGRAM_BOT_TOKEN,
+// TELEGRAM_MODERATOR_USER_ID, GH_DISPATCH_TOKEN). The inbox and webhook secrets are derived
+// from the bot token, so GitHub and the worker agree on them without extra configuration.
 
+const OIDC_ISSUER = 'https://token.actions.githubusercontent.com';
+const OIDC_AUDIENCE = 'indian-meme-bot-worker';
 const LABELS = {
   a: ['Approved ✅ added to the queue', '✅ Approved · queued'],
   r: ['Rejected ❌ a replacement is coming', '❌ Rejected · replacement coming'],
@@ -17,25 +23,55 @@ const LABELS = {
   reject: ['Rejected ❌ a replacement is coming', '❌ Rejected · replacement coming'],
 };
 
+let cachedConfig = null;
+async function config(env) {
+  if (!cachedConfig) cachedConfig = await env.INBOX.get('config', 'json');
+  return cachedConfig;
+}
+
 async function sha256(text) {
   const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
   return [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, '0')).join('');
 }
 
-async function telegram(env, method, body) {
-  const response = await fetch(`https://api.telegram.org/bot${env.TELEGRAM_BOT_TOKEN}/${method}`, {
+function b64url(segment) {
+  const s = segment.replace(/-/g, '+').replace(/_/g, '/');
+  return Uint8Array.from(atob(s + '='.repeat((4 - (s.length % 4)) % 4)), (c) => c.charCodeAt(0));
+}
+
+export async function verifyGithubOidc(jwt, repo, fetchImpl = fetch, now = Date.now() / 1000) {
+  const parts = String(jwt || '').split('.');
+  if (parts.length !== 3) return null;
+  const [h, p, s] = parts;
+  const header = JSON.parse(new TextDecoder().decode(b64url(h)));
+  const claims = JSON.parse(new TextDecoder().decode(b64url(p)));
+  if (header.alg !== 'RS256') return null;
+  const jwks = await (await fetchImpl(`${OIDC_ISSUER}/.well-known/jwks`)).json();
+  const jwk = (jwks.keys || []).find((k) => k.kid === header.kid);
+  if (!jwk) return null;
+  const key = await crypto.subtle.importKey('jwk', { kty: jwk.kty, n: jwk.n, e: jwk.e, alg: 'RS256', ext: true },
+    { name: 'RSASSA-PKCS1-v1_5', hash: 'SHA-256' }, false, ['verify']);
+  const valid = await crypto.subtle.verify('RSASSA-PKCS1-v1_5', key, b64url(s), new TextEncoder().encode(`${h}.${p}`));
+  const ok = valid && claims.iss === OIDC_ISSUER && claims.aud === OIDC_AUDIENCE && claims.repository === repo
+    && claims.ref === 'refs/heads/main' && claims.exp > now && (claims.nbf || 0) <= now + 60
+    && String(claims.workflow_ref || '').includes('/.github/workflows/connect-worker.yml@');
+  return ok ? claims : null;
+}
+
+async function telegram(cfg, method, body) {
+  const response = await fetch(`https://api.telegram.org/bot${cfg.TELEGRAM_BOT_TOKEN}/${method}`, {
     method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body),
   });
   return response.json().catch(() => ({}));
 }
 
-async function dispatch(env, task, update) {
+async function dispatch(env, cfg, task, update) {
   const inputs = { task };
-  if (update) inputs.update = JSON.stringify(update);
+  if (update) inputs.update = JSON.stringify(update).slice(0, 60000);
   const response = await fetch(`https://api.github.com/repos/${env.GITHUB_REPO}/actions/workflows/${env.WORKFLOW_FILE}/dispatches`, {
     method: 'POST',
     headers: {
-      authorization: `Bearer ${env.GH_DISPATCH_TOKEN}`,
+      authorization: `Bearer ${cfg.GH_DISPATCH_TOKEN}`,
       accept: 'application/vnd.github+json',
       'user-agent': 'indian-meme-bot-worker',
       'x-github-api-version': '2022-11-28',
@@ -46,56 +82,77 @@ async function dispatch(env, task, update) {
   return response.ok;
 }
 
-async function authorized(request, env) {
-  const expected = await sha256(`inbox:${env.TELEGRAM_BOT_TOKEN}`);
-  return request.headers.get('authorization') === `Bearer ${expected}`;
+async function inboxAuthorized(request, cfg) {
+  return request.headers.get('authorization') === `Bearer ${await sha256(`inbox:${cfg.TELEGRAM_BOT_TOKEN}`)}`;
 }
 
-async function handleTelegram(request, env, ctx) {
-  const expected = await sha256(`webhook:${env.TELEGRAM_BOT_TOKEN}`);
-  if (request.headers.get('x-telegram-bot-api-secret-token') !== expected) return new Response('forbidden', { status: 403 });
+async function handleTelegram(request, env, ctx, cfg) {
+  if (request.headers.get('x-telegram-bot-api-secret-token') !== await sha256(`webhook:${cfg.TELEGRAM_BOT_TOKEN}`)) {
+    return new Response('forbidden', { status: 403 });
+  }
   const update = await request.json();
   const cb = update.callback_query;
   const msg = update.message;
   const from = String((cb || msg || {}).from?.id || '');
   if (cb && cb.data === 'x') {
-    ctx.waitUntil(telegram(env, 'answerCallbackQuery', { callback_query_id: cb.id, text: 'Already handled' }));
+    ctx.waitUntil(telegram(cfg, 'answerCallbackQuery', { callback_query_id: cb.id, text: 'Already handled' }));
     return new Response('ok');
   }
-  if (from !== String(env.TELEGRAM_MODERATOR_USER_ID)) {
-    if (cb) ctx.waitUntil(telegram(env, 'answerCallbackQuery', { callback_query_id: cb.id, text: 'Only the moderator can decide' }));
+  if (from !== String(cfg.TELEGRAM_MODERATOR_USER_ID)) {
+    if (cb) ctx.waitUntil(telegram(cfg, 'answerCallbackQuery', { callback_query_id: cb.id, text: 'Only the moderator can decide' }));
     return new Response('ok');
   }
   await env.INBOX.put(`u:${String(update.update_id).padStart(12, '0')}`, JSON.stringify(update), { expirationTtl: 7 * 86400 });
   if (cb) {
     const [code] = String(cb.data || '').split(':');
     const [toast, label] = LABELS[code] || ['Got it', '…'];
-    ctx.waitUntil(telegram(env, 'answerCallbackQuery', { callback_query_id: cb.id, text: toast }));
-    ctx.waitUntil(telegram(env, 'editMessageReplyMarkup', {
+    ctx.waitUntil(telegram(cfg, 'answerCallbackQuery', { callback_query_id: cb.id, text: toast }));
+    ctx.waitUntil(telegram(cfg, 'editMessageReplyMarkup', {
       chat_id: cb.message.chat.id, message_id: cb.message.message_id,
       reply_markup: { inline_keyboard: [[{ text: label, callback_data: 'x' }]] },
     }));
   } else if (msg && msg.text && msg.text.startsWith('/')) {
-    ctx.waitUntil(telegram(env, 'sendChatAction', { chat_id: msg.chat.id, action: 'typing' }));
+    ctx.waitUntil(telegram(cfg, 'sendChatAction', { chat_id: msg.chat.id, action: 'typing' }));
   }
-  ctx.waitUntil(dispatch(env, 'run', update));
+  ctx.waitUntil(dispatch(env, cfg, 'run', update));
   return new Response('ok');
+}
+
+async function handleSetup(request, env) {
+  const token = (request.headers.get('authorization') || '').replace(/^Bearer\s+/i, '');
+  const claims = await verifyGithubOidc(token, env.GITHUB_REPO).catch(() => null);
+  if (!claims) return new Response('forbidden', { status: 403 });
+  const body = await request.json();
+  const cfg = {
+    TELEGRAM_BOT_TOKEN: String(body.telegram_bot_token || ''),
+    TELEGRAM_MODERATOR_USER_ID: String(body.telegram_moderator_user_id || ''),
+    GH_DISPATCH_TOKEN: String(body.gh_dispatch_token || ''),
+  };
+  if (!cfg.TELEGRAM_BOT_TOKEN || !/^\d+$/.test(cfg.TELEGRAM_MODERATOR_USER_ID) || !cfg.GH_DISPATCH_TOKEN) {
+    return new Response('missing values', { status: 400 });
+  }
+  await env.INBOX.put('config', JSON.stringify(cfg));
+  cachedConfig = cfg;
+  return Response.json({ ok: true, run: claims.run_id });
 }
 
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
-    if (url.pathname === '/telegram' && request.method === 'POST') return handleTelegram(request, env, ctx);
-    if (url.pathname === '/health') return Response.json({ ok: true, repo: env.GITHUB_REPO });
+    if (url.pathname === '/setup' && request.method === 'POST') return handleSetup(request, env);
+    const cfg = await config(env);
+    if (url.pathname === '/health') return Response.json({ ok: true, repo: env.GITHUB_REPO, connected: Boolean(cfg) });
+    if (!cfg) return new Response('not connected yet', { status: 503 });
+    if (url.pathname === '/telegram' && request.method === 'POST') return handleTelegram(request, env, ctx, cfg);
     if (url.pathname === '/inbox' && request.method === 'GET') {
-      if (!(await authorized(request, env))) return new Response('forbidden', { status: 403 });
+      if (!(await inboxAuthorized(request, cfg))) return new Response('forbidden', { status: 403 });
       const listed = await env.INBOX.list({ prefix: 'u:' });
       const keys = listed.keys.map((k) => k.name);
       const updates = (await Promise.all(keys.map((k) => env.INBOX.get(k, 'json')))).filter(Boolean);
       return Response.json({ keys, updates });
     }
     if (url.pathname === '/ack' && request.method === 'POST') {
-      if (!(await authorized(request, env))) return new Response('forbidden', { status: 403 });
+      if (!(await inboxAuthorized(request, cfg))) return new Response('forbidden', { status: 403 });
       const { keys = [] } = await request.json();
       await Promise.all(keys.filter((k) => k.startsWith('u:')).map((k) => env.INBOX.delete(k)));
       return Response.json({ deleted: keys.length });
@@ -104,6 +161,7 @@ export default {
   },
 
   async scheduled(event, env, ctx) {
-    ctx.waitUntil(dispatch(env, 'run'));
+    const cfg = await config(env);
+    if (cfg) ctx.waitUntil(dispatch(env, cfg, 'run'));
   },
 };

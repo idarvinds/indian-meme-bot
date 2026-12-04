@@ -50,15 +50,14 @@ Variables: `INSTAGRAM_PUBLISH_ENABLED=true` to actually post; `GEMINI_MODEL` (op
 
 Keep the repository **public**: GitHub Actions minutes are free and unlimited only for public repos. GitHub Pages must be enabled (Source: GitHub Actions) so Instagram can fetch the media.
 
-### 2. Cloudflare Worker (instant buttons + on-time schedule), about 5 minutes
-GitHub's own schedule often runs hours late, so a free Cloudflare Worker acts as the clock and receives button taps instantly. Until it's set up, the bot still works in a slower fallback mode.
+### 2. Cloudflare Worker (instant buttons + on-time schedule)
+GitHub's own schedule often runs hours late, so a free Cloudflare Worker (`worker/`) acts as the clock and receives button taps instantly. Until it's connected, the bot still works in a slower fallback mode that polls Telegram.
 
-1. Create a free account at dash.cloudflare.com (no card needed). Open **Workers & Pages** once and pick your free `workers.dev` subdomain.
-2. **My Profile → API Tokens → Create Token →** template **"Edit Cloudflare Workers"** → create, and copy the token.
-3. Copy your **Account ID** (Workers & Pages overview, right side).
-4. On GitHub: **Settings → Developer settings → Fine-grained tokens → Generate**. Repository access: only `indian-meme-bot`. Permissions: **Actions: Read and write**. Copy it.
-5. Add repository secrets `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `GH_DISPATCH_TOKEN`.
-6. **Actions → Deploy Cloudflare worker → Run workflow.** It creates the KV store, deploys the worker, sets the Telegram webhook and switches the bot to webhook mode.
+1. Deploy `worker/src/index.js` to a free Cloudflare account with a KV namespace bound as `INBOX`, the vars `GITHUB_REPO` and `WORKFLOW_FILE=bot.yml`, and a `*/10 * * * *` cron (see `worker/wrangler.toml`; `npx wrangler deploy` works). Put its URL in `config/worker.json`.
+2. Create a GitHub **fine-grained token**: Settings → Developer settings → Fine-grained tokens → only the `indian-meme-bot` repo → **Actions: Read and write**. Save it as repository secret `GH_DISPATCH_TOKEN`.
+3. **Actions → Connect Cloudflare worker → Run workflow.** GitHub proves who it is with its signed OIDC token, hands the bot secrets to the worker, and points the Telegram webhook at it. No Cloudflare token is ever stored in GitHub.
+
+To go back to polling mode, call Telegram's `deleteWebhook` for your bot.
 
 ### 3. Tune it
 Edit `config/settings.json`:
@@ -77,7 +76,7 @@ Edit `config/settings.json`:
 | Service | Use per day | Free limit |
 |---|---|---|
 | GitHub Actions | ~150 short runs | unlimited for public repos |
-| Cloudflare Workers / KV | ~200 requests, ~30 writes | 100k requests, 1k writes |
+| Cloudflare Workers / KV | ~200 requests, ~30 writes | 100k requests/day, 1k writes/day |
 | Gemini | ~10–25 requests | check aistudio.google.com/rate-limit |
 | GIPHY (optional) | ~10 searches | 100/hour beta key |
 | Instagram API | 3–6 posts | 50–100 posts / 24h |

@@ -1,0 +1,64 @@
+name: Connect Cloudflare worker
+# Run once after the worker is deployed (Actions tab -> this workflow -> Run workflow).
+# Needs one extra repository secret:
+#   GH_DISPATCH_TOKEN  fine-grained GitHub token for this repo with "Actions: Read and write"
+# It hands the bot secrets to the worker, authenticated with GitHub's signed OIDC token
+# (the worker accepts it only from this workflow on main), then points Telegram's webhook
+# at the worker. From then on button taps are instant and the schedule runs every 10 min.
+on:
+  workflow_dispatch:
+    inputs:
+      worker_url:
+        description: 'Worker URL (leave empty to use config/worker.json)'
+        required: false
+        default: ''
+permissions:
+  contents: read
+  id-token: write
+concurrency:
+  group: meme-pipeline
+  cancel-in-progress: false
+jobs:
+  connect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Hand secrets to the worker and set the Telegram webhook
+        env:
+          WORKER_URL_INPUT: ${{ inputs.worker_url }}
+          GH_DISPATCH_TOKEN: ${{ secrets.GH_DISPATCH_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_MODERATOR_USER_ID: ${{ secrets.TELEGRAM_MODERATOR_USER_ID }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, sys, urllib.request
+          def fail(msg):
+              print('::error::' + msg); sys.exit(1)
+          for name in ('GH_DISPATCH_TOKEN', 'TELEGRAM_BOT_TOKEN', 'TELEGRAM_MODERATOR_USER_ID'):
+              if not os.environ.get(name):
+                  fail('Add repository secret ' + name)
+          url = (os.environ.get('WORKER_URL_INPUT') or json.load(open('config/worker.json'))['url']).rstrip('/')
+          def call(req):
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  return json.load(r)
+          oidc = call(urllib.request.Request(os.environ['ACTIONS_ID_TOKEN_REQUEST_URL'] + '&audience=indian-meme-bot-worker',
+                                             headers={'Authorization': 'Bearer ' + os.environ['ACTIONS_ID_TOKEN_REQUEST_TOKEN']}))['value']
+          body = json.dumps({'telegram_bot_token': os.environ['TELEGRAM_BOT_TOKEN'], 'telegram_moderator_user_id': os.environ['TELEGRAM_MODERATOR_USER_ID'],
+                             'gh_dispatch_token': os.environ['GH_DISPATCH_TOKEN']}).encode()
+          print('setup:', call(urllib.request.Request(url + '/setup', data=body, headers={'Authorization': 'Bearer ' + oidc, 'content-type': 'application/json'})))
+          health = call(urllib.request.Request(url + '/health'))
+          print('health:', health)
+          if not health.get('connected'):
+              fail('Worker did not store the configuration')
+          token = os.environ['TELEGRAM_BOT_TOKEN']
+          hook = json.dumps({'url': url + '/telegram', 'allowed_updates': ['callback_query', 'message'],
+                             'secret_token': hashlib.sha256(('webhook:' + token).encode()).hexdigest()}).encode()
+          result = call(urllib.request.Request('https://api.telegram.org/bot' + token + '/setWebhook', data=hook, headers={'content-type': 'application/json'}))
+          print('setWebhook:', result.get('ok'), result.get('description'))
+          if not result.get('ok'):
+              fail('Telegram refused the webhook')
+          print('Connected. Button taps now go to', url)
+          PY
