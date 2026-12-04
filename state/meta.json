@@ -1,0 +1,16 @@
+{
+  "day": {
+    "date": "2026-12-04",
+    "generated": 6,
+    "errors": 0,
+    "breaking": 0,
+    "slots_done": [],
+    "batch_done": true,
+    "notices": [
+      "queue_low"
+    ]
+  },
+  "seen_updates": [],
+  "breaking_checked_at": "2026-12-04T13:21:49+00:00",
+  "breaking_terms": []
+}
