@@ -276,7 +276,7 @@ def build_prompt(sources, templates, signals, rejected, recent, pillar=None, kin
         lines.append('MEME_CHATTER lists posts that are hot on Indian meme communities right now. Use it only to match current humour and slang. Never copy it.')
     lines += [
         '',
-        'RULES: panel_text has exactly the template\'s panels count; each panel <= 65 characters, punchy, not a paragraph. caption <= 180 characters, Hinglish, conversational. '
+        'RULES: panel_text has exactly the template\'s panels count; each panel <= 65 characters (<= 100 when the template has one panel), punchy, not a paragraph. caption <= 180 characters, Hinglish, conversational. '
         'hashtags: 3-5 relevant tags without digits. Never invent events, scores or figures. Do not put any digits anywhere in panel_text, caption or hashtags. '
         'No politics, religion, caste, tragedy, sexual content, harassment of real private people, or copying existing captions. Avoid topics/templates in AVOID.',
         'Return ONLY a JSON object with keys: topic, category, why_relevant, source_id, template_id, panel_text (array of strings), caption, hashtags (array), safety_score (1-10), relatability_score (1-10).',
@@ -304,8 +304,12 @@ def validate(idea, templates, sources, allow_evergreen=False):
         panels = [panels]
     if isinstance(panels, list):
         panels = [str(t).strip() for t in panels if str(t).strip()][:need]  # extra panels are dropped
-    if not isinstance(panels, list) or len(panels) != need or any(len(t) > 65 for t in panels):
-        raise ValueError('template ' + str(template['id']) + ' needs panel_text with exactly ' + str(need) + ' non-empty strings of at most 65 characters')
+    limit = 100 if need == 1 else 65  # a single top caption has room for a longer setup
+    if not isinstance(panels, list) or len(panels) != need:
+        raise ValueError('template ' + str(template['id']) + ' needs panel_text with exactly ' + str(need) + ' non-empty string(s)')
+    too_long = [t for t in panels if len(t) > limit]
+    if too_long:
+        raise ValueError('each panel must be at most ' + str(limit) + ' characters; this one has ' + str(len(too_long[0])) + ': "' + too_long[0][:40] + '..." Shorten it.')
     idea['panel_text'] = panels
     caption = idea.get('caption')
     if not isinstance(caption, str) or not caption.strip() or len(caption) > 180:
