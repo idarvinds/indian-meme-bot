@@ -26,5 +26,21 @@
     "image_path": "generated/meme_20261025_2.jpg",
     "public_image_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261025_2.jpg",
     "telegram_message_id": 5
+  },
+  {
+    "id": "meme_20261204_1",
+    "topic": "RBI Repo Rate Decision and loan EMIs",
+    "template_id": "222403160",
+    "template_name": "Bernie I Am Once Again Asking For Your Support",
+    "reason": "rejected by moderator",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "meme_20261204_2",
+    "topic": "Suryakumar Yadav buying customised vintage car",
+    "template_id": "101956210",
+    "template_name": "Whisper and Goosebumps",
+    "reason": "rejected by moderator",
+    "date": "2026-12-04"
   }
 ]
