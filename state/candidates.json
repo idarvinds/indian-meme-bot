@@ -697,9 +697,10 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relatable everyday struggle of impatiently tracking food delivery apps when starving.\nEvergreen joke\nTemplate: Ab tak toh usko aa jana chahiye tha",
-    "status": "pending",
+    "status": "approved",
     "media_path": "generated/meme_20261204_9.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261204_9.jpg",
-    "telegram_message_id": 48
+    "telegram_message_id": 48,
+    "approved_at": "2026-12-04T14:16:18+00:00"
   }
 ]

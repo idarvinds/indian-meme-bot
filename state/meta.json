@@ -13,7 +13,9 @@
       "empty_19:30"
     ]
   },
-  "seen_updates": [],
+  "seen_updates": [
+    711578785
+  ],
   "breaking_checked_at": "2026-12-04T13:21:49+00:00",
   "breaking_terms": []
 }
