@@ -4,10 +4,13 @@
     "generated": 6,
     "errors": 0,
     "breaking": 0,
-    "slots_done": [],
+    "slots_done": [
+      "19:30"
+    ],
     "batch_done": true,
     "notices": [
-      "queue_low"
+      "queue_low",
+      "empty_19:30"
     ]
   },
   "seen_updates": [],
