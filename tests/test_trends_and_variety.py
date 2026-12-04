@@ -118,3 +118,38 @@ class ValidationTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class LatestIndianTemplateTests(unittest.TestCase):
+    def post(self, pid, days_ago, title, image, categories=(27,)):
+        date = (NOW - timedelta(days=days_ago)).astimezone(timezone(timedelta(hours=5, minutes=30))).replace(tzinfo=None).isoformat()
+        return {'id': pid, 'date': date, 'title': {'rendered': title}, 'categories': list(categories), 'jetpack_featured_media_url': 'https://indianmemetemplates.com/wp-content/uploads/' + image}
+
+    def test_parse_filters_and_weights_newest_and_trending(self):
+        from src.visual_memes import parse_latest_templates
+        posts = [
+            self.post(1, 5, 'Chalo Rangeela Ji Chalo', 'chalo.webp', (822,)),
+            self.post(2, 2, 'Amitabh Awkward Wave &amp; Ranveer', 'wave.webp'),
+            self.post(3, 90, 'Old but fine', 'old.jpg'),
+            self.post(4, 200, 'Too old', 'ancient.jpg'),
+            self.post(5, 1, 'Fahh Sound Audio Meme Download', 'fahh.webp'),
+            self.post(6, 1, 'Thank you friends', 'thank-you-friends-modi.webp'),
+            self.post(7, 1, 'No image', 'clip.mp4'),
+        ]
+        templates = parse_latest_templates(posts, now=NOW)
+        self.assertEqual([t['id'] for t in templates], ['imt-1', 'imt-2', 'imt-3'])
+        by_id = {t['id']: t for t in templates}
+        self.assertEqual(by_id['imt-2']['name'], 'Amitabh Awkward Wave & Ranveer')
+        self.assertTrue(by_id['imt-1']['trending'])
+        self.assertGreater(by_id['imt-1']['weight'], by_id['imt-2']['weight'])
+        self.assertGreater(by_id['imt-2']['weight'], by_id['imt-3']['weight'])
+        self.assertEqual(by_id['imt-1']['panels'], 1)
+
+    def test_shortlist_gives_latest_templates_at_least_five_of_eight_slots(self):
+        latest = [{'id': 'imt-' + str(i), 'name': 'L' + str(i), 'panels': 1, 'group': 'latest', 'weight': 5.0} for i in range(20)]
+        others = [{'id': str(i), 'name': 'G' + str(i), 'panels': 2, 'group': 'global', 'weight': 50.0} for i in range(50)]
+        rng = random.Random(4)
+        for _ in range(50):
+            picked = shortlist_templates(latest + others, rng=rng)
+            self.assertEqual(len(picked), 8)
+            self.assertGreaterEqual(sum(t['group'] == 'latest' for t in picked), 5)

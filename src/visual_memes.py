@@ -1,10 +1,11 @@
 """Templates, trend-ranked sources, Gemini prompt/validation, and image download."""
+import html
 import io
 import json
 import math
 import random
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from urllib.parse import urlparse
 
 import requests
@@ -14,6 +15,21 @@ from src.config import ROOT, load_json
 from src.trends import parse_date
 
 CATALOG_URL = 'https://api.imgflip.com/get_memes'
+LATEST_INDIAN_API = 'https://indianmemetemplates.com/wp-json/wp/v2/posts'
+TRENDING_CATEGORY_IDS = {822}       # the site's "Trending" category
+LATEST_MAX_AGE_DAYS = 120
+LATEST_QUOTA = 5                    # of every 8-template shortlist, this many are latest desi templates
+IMAGE_HOSTS = ('i.imgflip.com', 'drive.google.com', 'indianmemetemplates.com')
+UA = {'User-Agent': 'Mozilla/5.0 (compatible; indian-meme-bot/2.0; +https://github.com/idarvinds/indian-meme-bot)'}
+BLOCKED_TEMPLATE_WORDS = (
+    # not a still image
+    'audio', 'sound', 'sounds', 'mp3', 'ringtone', 'video', 'gif', 'download', 'song',
+    # politics / religion (the page avoids these topics)
+    'modi', 'rahul', 'gandhi', 'kejriwal', 'yogi', 'bjp', 'congress', 'amit shah', 'owaisi', 'mamata', 'lalu',
+    'tej pratap', 'tejashwi', 'nitish', 'politics', 'political', 'politician', 'election', 'minister', 'neta', 'pakistan', 'hindu', 'muslim',
+    # slurs / vulgar
+    'chutiya', 'bsdk', 'madarchod', 'behenchod', 'bhosdike', 'bhosdi', 'gaand', 'lavde', 'lauda', 'randi', 'bawasir',
+)
 NEWS_KEYS = ('india_news', 'cricket_news', 'entertainment_news', 'viral_news', 'tech_money_news')
 SHORTLIST_SIZE = 8
 MAX_SOURCES = 24
@@ -23,10 +39,71 @@ STOPWORDS = set('the and for with from that this what when will your have after 
 
 # ---------------------------------------------------------------- templates
 
+BLOCKED_RE = re.compile(r'\b(?:' + '|'.join(re.escape(w) for w in BLOCKED_TEMPLATE_WORDS) + r')\b', re.I)
+
+
+def template_blocked(text):
+    return bool(BLOCKED_RE.search(re.sub(r'[-_.]', ' ', text)))
+
+
+def parse_latest_templates(posts, now=None, max_age_days=LATEST_MAX_AGE_DAYS):
+    """WordPress posts from indianmemetemplates.com -> templates, newest weighted highest."""
+    now = now or datetime.now(timezone.utc)
+    result = []
+    for post in posts:
+        title = html.unescape(re.sub(r'<[^>]+>', '', (post.get('title') or {}).get('rendered', ''))).strip()
+        image = str(post.get('jetpack_featured_media_url') or '')
+        if not title or not re.search(r'\.(webp|jpe?g|png)$', image.lower()) or urlparse(image).hostname != 'indianmemetemplates.com':
+            continue
+        if template_blocked(title + ' ' + image.rsplit('/', 1)[-1]):
+            continue
+        try:
+            added = datetime.fromisoformat(str(post['date']))
+        except (KeyError, ValueError):
+            continue
+        if added.tzinfo is None:
+            added = added.replace(tzinfo=timezone(timedelta(hours=5, minutes=30)))
+        age_days = (now - added).total_seconds() / 86400
+        if not -1 <= age_days <= max_age_days:
+            continue
+        trending = bool(set(post.get('categories') or []) & TRENDING_CATEGORY_IDS)
+        result.append({
+            'id': 'imt-' + str(post.get('id')),
+            'name': title[:90],
+            'image_url': image,
+            'panels': 1,
+            'group': 'latest',
+            'added': added.date().isoformat(),
+            'trending': trending,
+            'weight': 1 + 6 * math.exp(-max(age_days, 0) / 30) + (3 if trending else 0),
+            'usage': 'Latest desi template. The picture already shows this moment/dialogue; your panel is the relatable situation (setup) and the picture is the punchline.',
+            'source': 'indianmemetemplates.com, added ' + added.date().isoformat(),
+        })
+    return result
+
+
+def fetch_latest_indian_templates(now=None):
+    now = now or datetime.now(timezone.utc)
+    try:
+        response = requests.get(LATEST_INDIAN_API, headers=UA, timeout=25, params={
+            'per_page': 100, 'orderby': 'date', 'order': 'desc',
+            'after': (now - timedelta(days=LATEST_MAX_AGE_DAYS)).strftime('%Y-%m-%dT%H:%M:%S'),
+            '_fields': 'id,date,title,categories,jetpack_featured_media_url',
+        })
+        response.raise_for_status()
+        templates = parse_latest_templates(response.json(), now)
+    except (requests.RequestException, ValueError, TypeError, AttributeError) as error:
+        print('Latest Indian templates unavailable:', type(error).__name__)
+        return []
+    print('Latest Indian templates:', len(templates), '| newest:', [t['name'] for t in templates[:5]])
+    return templates
+
+
 def catalog():
     custom = load_json(ROOT / 'templates' / 'catalog.json', [])
     for item in custom:
-        item.setdefault('weight', 3.0)  # curated Indian formats get picked more often
+        item.setdefault('weight', 2.0)
+        item.setdefault('group', 'desi')
     try:
         response = requests.get(CATALOG_URL, timeout=20)
         response.raise_for_status()
@@ -34,19 +111,26 @@ def catalog():
         if not payload.get('success'):
             raise ValueError('Template service returned no catalog')
         usable = [m for m in payload['data']['memes'] if 1 <= int(m.get('box_count', 1)) <= 2]
-        popular = [dict(id=str(m['id']), name=m['name'], image_url=m['url'], panels=int(m.get('box_count', 1)), weight=1.0 + (len(usable) - i) / len(usable), source='Imgflip popularity feed') for i, m in enumerate(usable)]
+        popular = [dict(id=str(m['id']), name=m['name'], image_url=m['url'], panels=int(m.get('box_count', 1)), weight=1.0 + (len(usable) - i) / len(usable), group='global', source='Imgflip popularity feed') for i, m in enumerate(usable)]
     except (requests.RequestException, ValueError, KeyError):
         popular = []
     merged = {str(m['id']): m for m in popular}
     merged.update({str(m['id']): m for m in custom})
+    merged.update({str(m['id']): m for m in fetch_latest_indian_templates()})
     if not merged:
         raise RuntimeError('No picture templates available; add templates/catalog.json or retry the template feed')
     return list(merged.values())
 
 
-def shortlist_templates(templates, avoid=(), exclude=(), k=SHORTLIST_SIZE, rng=random):
+def _weighted_sample(pool, k, rng):
+    return sorted(pool, key=lambda t: rng.random() ** (1.0 / max(float(t.get('weight', 1.0)), 0.01)), reverse=True)[:k]
+
+
+def shortlist_templates(templates, avoid=(), exclude=(), k=SHORTLIST_SIZE, rng=random, latest_quota=LATEST_QUOTA):
     """Weighted random sample so every run sees a different mix of formats.
 
+    Up to latest_quota slots go to the newest Indian templates; the rest are filled
+    from evergreen desi + global formats.
     exclude: never offer (too tall this run / already tried today).
     avoid: recently used; only offered again if the pool would otherwise be too small.
     """
@@ -56,8 +140,10 @@ def shortlist_templates(templates, avoid=(), exclude=(), k=SHORTLIST_SIZE, rng=r
     pool = fresh if len(fresh) >= k else fresh + [t for t in allowed if str(t['id']) in avoid]
     if not pool:
         raise RuntimeError('Every template was excluded; no candidate can be built')
-    keyed = sorted(pool, key=lambda t: rng.random() ** (1.0 / max(float(t.get('weight', 1.0)), 0.01)), reverse=True)
-    picked = keyed[:k]
+    latest = [t for t in pool if t.get('group') == 'latest']
+    picked = _weighted_sample(latest, min(latest_quota, k), rng)
+    chosen = {id(t) for t in picked}
+    picked += _weighted_sample([t for t in pool if id(t) not in chosen], k - len(picked), rng)
     rng.shuffle(picked)
     return picked
 
@@ -134,7 +220,16 @@ def build_prompt(sources, templates, signals, rejected, recent):
             row['google_trend'] = s['trend']
             row['searches'] = s.get('traffic', 0)
         source_rows.append(row)
-    template_rows = [{'template_id': str(t['id']), 'name': t['name'], 'panels': int(t['panels']), **({'use_for': t['usage']} if t.get('usage') else {})} for t in templates]
+    template_rows = []
+    for t in templates:
+        row = {'template_id': str(t['id']), 'name': t['name'], 'panels': int(t['panels'])}
+        if t.get('usage'):
+            row['use_for'] = t['usage']
+        if t.get('group') == 'latest':
+            row['latest_indian_template_added'] = t.get('added')
+            if t.get('trending'):
+                row['trending_template'] = True
+        template_rows.append(row)
     chatter = [p['title'] for p in signals.get('meme_chatter', [])][:12]
     avoid = [{k: r.get(k) for k in ('topic', 'template_name', 'reason') if r.get(k)} for r in rejected[-8:]]
     return '\n'.join([
@@ -143,7 +238,7 @@ def build_prompt(sources, templates, signals, rejected, recent):
         '',
         'STEP 1 - TOPIC: pick one item from SOURCES. Strongly prefer items with a google_trend and high searches, then cricket, Bollywood/OTT, viral internet moments, tech launches and everyday money/office/college life. Skip dry policy or corporate news unless the everyday desi angle is obvious and funny.',
         'STEP 2 - JOKE: find a specific, observational angle that only works because of this news (fans, mummy-papa, Sharma ji ka beta, office WhatsApp group, hostel life, EMI, Swiggy/Zomato, IRCTC, etc). It must feel like something Indians would forward to their group chat today. No generic statements.',
-        'STEP 3 - FORMAT: choose the template from TEMPLATES whose format fits the joke structure (use_for notes help). Desi templates are great when the dialogue fits. Do NOT default to the same Western template every time.',
+        'STEP 3 - FORMAT: choose the template from TEMPLATES whose format fits the joke. Strongly prefer the LATEST Indian templates (latest_indian_template_added, newest first; trending_template = viral right now) because the page must feel current. Their name is the dialogue/moment shown in the picture: write the panel as the relatable situation so that moment lands as the punchline, and do not repeat the dialogue. Use an older or Western format only when it clearly fits better.',
         'MEME_CHATTER lists posts that are hot on Indian meme communities right now. Use it only to match current humour, slang and vibe. Never copy it.',
         '',
         'RULES: panel_text has exactly the template\'s panels count; each panel <= 65 characters, punchy setup/punchline, not a paragraph. caption <= 180 characters, Hinglish, conversational. hashtags: 3-5 relevant tags without digits. Never invent events, scores or figures. Do not put any digits anywhere in panel_text, caption or hashtags. No politics, religion, caste, tragedy, sexual content, harassment of real private people, or copying existing captions. Avoid topics/templates in AVOID.',
@@ -214,7 +309,7 @@ def concept(signals, rejected, request, recent=None, exclude=()):
 # ---------------------------------------------------------------- images
 
 def _download(url):
-    with requests.get(url, stream=True, timeout=25, allow_redirects=False) as response:
+    with requests.get(url, headers=UA, stream=True, timeout=25, allow_redirects=False) as response:
         response.raise_for_status()
         data = bytearray()
         for chunk in response.iter_content(65536):
@@ -233,8 +328,8 @@ def picture(template):
     else:
         url = template.get('image_url', '')
         host = urlparse(url)
-        if host.scheme != 'https' or host.hostname not in ('i.imgflip.com', 'drive.google.com'):
-            raise RuntimeError('Template URL must use HTTPS on i.imgflip.com or drive.google.com')
+        if host.scheme != 'https' or host.hostname not in IMAGE_HOSTS:
+            raise RuntimeError('Template URL must use HTTPS on an allowed host: ' + ', '.join(IMAGE_HOSTS))
         try:
             data = _download(url)
         except requests.HTTPError:
