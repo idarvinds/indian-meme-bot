@@ -705,5 +705,239 @@
     "posted_at": "2026-12-04T16:00:37+00:00",
     "ig_media_id": "18170870782490976",
     "post_now": false
+  },
+  {
+    "id": "meme_20261205_1",
+    "date": "2026-12-05",
+    "created_at": "2026-12-05T02:30:32+00:00",
+    "kind": "image",
+    "pillar": "tech_money",
+    "urgent": false,
+    "timely": true,
+    "topic": "India smartphone market contracts and upgrade pressure",
+    "caption": "New phone launch dekh liya, ab wapas purane phone ko cover se saaf karne ka samay aa gaya hai!\n\n#smartphone #tech #relatable #memes",
+    "panel_text": [
+      "Me seeing latest phone ads with AI features",
+      "My broken phone screen lasting another year"
+    ],
+    "hashtags": [
+      "#smartphone",
+      "#tech",
+      "#relatable",
+      "#memes"
+    ],
+    "template": {
+      "id": "84341851",
+      "name": "Evil Kermit",
+      "group": "global",
+      "panels": 2,
+      "image_url": "https://i.imgflip.com/1e7ql7.jpg",
+      "source": "Imgflip popularity feed"
+    },
+    "source": {
+      "title": "India's smartphone market contracts in 2026, pressure to persist next year - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV3JjeXpYb3B4NXYwVU5RN09TdnlQTVFnSk1rei1KNHBOazVPVGk5UFFTN0wyREhzQi1rVFdhWUFuem54akZsMkUxSmFmQUtodXJuck1SaFhfcEVrVmtjNE53VDlMUHA0VUZrQ1A5MEpCbDc2d3pSQmdhSkJoT3h2S3lmbjYyaTZILUUwenRGTXdfOUNNMU1YQlZ1ai1yMVQ3ZEdhaVNZTF9qamVTclRldlRSWl9nQ2dNYXpRcjNoRjN5RWhRVlBfZnRwNVZlcHAzbUV0TUlhcjLSAdgBQVVfeXFMT1dyY3l6WG9weDV2MFVOUTdPU3Z5UE1RZ0pNa3otSjRwTms1T1RpOVBRUzdMMkRIc0Ita1RXYVlBbnpueGpGbDJFMUphZkFLaHVybnJNUmhYX3BFa1ZrYzROd1Q5TFBwNFVGa0NQOTBKQmw3Nnd6UkJnYUpCaE94dkt5Zm42Mmk2SC1FMHp0Rk13XzlDTTFNWEJWdWotcjFUN2RHYWlTWUxfamplU3JUZXZUUlpfZ0NnTWF6UXIzaEYzeUVoUVZQX2Z0cDVWZXBwM21FdE1JYXIy?oc=5",
+      "feed": "tech_money_news"
+    },
+    "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV3JjeXpYb3B4NXYwVU5RN09TdnlQTVFnSk1rei1KNHBOazVPVGk5UFFTN0wyREhzQi1rVFdhWUFuem54akZsMkUxSmFmQUtodXJuck1SaFhfcEVrVmtjNE53VDlMUHA0VUZrQ1A5MEpCbDc2d3pSQmdhSkJoT3h2S3lmbjYyaTZILUUwenRGTXdfOUNNMU1YQlZ1ai1yMVQ3ZEdhaVNZTF9qamVTclRldlRSWl9nQ2dNYXpRcjNoRjN5RWhRVlBfZnRwNVZlcHAzbUV0TUlhcjLSAdgBQVVfeXFMT1dyY3l6WG9weDV2MFVOUTdPU3Z5UE1RZ0pNa3otSjRwTms1T1RpOVBRUzdMMkRIc0Ita1RXYVlBbnpueGpGbDJFMUphZkFLaHVybnJNUmhYX3BFa1ZrYzROd1Q5TFBwNFVGa0NQOTBKQmw3Nnd6UkJnYUpCaE94dkt5Zm42Mmk2SC1FMHp0Rk13XzlDTTFNWEJWdWotcjFUN2RHYWlTWUxfamplU3JUZXZUUlpfZ0NnTWF6UXIzaEYzeUVoUVZQX2Z0cDVWZXBwM21FdE1JYXIy?oc=5",
+    "why_relevant": "Reflects the current smartphone market slowdown trend in India where people are holding onto their old phones longer instead of upgrading.\nHeadline: India's smartphone market contracts in 2026, pressure to persist next year - Business Standard\nTemplate: Evil Kermit\nSource: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV3JjeXpYb3B4NXYwVU5RN09TdnlQTVFnSk1rei1KNHBOazVPVGk5UFFTN0wyREhzQi1rVFdhWUFuem54akZsMkUxSmFmQUtodXJuck1SaFhfcEVrVmtjNE53VDlMUHA0VUZrQ1A5MEpCbDc2d3pSQmdhSkJoT3h2S3lmbjYyaTZILUUwenRGTXdfOUNNMU1YQlZ1ai1yMVQ3ZEdhaVNZTF9qamVTclRldlRSWl9nQ2dNYXpRcjNoRjN5RWhRVlBfZnRwNVZlcHAzbUV0TUlhcjLSAdgBQVVfeXFMT1dyY3l6WG9weDV2MFVOUTdPU3Z5UE1RZ0pNa3otSjRwTms1T1RpOVBRUzdMMkRIc0Ita1RXYVlBbnpueGpGbDJFMUphZkFLaHVybnJNUmhYX3BFa1ZrYzROd1Q5TFBwNFVGa0NQOTBKQmw3Nnd6UkJnYUpCaE94dkt5Zm42Mmk2SC1FMHp0Rk13XzlDTTFNWEJWdWotcjFUN2RHYWlTWUxfamplU3JUZXZUUlpfZ0NnTWF6UXIzaEYzeUVoUVZQX2Z0cDVWZXBwM21FdE1JYXIy?oc=5",
+    "status": "pending",
+    "media_path": "generated/meme_20261205_1.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261205_1.jpg",
+    "telegram_message_id": 52
+  },
+  {
+    "id": "meme_20261205_2",
+    "date": "2026-12-05",
+    "created_at": "2026-12-05T02:30:54+00:00",
+    "kind": "image",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "Desi relatives judging the food at a family wedding",
+    "caption": "Every shaadi has this one uncle who thinks he is a Michelin star chef.\n\n#shaadiseason #desiwedding #relatives #foodie",
+    "panel_text": [
+      "Sharma uncle tasting the paneer at the wedding",
+      "Shaadi me paneer thoda kam namak wala hai re tu"
+    ],
+    "hashtags": [
+      "#shaadiseason",
+      "#desiwedding",
+      "#relatives",
+      "#foodie"
+    ],
+    "template": {
+      "id": "in-kya-gunda-banega",
+      "name": "Hera Pheri - Kya gunda banega re tu",
+      "group": "desi",
+      "panels": 2,
+      "image_url": "https://i.imgflip.com/2v9onc.jpg",
+      "source": "Imgflip user template (Hera Pheri still); review rights before publishing"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relating to the universal desi experience of food critique at shaadis by distant relatives is evergreen and resonates with all Indians.\nEvergreen joke\nTemplate: Hera Pheri - Kya gunda banega re tu",
+    "status": "pending",
+    "media_path": "generated/meme_20261205_2.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261205_2.jpg",
+    "telegram_message_id": 53
+  },
+  {
+    "id": "meme_20261205_3",
+    "date": "2026-12-05",
+    "created_at": "2026-12-05T02:31:04+00:00",
+    "kind": "image",
+    "pillar": "office",
+    "urgent": false,
+    "timely": false,
+    "topic": "Office manager scheduling a Friday evening team call",
+    "caption": "Every single Friday without fail. Weekend mood instantly ruined.\n\n#corporate #officelife #relatable #weekend",
+    "panel_text": [
+      "Log off on time or join this quick weekend sync call.",
+      "Manager: Just a quick sync at five PM."
+    ],
+    "hashtags": [
+      "#corporate",
+      "#officelife",
+      "#relatable",
+      "#weekend"
+    ],
+    "template": {
+      "id": "217743513",
+      "name": "UNO Draw 25 Cards",
+      "group": "global",
+      "panels": 2,
+      "image_url": "https://i.imgflip.com/3lmzyx.jpg",
+      "source": "Imgflip popularity feed"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Extremely relatable corporate experience across India where Friday evening meetings ruin weekend plans.\nEvergreen joke\nTemplate: UNO Draw 25 Cards",
+    "status": "pending",
+    "media_path": "generated/meme_20261205_3.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261205_3.jpg",
+    "telegram_message_id": 54
+  },
+  {
+    "id": "meme_20261205_4",
+    "date": "2026-12-05",
+    "created_at": "2026-12-05T02:31:15+00:00",
+    "kind": "image",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": true,
+    "topic": "Maatrubhumi box office collection and weekend movie plans",
+    "caption": "Weekend plan vs wallet reality! Tag that friend who always pays for popcorn.\n\n#bollywood #movies #weekend #relatable",
+    "panel_text": [
+      "Me watching the new movie on opening day",
+      "Realizing ticket prices went up again"
+    ],
+    "hashtags": [
+      "#bollywood",
+      "#movies",
+      "#weekend",
+      "#relatable"
+    ],
+    "template": {
+      "id": "27813981",
+      "name": "Hide the Pain Harold",
+      "group": "global",
+      "panels": 2,
+      "image_url": "https://i.imgflip.com/gk5el.jpg",
+      "source": "Imgflip popularity feed"
+    },
+    "source": {
+      "title": "Maatrubhumi box office collection day 1: Salman Khan has one of his lowest openings yet at ₹6 crore, barely beating Eetha | Bollywood - Hindustan Times",
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPeG5xNlZXWUtiLVBQeVJ3YjNJdnh3TjFUNW1yYVF6WEZvczZOTFBrS09pZFFBMGhkVm1VZ2tWYUxQSVcwcGp6UXZtVzFkcTQwY0w5b0gzNjlLSTYtSmMyT0xiMndqTVJqZW5xN3FzTVhBNXVWdGx2UTd2d2FPdnZoYkhrUVlYZ0FOZnNNczVmLVBXNkJEZ2l4NFFFaG1aV2JXZVNrMXhIX0k3VVZiLVUtNWJ2VG1VQ0Z1d09aTFpxQmUxeWVWdUlKemU4blB1YzdvcDdvYmlzMmpndE9zcFZuT0o0WS1sWFlaSzlMLTNGUVFBQ0YxVHFvbVJzb0tSRmtXLVM1MDk3VkF1T0NXZ2dpcU44OE1PX2xEQ3pWTUZ5cWxPYzRQeDdzbGxn0gGvAkFVX3lxTFBqSlNlalRTQXNZang5YmVvTGdLN0xWamFIejJ0alptTjM1aGpZWnc3ajlFZTFvbTJxQXhpQUM0eVMtNWJ4UHRMalRRb2V6S3hWS09oSHgwYUhfTnJGVm9XT19vWUFEUjRHTlBzWmpXeGFSdnZ6NGlvbGM4RDlVa0JZcEVOU3M1bjdJTW1FOXhJajZLdUE4YVpiX1FrdDVib2RLUmF5Q2g4SDFwODB0LVhpZHZ1LUpsLXRFdGpFNXZGc1FjOWJBN29mTEhsaFdfUjc4UzRSMVN2Rzh3WFI1bWRjNHNSZGlRREc0Zk5CZHJTekVYU2x2SnR4emkxbmVvUHBjR1BCY2hTU3pGeE1vcndrLWpQcG9la2hacGtYNTRPUE8xY3ZhZTRVeGY1c2FtQQ?oc=5",
+      "feed": "entertainment_news"
+    },
+    "source_url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPeG5xNlZXWUtiLVBQeVJ3YjNJdnh3TjFUNW1yYVF6WEZvczZOTFBrS09pZFFBMGhkVm1VZ2tWYUxQSVcwcGp6UXZtVzFkcTQwY0w5b0gzNjlLSTYtSmMyT0xiMndqTVJqZW5xN3FzTVhBNXVWdGx2UTd2d2FPdnZoYkhrUVlYZ0FOZnNNczVmLVBXNkJEZ2l4NFFFaG1aV2JXZVNrMXhIX0k3VVZiLVUtNWJ2VG1VQ0Z1d09aTFpxQmUxeWVWdUlKemU4blB1YzdvcDdvYmlzMmpndE9zcFZuT0o0WS1sWFlaSzlMLTNGUVFBQ0YxVHFvbVJzb0tSRmtXLVM1MDk3VkF1T0NXZ2dpcU44OE1PX2xEQ3pWTUZ5cWxPYzRQeDdzbGxn0gGvAkFVX3lxTFBqSlNlalRTQXNZang5YmVvTGdLN0xWamFIejJ0alptTjM1aGpZWnc3ajlFZTFvbTJxQXhpQUM0eVMtNWJ4UHRMalRRb2V6S3hWS09oSHgwYUhfTnJGVm9XT19vWUFEUjRHTlBzWmpXeGFSdnZ6NGlvbGM4RDlVa0JZcEVOU3M1bjdJTW1FOXhJajZLdUE4YVpiX1FrdDVib2RLUmF5Q2g4SDFwODB0LVhpZHZ1LUpsLXRFdGpFNXZGc1FjOWJBN29mTEhsaFdfUjc4UzRSMVN2Rzh3WFI1bWRjNHNSZGlRREc0Zk5CZHJTekVYU2x2SnR4emkxbmVvUHBjR1BCY2hTU3pGeE1vcndrLWpQcG9la2hacGtYNTRPUE8xY3ZhZTRVeGY1c2FtQQ?oc=5",
+    "why_relevant": "New movie releases causing major box office chatter and weekend watchlist discussions among fans.\nHeadline: Maatrubhumi box office collection day 1: Salman Khan has one of his lowest openings yet at ₹6 crore, barely beating Eetha | Bollywood - Hindustan Times\nTemplate: Hide the Pain Harold\nSource: https://news.google.com/rss/articles/CBMiqgJBVV95cUxPeG5xNlZXWUtiLVBQeVJ3YjNJdnh3TjFUNW1yYVF6WEZvczZOTFBrS09pZFFBMGhkVm1VZ2tWYUxQSVcwcGp6UXZtVzFkcTQwY0w5b0gzNjlLSTYtSmMyT0xiMndqTVJqZW5xN3FzTVhBNXVWdGx2UTd2d2FPdnZoYkhrUVlYZ0FOZnNNczVmLVBXNkJEZ2l4NFFFaG1aV2JXZVNrMXhIX0k3VVZiLVUtNWJ2VG1VQ0Z1d09aTFpxQmUxeWVWdUlKemU4blB1YzdvcDdvYmlzMmpndE9zcFZuT0o0WS1sWFlaSzlMLTNGUVFBQ0YxVHFvbVJzb0tSRmtXLVM1MDk3VkF1T0NXZ2dpcU44OE1PX2xEQ3pWTUZ5cWxPYzRQeDdzbGxn0gGvAkFVX3lxTFBqSlNlalRTQXNZang5YmVvTGdLN0xWamFIejJ0alptTjM1aGpZWnc3ajlFZTFvbTJxQXhpQUM0eVMtNWJ4UHRMalRRb2V6S3hWS09oSHgwYUhfTnJGVm9XT19vWUFEUjRHTlBzWmpXeGFSdnZ6NGlvbGM4RDlVa0JZcEVOU3M1bjdJTW1FOXhJajZLdUE4YVpiX1FrdDVib2RLUmF5Q2g4SDFwODB0LVhpZHZ1LUpsLXRFdGpFNXZGc1FjOWJBN29mTEhsaFdfUjc4UzRSMVN2Rzh3WFI1bWRjNHNSZGlRREc0Zk5CZHJTekVYU2x2SnR4emkxbmVvUHBjR1BCY2hTU3pGeE1vcndrLWpQcG9la2hacGtYNTRPUE8xY3ZhZTRVeGY1c2FtQQ?oc=5",
+    "status": "pending",
+    "media_path": "generated/meme_20261205_4.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261205_4.jpg",
+    "telegram_message_id": 55
+  },
+  {
+    "id": "meme_20261205_5",
+    "date": "2026-12-05",
+    "created_at": "2026-12-05T02:31:41+00:00",
+    "kind": "reel",
+    "pillar": "viral_trend",
+    "urgent": false,
+    "timely": true,
+    "topic": "TATA IPL Player Auction List Announced",
+    "caption": "Auction ka excitement alag hi level pe hai! 🏏😂\n\n#ipl #cricket #memes #trending",
+    "panel_text": [
+      "Me seeing my friends talking about forming an IPL fantasy team instead of studying for exams"
+    ],
+    "hashtags": [
+      "#ipl",
+      "#cricket",
+      "#memes",
+      "#trending"
+    ],
+    "template": {
+      "id": "in-bahar-khatarnak-log",
+      "name": "Bahar bohot khatarnak log hain",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://i.imgflip.com/521vu9.jpg",
+      "source": "Imgflip user template; review rights before publishing"
+    },
+    "source": {
+      "title": "TATA IPL 2027 Player Auction List Announced",
+      "link": "https://www.iplt20.com/news/article/tata-ipl-2027-player-auction-list-announced",
+      "feed": "google_trends",
+      "trend": "2027 ipl auction players list",
+      "traffic": 5000
+    },
+    "source_url": "https://www.iplt20.com/news/article/tata-ipl-2027-player-auction-list-announced",
+    "why_relevant": "The IPL player auction list always creates massive online buzz and excitement across India among cricket fans.\nGoogle trend: 2027 ipl auction players list (5,000+ searches)\nHeadline: TATA IPL 2027 Player Auction List Announced\nTemplate: Bahar bohot khatarnak log hain\nSource: https://www.iplt20.com/news/article/tata-ipl-2027-player-auction-list-announced",
+    "status": "pending",
+    "media_path": "generated/meme_20261205_5.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261205_5.mp4",
+    "telegram_message_id": 56
+  },
+  {
+    "id": "meme_20261205_6",
+    "date": "2026-12-05",
+    "created_at": "2026-12-05T02:31:52+00:00",
+    "kind": "reel",
+    "pillar": "cricket",
+    "urgent": false,
+    "timely": true,
+    "topic": "IPL auction player list discussion in family and friends WhatsApp groups",
+    "caption": "Jab tak auction khatam nahi hota, apna expert analysis chalu rahega.\n\n#ipl #cricket #auction #memes",
+    "panel_text": [
+      "Me explaining to family why picking an uncapped all-rounder changes the entire team auction strategy"
+    ],
+    "hashtags": [
+      "#ipl",
+      "#cricket",
+      "#auction",
+      "#memes"
+    ],
+    "template": {
+      "id": "133946291",
+      "name": "You know, I'm something of a scientist myself",
+      "group": "global",
+      "panels": 1,
+      "image_url": "https://i.imgflip.com/27qxmb.jpg",
+      "source": "Imgflip popularity feed"
+    },
+    "source": {
+      "title": "BCCI announce final player list for IPL 2027 mini auction",
+      "link": "https://www.royalchallengers.com/rcb-cricket-news/news/bcci-announce-final-player-list-for-ipl-2027-mini-auction",
+      "feed": "google_trends",
+      "trend": "2027 ipl auction players list",
+      "traffic": 5000
+    },
+    "source_url": "https://www.royalchallengers.com/rcb-cricket-news/news/bcci-announce-final-player-list-for-ipl-2027-mini-auction",
+    "why_relevant": "The IPL auction player list announcement is trending heavily with massive searches, sparking endless franchise discussions across every desi group chat.\nGoogle trend: 2027 ipl auction players list (5,000+ searches)\nHeadline: BCCI announce final player list for IPL 2027 mini auction\nTemplate: You know, I'm something of a scientist myself\nSource: https://www.royalchallengers.com/rcb-cricket-news/news/bcci-announce-final-player-list-for-ipl-2027-mini-auction",
+    "status": "pending",
+    "media_path": "generated/meme_20261205_6.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261205_6.mp4",
+    "telegram_message_id": 57
   }
 ]
