@@ -9,7 +9,8 @@
     ],
     "batch_done": true,
     "notices": [
-      "empty_13:00"
+      "empty_13:00",
+      "queue_low"
     ]
   },
   "seen_updates": [
