@@ -750,10 +750,11 @@
     },
     "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV3JjeXpYb3B4NXYwVU5RN09TdnlQTVFnSk1rei1KNHBOazVPVGk5UFFTN0wyREhzQi1rVFdhWUFuem54akZsMkUxSmFmQUtodXJuck1SaFhfcEVrVmtjNE53VDlMUHA0VUZrQ1A5MEpCbDc2d3pSQmdhSkJoT3h2S3lmbjYyaTZILUUwenRGTXdfOUNNMU1YQlZ1ai1yMVQ3ZEdhaVNZTF9qamVTclRldlRSWl9nQ2dNYXpRcjNoRjN5RWhRVlBfZnRwNVZlcHAzbUV0TUlhcjLSAdgBQVVfeXFMT1dyY3l6WG9weDV2MFVOUTdPU3Z5UE1RZ0pNa3otSjRwTms1T1RpOVBRUzdMMkRIc0Ita1RXYVlBbnpueGpGbDJFMUphZkFLaHVybnJNUmhYX3BFa1ZrYzROd1Q5TFBwNFVGa0NQOTBKQmw3Nnd6UkJnYUpCaE94dkt5Zm42Mmk2SC1FMHp0Rk13XzlDTTFNWEJWdWotcjFUN2RHYWlTWUxfamplU3JUZXZUUlpfZ0NnTWF6UXIzaEYzeUVoUVZQX2Z0cDVWZXBwM21FdE1JYXIy?oc=5",
     "why_relevant": "Reflects the current smartphone market slowdown trend in India where people are holding onto their old phones longer instead of upgrading.\nHeadline: India's smartphone market contracts in 2026, pressure to persist next year - Business Standard\nTemplate: Evil Kermit\nSource: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV3JjeXpYb3B4NXYwVU5RN09TdnlQTVFnSk1rei1KNHBOazVPVGk5UFFTN0wyREhzQi1rVFdhWUFuem54akZsMkUxSmFmQUtodXJuck1SaFhfcEVrVmtjNE53VDlMUHA0VUZrQ1A5MEpCbDc2d3pSQmdhSkJoT3h2S3lmbjYyaTZILUUwenRGTXdfOUNNMU1YQlZ1ai1yMVQ3ZEdhaVNZTF9qamVTclRldlRSWl9nQ2dNYXpRcjNoRjN5RWhRVlBfZnRwNVZlcHAzbUV0TUlhcjLSAdgBQVVfeXFMT1dyY3l6WG9weDV2MFVOUTdPU3Z5UE1RZ0pNa3otSjRwTms1T1RpOVBRUzdMMkRIc0Ita1RXYVlBbnpueGpGbDJFMUphZkFLaHVybnJNUmhYX3BFa1ZrYzROd1Q5TFBwNFVGa0NQOTBKQmw3Nnd6UkJnYUpCaE94dkt5Zm42Mmk2SC1FMHp0Rk13XzlDTTFNWEJWdWotcjFUN2RHYWlTWUxfamplU3JUZXZUUlpfZ0NnTWF6UXIzaEYzeUVoUVZQX2Z0cDVWZXBwM21FdE1JYXIy?oc=5",
-    "status": "pending",
+    "status": "approved",
     "media_path": "generated/meme_20261205_1.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261205_1.jpg",
-    "telegram_message_id": 52
+    "telegram_message_id": 52,
+    "approved_at": "2026-12-06T06:08:57+00:00"
   },
   {
     "id": "meme_20261205_2",
