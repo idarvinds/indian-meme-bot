@@ -981,10 +981,11 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relates to the universal corporate experience of receiving appreciation without any financial reward during annual appraisals.\nEvergreen joke\nTemplate: Mujhe ghar jaana hai",
-    "status": "pending",
+    "status": "approved",
     "media_path": "generated/meme_20261206_1.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261206_1.jpg",
-    "telegram_message_id": 63
+    "telegram_message_id": 63,
+    "approved_at": "2026-12-06T06:09:50+00:00"
   },
   {
     "id": "meme_20261206_2",
