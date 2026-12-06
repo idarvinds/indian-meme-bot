@@ -948,5 +948,232 @@
     "media_path": "generated/meme_20261205_6.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261205_6.mp4",
     "telegram_message_id": 57
+  },
+  {
+    "id": "meme_20261206_1",
+    "date": "2026-12-06",
+    "created_at": "2026-12-06T02:30:28+00:00",
+    "kind": "image",
+    "pillar": "office",
+    "urgent": false,
+    "timely": false,
+    "topic": "Office appraisal meeting where the manager gives high praise but zero hike",
+    "caption": "Praise full, pocket empty. Every appraisal season story ever!\n\n#corporatelife #officememes #appraisal #relatable",
+    "panel_text": [
+      "Manager: Aapka performance outstanding hai this year!",
+      "Me looking at my zero percent hike email"
+    ],
+    "hashtags": [
+      "#corporatelife",
+      "#officememes",
+      "#appraisal",
+      "#relatable"
+    ],
+    "template": {
+      "id": "in-mujhe-ghar-jaana-hai",
+      "name": "Mujhe ghar jaana hai",
+      "group": "desi",
+      "panels": 2,
+      "image_url": "https://i.imgflip.com/5wggng.jpg",
+      "source": "Imgflip user template; review rights before publishing"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the universal corporate experience of receiving appreciation without any financial reward during annual appraisals.\nEvergreen joke\nTemplate: Mujhe ghar jaana hai",
+    "status": "pending",
+    "media_path": "generated/meme_20261206_1.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261206_1.jpg",
+    "telegram_message_id": 63
+  },
+  {
+    "id": "meme_20261206_2",
+    "date": "2026-12-06",
+    "created_at": "2026-12-06T02:30:31+00:00",
+    "kind": "image",
+    "pillar": "regional",
+    "urgent": false,
+    "timely": false,
+    "topic": "Trying to explain directions in your home city using famous local landmarks instead of Google Maps",
+    "caption": "GPS can fail, but 'woh nile gate wale uncle ka ghar' is eternal.\n\n#relatable #desimemes #memes #desi",
+    "panel_text": [
+      "Using Google Maps for directions in your home city",
+      "Saying left se wo purani purani tapri ke paas se mud jana"
+    ],
+    "hashtags": [
+      "#relatable",
+      "#desimemes",
+      "#memes",
+      "#desi"
+    ],
+    "template": {
+      "id": "181913649",
+      "name": "Drake Hotline Bling",
+      "group": "global",
+      "panels": 2,
+      "image_url": "https://i.imgflip.com/30b1gx.jpg",
+      "source": "Imgflip popularity feed"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Every Indian city has its own landmark navigation system that locals understand instantly but GPS fails to decode.\nEvergreen joke\nTemplate: Drake Hotline Bling",
+    "status": "pending",
+    "media_path": "generated/meme_20261206_2.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261206_2.jpg",
+    "telegram_message_id": 64
+  },
+  {
+    "id": "meme_20261206_3",
+    "date": "2026-12-06",
+    "created_at": "2026-12-06T02:30:35+00:00",
+    "kind": "image",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": true,
+    "topic": "Jo Bache Hain Sang Samait Lo Netflix series compared to Karan Johar films",
+    "caption": "KJo aesthetic check failed successfully\n\n#OTT #Bollywood #Series #DesiMemes",
+    "panel_text": [
+      "Expecting heavy intense drama in new OTT show",
+      "Realizing it is just slow motion stares"
+    ],
+    "hashtags": [
+      "#OTT",
+      "#Bollywood",
+      "#Series",
+      "#DesiMemes"
+    ],
+    "template": {
+      "id": "in-ajay-devgn-sad",
+      "name": "Ajay Devgn sad",
+      "group": "desi",
+      "panels": 2,
+      "image_url": "https://i.imgflip.com/5c7i1s.jpg",
+      "source": "Imgflip user template; review rights before publishing"
+    },
+    "source": {
+      "title": "Jo Bache Hain Sang Samait Lo: Internet Compares Fawad Khan-Mahira Khan's Pakistani Series To Karan Johar's 2000s Films",
+      "link": "https://www.ndtv.com/entertainment/jo-bache-hain-sang-samait-lo-internet-compares-fawad-khan-mahira-khans-pakistani-series-to-karan-johars-2000s-films-12420945",
+      "feed": "google_trends",
+      "trend": "jo bachay hain sang samait lo netflix",
+      "traffic": 1000
+    },
+    "source_url": "https://www.ndtv.com/entertainment/jo-bache-hain-sang-samait-lo-internet-compares-fawad-khan-mahira-khans-pakistani-series-to-karan-johars-2000s-films-12420945",
+    "why_relevant": "Pakistani dramas and internet comparisons to early 2000s Karan Johar style romance are trending big among OTT viewers.\nGoogle trend: jo bachay hain sang samait lo netflix (1,000+ searches)\nHeadline: Jo Bache Hain Sang Samait Lo: Internet Compares Fawad Khan-Mahira Khan's Pakistani Series To Karan Johar's 2000s Films\nTemplate: Ajay Devgn sad\nSource: https://www.ndtv.com/entertainment/jo-bache-hain-sang-samait-lo-internet-compares-fawad-khan-mahira-khans-pakistani-series-to-karan-johars-2000s-films-12420945",
+    "status": "pending",
+    "media_path": "generated/meme_20261206_3.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261206_3.jpg",
+    "telegram_message_id": 65
+  },
+  {
+    "id": "meme_20261206_4",
+    "date": "2026-12-06",
+    "created_at": "2026-12-06T02:30:42+00:00",
+    "kind": "reel",
+    "pillar": "cricket",
+    "urgent": false,
+    "timely": true,
+    "topic": "Vaibhav Suryavanshi captaincy debut in domestic cricket",
+    "caption": "Real leadership test toh gully me shuru hota hai bhai! Tag that friend.\n\n#cricket #gullycricket #memes #desi",
+    "panel_text": [
+      "Jab colony ka sabse chhota bachha tumko gully cricket me captain bana de"
+    ],
+    "hashtags": [
+      "#cricket",
+      "#gullycricket",
+      "#memes",
+      "#desi"
+    ],
+    "template": {
+      "id": "in-abhi-maza-aayega",
+      "name": "Abhi maza aayega na bhidu",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://i.imgflip.com/5xtt3b.jpg",
+      "source": "Imgflip user template; review rights before publishing"
+    },
+    "source": {
+      "title": "वैभव सूर्यवंशी फिर रचेंगे इतिहास, विजय हजारे ट्रॉफी में होगा कप्तानी डेब्यू!",
+      "link": "https://www.jagran.com/cricket/bouncer-vaibhav-sooryavanshi-set-for-bihar-list-a-captaincy-in-vijay-hazare-trophy-2026-40459173.html",
+      "feed": "google_trends",
+      "trend": "विजय हजारे",
+      "traffic": 100
+    },
+    "source_url": "https://www.jagran.com/cricket/bouncer-vaibhav-sooryavanshi-set-for-bihar-list-a-captaincy-in-vijay-hazare-trophy-2026-40459173.html",
+    "why_relevant": "Trending young cricket prodigy making captaincy waves in domestic tournaments, highly relatable for Indian cricket fans.\nGoogle trend: विजय हजारे (100+ searches)\nHeadline: वैभव सूर्यवंशी फिर रचेंगे इतिहास, विजय हजारे ट्रॉफी में होगा कप्तानी डेब्यू!\nTemplate: Abhi maza aayega na bhidu\nSource: https://www.jagran.com/cricket/bouncer-vaibhav-sooryavanshi-set-for-bihar-list-a-captaincy-in-vijay-hazare-trophy-2026-40459173.html",
+    "status": "pending",
+    "media_path": "generated/meme_20261206_4.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261206_4.mp4",
+    "telegram_message_id": 66
+  },
+  {
+    "id": "meme_20261206_5",
+    "date": "2026-12-06",
+    "created_at": "2026-12-06T02:30:46+00:00",
+    "kind": "image",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "Desi parents comparing their child to Sharma ji ka beta during exam results",
+    "caption": "Relatable story of every middle-class Indian household during result season! Tag your childhood rival.\n\n#relatable #desi #memes #indian",
+    "panel_text": [
+      "When Sharma ji ka beta gets full marks",
+      "When you get passing marks and mummy says log kya kahenge"
+    ],
+    "hashtags": [
+      "#relatable",
+      "#desi",
+      "#memes",
+      "#indian"
+    ],
+    "template": {
+      "id": "in-yeh-bhedbhav-kyu",
+      "name": "Yeh bhedbhav kyu",
+      "group": "desi",
+      "panels": 2,
+      "image_url": "https://i.imgflip.com/3xhg9t.jpg",
+      "source": "Imgflip user template; review rights before publishing"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Every Indian student experiences the eternal Sharma ji ka beta comparison during exam and report card season.\nEvergreen joke\nTemplate: Yeh bhedbhav kyu",
+    "status": "pending",
+    "media_path": "generated/meme_20261206_5.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261206_5.jpg",
+    "telegram_message_id": 67
+  },
+  {
+    "id": "meme_20261206_6",
+    "date": "2026-12-06",
+    "created_at": "2026-12-06T02:30:52+00:00",
+    "kind": "reel",
+    "pillar": "festivals_seasons",
+    "urgent": false,
+    "timely": false,
+    "topic": "Winter morning struggle to wake up for office or college",
+    "caption": "Winter mornings are a different kind of emotional trauma every single day.\n\n#winter #relatable #morning #memes #corporate",
+    "panel_text": [
+      "Pata nahi subah alarm band karke wapas kambal me gaya ya sapna dekha"
+    ],
+    "hashtags": [
+      "#winter",
+      "#relatable",
+      "#morning",
+      "#memes",
+      "#corporate"
+    ],
+    "template": {
+      "id": "61520",
+      "name": "Futurama Fry",
+      "group": "global",
+      "panels": 1,
+      "image_url": "https://i.imgflip.com/1bgw.jpg",
+      "source": "Imgflip popularity feed"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Winter season morning blanket struggle is a timeless, universally relatable desi experience for students and office-goers alike.\nEvergreen joke\nTemplate: Futurama Fry",
+    "status": "pending",
+    "media_path": "generated/meme_20261206_6.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261206_6.mp4",
+    "telegram_message_id": 68
   }
 ]
