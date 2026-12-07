@@ -1183,5 +1183,239 @@
     "media_path": "generated/meme_20261206_6.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261206_6.mp4",
     "telegram_message_id": 68
+  },
+  {
+    "id": "meme_20261207_1",
+    "date": "2026-12-07",
+    "created_at": "2026-12-07T02:30:40+00:00",
+    "kind": "reel",
+    "pillar": "viral_trend",
+    "urgent": false,
+    "timely": true,
+    "topic": "Shashi Tharoor Flags Rs 38,000 Delhi-Kochi Airfares",
+    "caption": "Bank account balance dekh ke ab khud hi pankhe pe latakne ka mann karta hai\n\n#flight #travel #relatable #trending",
+    "panel_text": [
+      "Booking a flight ticket home for Diwali after seeing the final price tag"
+    ],
+    "hashtags": [
+      "#flight",
+      "#travel",
+      "#relatable",
+      "#trending"
+    ],
+    "template": {
+      "id": "imt-74376",
+      "name": "Matches to yuhi badnaam hai, aag to teri DP ne laga rakhi hai bhai",
+      "group": "latest",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/matches-to-yuhi-badnam-hai.webp",
+      "added": "2026-11-17",
+      "source": "indianmemetemplates.com, added 2026-11-17"
+    },
+    "source": {
+      "title": "Shashi Tharoor Flags Rs 38,000 Delhi-Kochi Airfares, Calls Situation 'Awful'",
+      "link": "https://www.ndtv.com/india-news/shashi-tharoor-flags-rs-38-000-delhi-kochi-airfares-calls-situation-awful-12423842",
+      "feed": "google_trends",
+      "trend": "shashi tharoor",
+      "traffic": 1000
+    },
+    "source_url": "https://www.ndtv.com/india-news/shashi-tharoor-flags-rs-38-000-delhi-kochi-airfares-calls-situation-awful-12423842",
+    "why_relevant": "Everyone in India is talking about skyrocketing domestic flight ticket prices during peak travel season.\nGoogle trend: shashi tharoor (1,000+ searches)\nHeadline: Shashi Tharoor Flags Rs 38,000 Delhi-Kochi Airfares, Calls Situation 'Awful'\nTemplate: Matches to yuhi badnaam hai, aag to teri DP ne laga rakhi hai bhai\nSource: https://www.ndtv.com/india-news/shashi-tharoor-flags-rs-38-000-delhi-kochi-airfares-calls-situation-awful-12423842",
+    "status": "pending",
+    "media_path": "generated/meme_20261207_1.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261207_1.mp4",
+    "telegram_message_id": 72
+  },
+  {
+    "id": "meme_20261207_2",
+    "date": "2026-12-07",
+    "created_at": "2026-12-07T02:30:44+00:00",
+    "kind": "image",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "Desi relative asking about your salary and marriage plans during a family function",
+    "caption": "Phupha ji ko lagta hai humara annual appraisal unke haath mein hi hai. Tag that one cousin!\n\n#relatives #shaadiseason #desi #family",
+    "panel_text": [
+      "Jab dur ke rishtedaar shaadi mein achanak aake pooche 'beta abhi kya chal raha hai life mein?'"
+    ],
+    "hashtags": [
+      "#relatives",
+      "#shaadiseason",
+      "#desi",
+      "#family"
+    ],
+    "template": {
+      "id": "imt-73838",
+      "name": "Boy Drinking Tea And Laughing",
+      "group": "latest",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/guy-drinking-tea-laughing.webp",
+      "added": "2026-11-12",
+      "source": "indianmemetemplates.com, added 2026-11-12"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Evergreen family gathering awkward relative questions that every Indian relates to.\nEvergreen joke\nTemplate: Boy Drinking Tea And Laughing",
+    "status": "pending",
+    "media_path": "generated/meme_20261207_2.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261207_2.jpg",
+    "telegram_message_id": 73
+  },
+  {
+    "id": "meme_20261207_3",
+    "date": "2026-12-07",
+    "created_at": "2026-12-07T02:30:48+00:00",
+    "kind": "image",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": true,
+    "topic": "Salman Khan's Maatrubhumi box office collection",
+    "caption": "Bhai ki movie aur logic ka dur dur tak koi rishta nahi hai! 🎬🍿\n\n#bollywood #salmankhan #memes #boxoffice",
+    "panel_text": [
+      "Logic leaving the theater after watching Salman bhai's latest box office action movie"
+    ],
+    "hashtags": [
+      "#bollywood",
+      "#salmankhan",
+      "#memes",
+      "#boxoffice"
+    ],
+    "template": {
+      "id": "imt-75108",
+      "name": "Chalo Rangeela Ji Chalo",
+      "group": "latest",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/chalo-rangeela-ji.webp",
+      "added": "2026-11-29",
+      "source": "indianmemetemplates.com, added 2026-11-29"
+    },
+    "source": {
+      "title": "‘Maatrubhumi’ starring Salman Khan rakes in Rs 11.75 crore at box office",
+      "link": "https://www.thehindu.com/videos/shorts/maatrubhumi-starring-salman-khan-rakes-in-rs-1175-crore-at-box-office/article71780740.ece",
+      "feed": "google_trends",
+      "trend": "bollywood box office collection",
+      "traffic": 200
+    },
+    "source_url": "https://www.thehindu.com/videos/shorts/maatrubhumi-starring-salman-khan-rakes-in-rs-1175-crore-at-box-office/article71780740.ece",
+    "why_relevant": "Salman Khan's movie box office collections and reviews are currently trending widely across entertainment news.\nGoogle trend: bollywood box office collection (200+ searches)\nHeadline: ‘Maatrubhumi’ starring Salman Khan rakes in Rs 11.75 crore at box office\nTemplate: Chalo Rangeela Ji Chalo\nSource: https://www.thehindu.com/videos/shorts/maatrubhumi-starring-salman-khan-rakes-in-rs-1175-crore-at-box-office/article71780740.ece",
+    "status": "pending",
+    "media_path": "generated/meme_20261207_3.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261207_3.jpg",
+    "telegram_message_id": 74
+  },
+  {
+    "id": "meme_20261207_4",
+    "date": "2026-12-07",
+    "created_at": "2026-12-07T02:30:53+00:00",
+    "kind": "reel",
+    "pillar": "tech_money",
+    "urgent": false,
+    "timely": true,
+    "topic": "Narayana Murthy advice to IT companies on employee layoffs",
+    "caption": "Jab bhi extra kaam bolo, employee yaad aate hain!\n\n#corporatelife #itjokes #officehumor #relatable",
+    "panel_text": [
+      "Me asking my manager for a little appraisal hike after working extra weekend shifts"
+    ],
+    "hashtags": [
+      "#corporatelife",
+      "#itjokes",
+      "#officehumor",
+      "#relatable"
+    ],
+    "template": {
+      "id": "imt-73746",
+      "name": "MC Stan Entry in Indias Got Latent",
+      "group": "latest",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/MC-Stan-latent-entry.webp",
+      "added": "2026-11-11",
+      "source": "indianmemetemplates.com, added 2026-11-11"
+    },
+    "source": {
+      "title": "Narayana Murthy: ఉద్యోగులను తొలగించొద్దు.. ఐటీ సంస్థలకు నారాయణమూర్తి సూచన",
+      "link": "https://www.eenadu.net/telugu-news/business/narayana-murthy-urges-it-firms-to-reskill-staff/0101/126222368",
+      "feed": "google_trends",
+      "trend": "ఎన్.ఆర్. నారాయణ మూర్తి",
+      "traffic": 100
+    },
+    "source_url": "https://www.eenadu.net/telugu-news/business/narayana-murthy-urges-it-firms-to-reskill-staff/0101/126222368",
+    "why_relevant": "IT veteran Narayana Murthy advising companies not to lay off employees is heavily discussed in tech and startup circles.\nGoogle trend: ఎన్.ఆర్. నారాయణ మూర్తి (100+ searches)\nHeadline: Narayana Murthy: ఉద్యోగులను తొలగించొద్దు.. ఐటీ సంస్థలకు నారాయణమూర్తి సూచన\nTemplate: MC Stan Entry in Indias Got Latent\nSource: https://www.eenadu.net/telugu-news/business/narayana-murthy-urges-it-firms-to-reskill-staff/0101/126222368",
+    "status": "pending",
+    "media_path": "generated/meme_20261207_4.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261207_4.mp4",
+    "telegram_message_id": 75
+  },
+  {
+    "id": "meme_20261207_5",
+    "date": "2026-12-07",
+    "created_at": "2026-12-07T02:30:57+00:00",
+    "kind": "image",
+    "pillar": "office",
+    "urgent": false,
+    "timely": false,
+    "topic": "Manager calling for a quick sync meeting on Friday evening",
+    "caption": "Every single Friday evening at standard IST closing hours. Tag your corporate friend!\n\n#corporate #officelife #relatable #memes",
+    "panel_text": [
+      "Manager: Just a quick two minute call before you log off for the weekend."
+    ],
+    "hashtags": [
+      "#corporate",
+      "#officelife",
+      "#relatable",
+      "#memes"
+    ],
+    "template": {
+      "id": "imt-74540",
+      "name": "Amitabh Bachchan Awkward Wave at Ranveer Singh at an Award Show",
+      "group": "latest",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Amitabh-Bachchan-Awkward-Wave-at-Ranveer-Singh.webp",
+      "added": "2026-11-19",
+      "source": "indianmemetemplates.com, added 2026-11-19"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Extremely relatable desi office life struggle that every corporate employee dreads before the weekend.\nEvergreen joke\nTemplate: Amitabh Bachchan Awkward Wave at Ranveer Singh at an Award Show",
+    "status": "pending",
+    "media_path": "generated/meme_20261207_5.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261207_5.jpg",
+    "telegram_message_id": 76
+  },
+  {
+    "id": "meme_20261207_6",
+    "date": "2026-12-07",
+    "created_at": "2026-12-07T02:31:00+00:00",
+    "kind": "image",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "Copying entire answers from the backbencher during semester exams",
+    "caption": "Backbencher savior complex is real during every single semester exam. Tag that one friend!\n\n#collegelife #exams #engineering #hostel",
+    "panel_text": [
+      "Me asking the backbencher to show his answer sheet",
+      "Tum ek baar phir se pura paper dikhane ki kripa karo"
+    ],
+    "hashtags": [
+      "#collegelife",
+      "#exams",
+      "#engineering",
+      "#hostel"
+    ],
+    "template": {
+      "id": "224015000",
+      "name": "Bernie Sanders Once Again Asking",
+      "group": "global",
+      "panels": 2,
+      "image_url": "https://i.imgflip.com/3pdf2w.png",
+      "source": "Imgflip popularity feed"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Evergreen college student struggle during semester exams when dependency on the backbencher hits peak desperation.\nEvergreen joke\nTemplate: Bernie Sanders Once Again Asking",
+    "status": "pending",
+    "media_path": "generated/meme_20261207_6.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261207_6.jpg",
+    "telegram_message_id": 77
   }
 ]
