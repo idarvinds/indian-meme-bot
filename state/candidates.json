@@ -1000,7 +1000,16 @@
     "approved_at": "2026-12-06T06:09:50+00:00",
     "posted_at": "2026-12-06T14:00:41+00:00",
     "ig_media_id": "18150247144571956",
-    "post_now": false
+    "post_now": false,
+    "insights_24h": {
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 0,
+      "score": 0.0
+    }
   },
   {
     "id": "meme_20261206_2",
