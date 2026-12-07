@@ -713,6 +713,15 @@
       "saved": 0,
       "views": 0,
       "score": 0.0
+    },
+    "insights_72h": {
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 0,
+      "score": 0.0
     }
   },
   {
@@ -1360,11 +1369,14 @@
     },
     "source_url": "https://www.eenadu.net/telugu-news/business/narayana-murthy-urges-it-firms-to-reskill-staff/0101/126222368",
     "why_relevant": "IT veteran Narayana Murthy advising companies not to lay off employees is heavily discussed in tech and startup circles.\nGoogle trend: ఎన్.ఆర్. నారాయణ మూర్తి (100+ searches)\nHeadline: Narayana Murthy: ఉద్యోగులను తొలగించొద్దు.. ఐటీ సంస్థలకు నారాయణమూర్తి సూచన\nTemplate: MC Stan Entry in Indias Got Latent\nSource: https://www.eenadu.net/telugu-news/business/narayana-murthy-urges-it-firms-to-reskill-staff/0101/126222368",
-    "status": "approved",
+    "status": "posted",
     "media_path": "generated/meme_20261207_4.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261207_4.mp4",
     "telegram_message_id": 75,
-    "approved_at": "2026-12-07T15:14:10+00:00"
+    "approved_at": "2026-12-07T15:14:10+00:00",
+    "posted_at": "2026-12-07T16:01:24+00:00",
+    "ig_media_id": "18024742700941386",
+    "post_now": false
   },
   {
     "id": "meme_20261207_5",
