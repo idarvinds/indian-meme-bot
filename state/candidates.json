@@ -757,7 +757,16 @@
     "approved_at": "2026-12-06T06:08:57+00:00",
     "posted_at": "2026-12-06T07:30:34+00:00",
     "ig_media_id": "17917796106473517",
-    "post_now": false
+    "post_now": false,
+    "insights_24h": {
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 0,
+      "score": 0.0
+    }
   },
   {
     "id": "meme_20261205_2",
