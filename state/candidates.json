@@ -1377,7 +1377,16 @@
     "approved_at": "2026-12-07T15:14:10+00:00",
     "posted_at": "2026-12-07T16:01:24+00:00",
     "ig_media_id": "18024742700941386",
-    "post_now": false
+    "post_now": false,
+    "insights_24h": {
+      "reach": 111,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 130,
+      "score": 0.0
+    }
   },
   {
     "id": "meme_20261207_5",
