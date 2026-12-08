@@ -24,7 +24,7 @@ from src import gifs, reels
 from src.crosspost import crosspost
 from src import telegram as tg
 from src.config import PUBLIC_BASE_URL, ROOT, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
-from src.instagram_publisher import engagement_score, insights as ig_insights, publish as ig_publish
+from src.instagram_publisher import available as ig_available, engagement_score, insights as ig_insights, publish as ig_publish
 from src.store import PILLARS, Store, hours_since, iso, now_ist, parse_iso, settings, today, utc_now
 
 MAX_ERRORS_PER_DAY = 8
@@ -347,7 +347,7 @@ class Engine:
                 tg.set_label(c, '⌛ Too old to post')
 
     def collect_insights(self, limit=6):
-        if not os.getenv('INSTAGRAM_ACCESS_TOKEN'):
+        if not ig_available():
             return
         changed = 0
         for c in self.st.candidates:

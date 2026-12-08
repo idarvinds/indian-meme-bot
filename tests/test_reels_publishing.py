@@ -77,3 +77,62 @@ class ReelLayoutTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class RouteTests(unittest.TestCase):
+    def setUp(self):
+        ig._page_ig_cache.clear()
+        self.p = [mock.patch.object(ig, 'INSTAGRAM_ACCESS_TOKEN', 'igtok'), mock.patch.object(ig, 'INSTAGRAM_USER_ID', '17'),
+                  mock.patch.dict(ig.os.environ, {'FACEBOOK_PAGE_ID': 'P1', 'FACEBOOK_PAGE_ACCESS_TOKEN': 'pagetok'})]
+        for p in self.p:
+            p.start()
+
+    def tearDown(self):
+        for p in self.p:
+            p.stop()
+
+    def test_page_token_route_is_used_first(self):
+        posts = []
+
+        def get(url, params=None, timeout=None):
+            if url.endswith('/P1'):
+                return FakeResponse({'instagram_business_account': {'id': '99'}})
+            return FakeResponse({'status_code': 'FINISHED'})
+
+        def post(url, data=None, timeout=None):
+            posts.append((url, dict(data)))
+            return FakeResponse({'id': 'C1'} if url.endswith('/media') else {'id': 'M1'})
+        with mock.patch.object(ig.requests, 'get', side_effect=get), mock.patch.object(ig.requests, 'post', side_effect=post):
+            self.assertEqual(ig.publish({'kind': 'image', 'caption': 'x'}, 'https://x/i.jpg'), 'M1')
+        self.assertTrue(posts[0][0].startswith(ig.FB_GRAPH + '/99/media'))
+        self.assertEqual(posts[0][1]['access_token'], 'pagetok')
+
+    def test_falls_back_to_instagram_token_and_redacts_both(self):
+        posts = []
+
+        def get(url, params=None, timeout=None):
+            if url.endswith('/P1'):
+                return FakeResponse({'instagram_business_account': {'id': '99'}})
+            return FakeResponse({'status_code': 'FINISHED'})
+
+        def post(url, data=None, timeout=None):
+            posts.append(url)
+            if url.startswith(ig.FB_GRAPH):
+                return FakeResponse({'error': {'message': 'no permission for pagetok'}}, ok=False, status=403)
+            return FakeResponse({'id': 'C1'} if url.endswith('/media') else {'id': 'M2'})
+        with mock.patch.object(ig.requests, 'get', side_effect=get), mock.patch.object(ig.requests, 'post', side_effect=post):
+            self.assertEqual(ig.publish({'kind': 'image', 'caption': 'x'}, 'https://x/i.jpg'), 'M2')
+        self.assertTrue(posts[-1].startswith(ig.GRAPH_API + '/17/media_publish'))
+
+        def fail(url, data=None, timeout=None):
+            return FakeResponse({'error': {'message': 'bad pagetok igtok'}}, ok=False, status=400)
+        with mock.patch.object(ig.requests, 'get', side_effect=get), mock.patch.object(ig.requests, 'post', side_effect=fail):
+            with self.assertRaises(RuntimeError) as caught:
+                ig.publish({'kind': 'image', 'caption': 'x'}, 'https://x/i.jpg')
+        self.assertNotIn('pagetok', str(caught.exception))
+        self.assertNotIn('igtok', str(caught.exception))
+        self.assertIn('page token', str(caught.exception))
+
+    def test_page_without_linked_instagram_uses_instagram_token_only(self):
+        with mock.patch.object(ig.requests, 'get', return_value=FakeResponse({'id': 'P1'})):
+            self.assertEqual([r[0] for r in ig.routes()], ['Instagram token'])

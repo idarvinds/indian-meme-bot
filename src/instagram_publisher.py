@@ -1,15 +1,63 @@
-"""Instagram Graph API: publish images and Reels, read per-post insights."""
+"""Instagram Graph API: publish images and Reels, read per-post insights.
+
+Two routes reach the account:
+* the Facebook Page token on graph.facebook.com (never expires; needs the Instagram account
+  linked to the Page and the instagram_basic + instagram_content_publish permissions), and
+* the Instagram-login token on graph.instagram.com (expires, and Meta can revoke it).
+The Page route is tried first; if it is unavailable or refused, the Instagram token is used.
+"""
+import os
 import time
 
 import requests
 
 from src.config import GRAPH_API, INSTAGRAM_ACCESS_TOKEN, INSTAGRAM_USER_ID
 
+FB_GRAPH = 'https://graph.facebook.com/v26.0'
+_page_ig_cache = {}
+
 INSIGHT_METRIC_SETS = (
     ('reach', 'likes', 'comments', 'shares', 'saved', 'views'),
     ('reach', 'likes', 'comments', 'shares', 'saved'),
     ('reach', 'likes', 'comments', 'saved'),
 )
+
+
+def _env(name):
+    return os.getenv(name, '').strip()
+
+
+def _secrets():
+    return [t for t in (INSTAGRAM_ACCESS_TOKEN, _env('FACEBOOK_PAGE_ACCESS_TOKEN')) if t]
+
+
+def _page_instagram_id(page, token):
+    """The Instagram business account linked to the Facebook Page, or None."""
+    key = (page, token)
+    if key not in _page_ig_cache:
+        try:
+            payload = requests.get(f'{FB_GRAPH}/{page}', params={'fields': 'instagram_business_account', 'access_token': token}, timeout=30).json()
+            _page_ig_cache[key] = (payload.get('instagram_business_account') or {}).get('id')
+        except (requests.RequestException, ValueError):
+            _page_ig_cache[key] = None
+    return _page_ig_cache[key]
+
+
+def routes():
+    """[(label, api, instagram_user_id, token)] in the order to try them."""
+    found = []
+    page, page_token = _env('FACEBOOK_PAGE_ID'), _env('FACEBOOK_PAGE_ACCESS_TOKEN')
+    if page and page_token and _env('INSTAGRAM_VIA_PAGE').lower() != 'false':
+        ig_id = _page_instagram_id(page, page_token)
+        if ig_id:
+            found.append(('page token', FB_GRAPH, ig_id, page_token))
+    if INSTAGRAM_ACCESS_TOKEN and INSTAGRAM_USER_ID:
+        found.append(('Instagram token', GRAPH_API, INSTAGRAM_USER_ID, INSTAGRAM_ACCESS_TOKEN))
+    return found
+
+
+def available():
+    return bool(routes())
 
 
 def _check(response, what):
@@ -19,26 +67,37 @@ def _check(response, what):
         payload = {}
     if not response.ok:
         message = str(payload.get('error', {}).get('message', response.text[:200]))
-        if INSTAGRAM_ACCESS_TOKEN:
-            message = message.replace(INSTAGRAM_ACCESS_TOKEN, '[REDACTED]')
+        for secret in _secrets():
+            message = message.replace(secret, '[REDACTED]')
         raise RuntimeError('Instagram ' + what + ' failed (HTTP ' + str(response.status_code) + '): ' + message)
     return payload
 
 
 def publish(candidate, media_url, sleep=time.sleep):
     """Create a container, wait until Instagram has processed it, publish. Returns the media ID."""
-    if not INSTAGRAM_ACCESS_TOKEN or not INSTAGRAM_USER_ID:
-        raise RuntimeError('Missing INSTAGRAM_ACCESS_TOKEN or INSTAGRAM_USER_ID secret')
-    data = {'caption': candidate['caption'], 'access_token': INSTAGRAM_ACCESS_TOKEN}
+    options = routes()
+    if not options:
+        raise RuntimeError('Missing Instagram credentials: link Instagram to the Facebook Page token or set INSTAGRAM_ACCESS_TOKEN and INSTAGRAM_USER_ID')
+    errors = []
+    for label, api, user, token in options:
+        try:
+            return _publish(candidate, media_url, api, user, token, sleep)
+        except RuntimeError as error:
+            errors.append(f'{label}: {error}' if len(options) > 1 else str(error))
+    raise RuntimeError(' | '.join(errors))
+
+
+def _publish(candidate, media_url, api, user, token, sleep):
+    data = {'caption': candidate['caption'], 'access_token': token}
     is_reel = candidate.get('kind') == 'reel'
     if is_reel:
         data.update(media_type='REELS', video_url=media_url, share_to_feed='true')
     else:
         data['image_url'] = media_url
-    container = _check(requests.post(f'{GRAPH_API}/{INSTAGRAM_USER_ID}/media', data=data, timeout=60), 'container')['id']
+    container = _check(requests.post(f'{api}/{user}/media', data=data, timeout=60), 'container')['id']
     attempts, wait = (40, 15) if is_reel else (12, 5)
     for _ in range(attempts):
-        status = _check(requests.get(f'{GRAPH_API}/{container}', params={'fields': 'status_code,status', 'access_token': INSTAGRAM_ACCESS_TOKEN}, timeout=30), 'status')
+        status = _check(requests.get(f'{api}/{container}', params={'fields': 'status_code,status', 'access_token': token}, timeout=30), 'status')
         code = status.get('status_code')
         if code == 'FINISHED':
             break
@@ -47,15 +106,16 @@ def publish(candidate, media_url, sleep=time.sleep):
         sleep(wait)
     else:
         raise TimeoutError('Instagram media container did not become ready')
-    published = _check(requests.post(f'{GRAPH_API}/{INSTAGRAM_USER_ID}/media_publish', data={'creation_id': container, 'access_token': INSTAGRAM_ACCESS_TOKEN}, timeout=60), 'publish')
+    published = _check(requests.post(f'{api}/{user}/media_publish', data={'creation_id': container, 'access_token': token}, timeout=60), 'publish')
     return published.get('id')
 
 
 def insights(media_id):
     """Per-post metrics; tries smaller metric sets if the account/API version rejects one."""
     last_error = None
-    for metrics in INSIGHT_METRIC_SETS:
-        response = requests.get(f'{GRAPH_API}/{media_id}/insights', params={'metric': ','.join(metrics), 'access_token': INSTAGRAM_ACCESS_TOKEN}, timeout=30)
+    attempts = [(api, token, metrics) for _, api, _, token in routes() for metrics in INSIGHT_METRIC_SETS]
+    for api, token, metrics in attempts:
+        response = requests.get(f'{api}/{media_id}/insights', params={'metric': ','.join(metrics), 'access_token': token}, timeout=30)
         try:
             payload = _check(response, 'insights')
         except RuntimeError as error:
