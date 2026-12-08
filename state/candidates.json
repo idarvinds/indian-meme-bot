@@ -1639,11 +1639,12 @@
     },
     "source_url": "https://www.thehindu.com/business/markets/markets-climb-in-early-trade-on-buying-in-it-stocks/article71785806.ece",
     "why_relevant": "IT stocks pushing markets up is a major daily discussion point among working professionals and retail investors across India.\nGoogle trend: gift nifty live (5,000+ searches)\nHeadline: Markets climb in early trade on buying in IT stocks\nTemplate: Monkey Puppet\nSource: https://www.thehindu.com/business/markets/markets-climb-in-early-trade-on-buying-in-it-stocks/article71785806.ece",
-    "status": "approved",
+    "status": "publish_failed",
     "media_path": "generated/meme_20261208_5.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261208_5.jpg",
     "telegram_message_id": 86,
-    "approved_at": "2026-12-08T05:56:20+00:00"
+    "approved_at": "2026-12-08T05:56:20+00:00",
+    "error": "Instagram container failed (HTTP 400): Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
   },
   {
     "id": "meme_20261208_6",
