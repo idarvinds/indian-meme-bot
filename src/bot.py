@@ -21,6 +21,7 @@ import requests
 
 from src import generate_meme as generator
 from src import gifs, reels
+from src.crosspost import crosspost
 from src import telegram as tg
 from src.config import PUBLIC_BASE_URL, ROOT, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
 from src.instagram_publisher import engagement_score, insights as ig_insights, publish as ig_publish
@@ -286,9 +287,18 @@ class Engine:
             self.st.save()
             return False
         c.update(status='posted', posted_at=iso(), ig_media_id=media_id, post_now=False)
-        tg.set_label(c, '📸 Posted ' + now_ist().strftime('%d %b %H:%M'))
         self.st.save()
         print('Published', c['id'], 'as', media_id)
+        results = crosspost(c, url, str(ROOT / c['media_path']) if c.get('media_path') else '')
+        if results:
+            c['crossposts'] = results
+            failed = {k: v['error'] for k, v in results.items() if 'error' in v}
+            for platform, error in failed.items():
+                tg.notify('⚠️ Posted on Instagram, but ' + {'facebook': 'Facebook', 'x': 'X'}[platform] + ' failed for ' + c['id'] + ': ' + error)
+            print('Cross-posted', c['id'], {k: ('error' if 'error' in v else v['id']) for k, v in results.items()})
+        marks = ''.join(' · ' + {'facebook': 'FB', 'x': 'X'}[k] + (' ✓' if 'id' in v else ' ✗') for k, v in results.items())
+        tg.set_label(c, '📸 Posted ' + now_ist().strftime('%d %b %H:%M') + ' · IG ✓' + marks)
+        self.st.save()
         return True
 
     def pick_next(self):

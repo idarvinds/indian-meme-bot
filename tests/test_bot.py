@@ -95,11 +95,29 @@ class EngineTests(unittest.TestCase):
         self.assertEqual(self.st.get('meme_x_1')['status'], 'pending')
 
     def test_post_now_publishes_immediately(self):
-        with mock.patch.object(self.engine, 'media_url', return_value='https://x/1.jpg'), mock.patch.object(bot, 'ig_publish', return_value='IG1') as pub:
+        with mock.patch.object(self.engine, 'media_url', return_value='https://x/1.jpg'), mock.patch.object(bot, 'ig_publish', return_value='IG1') as pub, \
+                mock.patch.object(bot, 'crosspost', return_value={}):
             self.engine.handle_updates([tap(1, 'n', 'meme_x_1', 101)])
         pub.assert_called_once()
         self.assertEqual(self.st.get('meme_x_1')['status'], 'posted')
         self.assertEqual(self.st.get('meme_x_1')['ig_media_id'], 'IG1')
+
+    def test_crosspost_runs_after_instagram_and_labels_results(self):
+        with mock.patch.object(self.engine, 'media_url', return_value='https://x/1.jpg'), mock.patch.object(bot, 'ig_publish', return_value='IG1'), \
+                mock.patch.object(bot, 'crosspost', return_value={'facebook': {'id': 'F1'}, 'x': {'error': 'no credits'}}) as cross:
+            self.assertTrue(self.engine.publish(self.st.get('meme_x_1')))
+        c = self.st.get('meme_x_1')
+        self.assertEqual(c['status'], 'posted')
+        self.assertEqual(c['crossposts']['facebook'], {'id': 'F1'})
+        self.assertTrue(cross.call_args.args[1] == 'https://x/1.jpg')
+        self.assertTrue(any('X failed' in str(d) and 'no credits' in str(d) for m, d in self.rec.calls if m == 'notify'))
+        self.assertIn('IG ✓ · FB ✓ · X ✗', self.rec.labels()[-1])
+
+    def test_instagram_failure_means_no_crosspost(self):
+        with mock.patch.object(self.engine, 'media_url', return_value='https://x/1.jpg'), mock.patch.object(bot, 'ig_publish', side_effect=RuntimeError('ig down')), \
+                mock.patch.object(bot, 'crosspost') as cross:
+            self.assertFalse(self.engine.publish(self.st.get('meme_x_1')))
+        cross.assert_not_called()
 
     def test_queue_order_urgent_then_timely_then_evergreen_and_alternates_kind(self):
         self.st.candidates = [

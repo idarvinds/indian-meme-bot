@@ -35,7 +35,7 @@ Start a private chat with your bot, send `/start`, then use:
 | `/retry <id>` | re-queue a meme whose publishing failed |
 | `/pause` / `/resume` | stop / restart generating and posting |
 
-## Setup (all free)
+## Setup (free, except optional X posting)
 
 ### 1. Repository secrets and variables
 **Settings → Secrets and variables → Actions**
@@ -59,7 +59,22 @@ GitHub's own schedule often runs hours late, so a free Cloudflare Worker (`worke
 
 To go back to polling mode, call Telegram's `deleteWebhook` for your bot.
 
-### 3. Tune it
+### 3. Cross-post to Facebook and X (optional)
+When a meme goes live on Instagram, the bot can post the same image or Reel to a Facebook Page and to X. Each platform is switched on by its own repository variable. A failure on one never affects Instagram or the other, and you get a Telegram notice about it. The approval post's label then shows `IG ✓ · FB ✓ · X ✓`.
+
+**Facebook Page (free)**
+1. You need a Facebook Page, ideally the one linked to your Instagram account.
+2. In Meta's Graph API Explorer (developers.facebook.com/tools/explorer), pick your app and generate a User token with `pages_show_list`, `pages_read_engagement` and `pages_manage_posts`. Extend it to a long-lived token in the Access Token Debugger.
+3. Call `GET /me/accounts` with that token. The entry for your Page has its `id` and an `access_token`; a Page token made from a long-lived user token does not expire.
+4. Add secrets `FACEBOOK_PAGE_ID` and `FACEBOOK_PAGE_ACCESS_TOKEN`, and variable `FACEBOOK_PUBLISH_ENABLED=true`.
+
+**X (paid per post)**
+X closed its free API tier to new developers in February 2026; posting is billed per post from prepaid credits. At 3 memes a day that is roughly 90 posts a month; check the current per-post and media-upload prices in the X Developer Console and set a spending limit there.
+1. At console.x.com create an app, set its user authentication to **Read and write**, buy credits and set a spending limit.
+2. Generate the **API Key and Secret** and, for your own account, the **Access Token and Secret** (OAuth 1.0a; these don't expire).
+3. Add secrets `X_API_KEY`, `X_API_SECRET`, `X_ACCESS_TOKEN`, `X_ACCESS_TOKEN_SECRET`, and variable `X_PUBLISH_ENABLED=true`.
+
+### 4. Tune it
 Edit `config/settings.json`:
 
 | Setting | Default | Meaning |
@@ -80,6 +95,8 @@ Edit `config/settings.json`:
 | Gemini | ~10–25 requests | check aistudio.google.com/rate-limit |
 | GIPHY (optional) | ~10 searches | 100/hour beta key |
 | Instagram API | 3–6 posts | 50–100 posts / 24h |
+| Facebook Page API | 3–6 posts | free |
+| X API (optional) | 3–6 posts | paid per post (prepaid credits) |
 
 Media older than 14 days is deleted from `generated/` so the Pages site stays small.
 
