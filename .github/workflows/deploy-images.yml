@@ -1,5 +1,5 @@
 name: Deploy meme images to GitHub Pages
-# Publishes only generated/*.jpg and *.mp4 (never source, state or secrets) so Instagram
+# Publishes only generated/*.jpg and *.mp4 plus site/privacy.html (never source, state or secrets) so Instagram
 # can fetch them. Started by the bot after it creates new media.
 on:
   workflow_dispatch:
@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/deploy-images.yml'
+      - 'site/**'
 permissions:
   contents: read
   pages: write
@@ -30,6 +31,7 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/meme-site/generated"
           find generated -maxdepth 1 -type f \( -name '*.jpg' -o -name '*.mp4' \) -exec cp {} "$RUNNER_TEMP/meme-site/generated/" \;
+          cp site/privacy.html "$RUNNER_TEMP/meme-site/privacy.html"
           touch "$RUNNER_TEMP/meme-site/.nojekyll"
           printf '%s' '<!doctype html><title>Meme images</title>' > "$RUNNER_TEMP/meme-site/index.html"
       - uses: actions/configure-pages@v5
