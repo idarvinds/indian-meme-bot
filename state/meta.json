@@ -9,7 +9,8 @@
     ],
     "batch_done": true,
     "notices": [
-      "empty_13:00"
+      "empty_13:00",
+      "queue_low"
     ]
   },
   "seen_updates": [
@@ -22,6 +23,6 @@
     711578791,
     711578792
   ],
-  "breaking_checked_at": "2026-12-08T11:20:34+00:00",
+  "breaking_checked_at": "2026-12-08T12:30:28+00:00",
   "breaking_terms": []
 }
