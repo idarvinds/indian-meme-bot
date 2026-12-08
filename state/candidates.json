@@ -1594,10 +1594,11 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relatable evergreen college struggle regarding practical exams and viva anxiety.\nEvergreen joke\nTemplate: Waiting Skeleton",
-    "status": "pending",
+    "status": "approved",
     "media_path": "generated/meme_20261208_4.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261208_4.mp4",
-    "telegram_message_id": 85
+    "telegram_message_id": 85,
+    "approved_at": "2026-12-08T05:56:19+00:00"
   },
   {
     "id": "meme_20261208_5",
@@ -1637,10 +1638,11 @@
     },
     "source_url": "https://www.thehindu.com/business/markets/markets-climb-in-early-trade-on-buying-in-it-stocks/article71785806.ece",
     "why_relevant": "IT stocks pushing markets up is a major daily discussion point among working professionals and retail investors across India.\nGoogle trend: gift nifty live (5,000+ searches)\nHeadline: Markets climb in early trade on buying in IT stocks\nTemplate: Monkey Puppet\nSource: https://www.thehindu.com/business/markets/markets-climb-in-early-trade-on-buying-in-it-stocks/article71785806.ece",
-    "status": "pending",
+    "status": "approved",
     "media_path": "generated/meme_20261208_5.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261208_5.jpg",
-    "telegram_message_id": 86
+    "telegram_message_id": 86,
+    "approved_at": "2026-12-08T05:56:20+00:00"
   },
   {
     "id": "meme_20261208_6",
