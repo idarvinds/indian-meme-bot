@@ -1449,5 +1449,237 @@
     "media_path": "generated/meme_20261207_6.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261207_6.jpg",
     "telegram_message_id": 77
+  },
+  {
+    "id": "meme_20261208_1",
+    "date": "2026-12-08",
+    "created_at": "2026-12-08T02:30:47+00:00",
+    "kind": "image",
+    "pillar": "cricket",
+    "urgent": false,
+    "timely": true,
+    "topic": "Kolkata Knight Riders captaincy discussion and player retention drama",
+    "caption": "KKR fans every single morning before the mega auction be like! Tag a die-hard Knight Riders fan.\n\n#ipl #kkr #cricketfans #memes",
+    "panel_text": [
+      "Jab aap soch rahe ho ki team ka naya captain announce ho gaya",
+      "Par management phir se naya trial aur rumor shuru kar de"
+    ],
+    "hashtags": [
+      "#ipl",
+      "#kkr",
+      "#cricketfans",
+      "#memes"
+    ],
+    "template": {
+      "id": "in-ab-tak-aa-jana-chahiye",
+      "name": "Ab tak toh usko aa jana chahiye tha",
+      "group": "desi",
+      "panels": 2,
+      "image_url": "https://i.imgflip.com/4g03qb.jpg",
+      "source": "Imgflip user template (Hera Pheri still); review rights before publishing"
+    },
+    "source": {
+      "title": "কেকেআরের অধিনায়ক হতে রাজি নন রিঙ্কু, খবর দিলেন প্রাক্তন ক্রিকেটার, কাকে নেতৃত্বের ভার দেবে শাহরুখের দল, শুরু জল্পনা",
+      "link": "https://www.anandabazar.com/sports/cricket/rinku-singh-doesnt-want-to-become-kkr-captain-says-aakash-chopra-dgtl/cid/1731453",
+      "feed": "google_trends",
+      "trend": "কলকাতা নাইট রাইডার্স",
+      "traffic": 100
+    },
+    "source_url": "https://www.anandabazar.com/sports/cricket/rinku-singh-doesnt-want-to-become-kkr-captain-says-aakash-chopra-dgtl/cid/1731453",
+    "why_relevant": "It touches upon the ongoing intense fan discussions and media speculations around IPL team captaincy choices and player retentions.\nGoogle trend: কলকাতা নাইট রাইডার্স (100+ searches)\nHeadline: কেকেআরের অধিনায়ক হতে রাজি নন রিঙ্কু, খবর দিলেন প্রাক্তন ক্রিকেটার, কাকে নেতৃত্বের ভার দেবে শাহরুখের দল, শুরু জল্পনা\nTemplate: Ab tak toh usko aa jana chahiye tha\nSource: https://www.anandabazar.com/sports/cricket/rinku-singh-doesnt-want-to-become-kkr-captain-says-aakash-chopra-dgtl/cid/1731453",
+    "status": "pending",
+    "media_path": "generated/meme_20261208_1.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261208_1.jpg",
+    "telegram_message_id": 82
+  },
+  {
+    "id": "meme_20261208_2",
+    "date": "2026-12-08",
+    "created_at": "2026-12-08T02:30:51+00:00",
+    "kind": "image",
+    "pillar": "office",
+    "urgent": false,
+    "timely": false,
+    "topic": "Office appraisal cycle and the reality of annual salary hikes",
+    "caption": "Pura saal ghiswa lo bas, hike ke naam par chai-samosa budget dete hain!\n\n#corporate #office #appraisal #hike",
+    "panel_text": [
+      "Manager: Aapka appraisal me performance bohot accha raha hai",
+      "Hike amount checking in bank account after appraisal"
+    ],
+    "hashtags": [
+      "#corporate",
+      "#office",
+      "#appraisal",
+      "#hike"
+    ],
+    "template": {
+      "id": "in-kya-gunda-banega",
+      "name": "Hera Pheri - Kya gunda banega re tu",
+      "group": "desi",
+      "panels": 2,
+      "image_url": "https://i.imgflip.com/2v9onc.jpg",
+      "source": "Imgflip user template (Hera Pheri still); review rights before publishing"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the universal corporate experience of expecting a big promotion and getting a minuscule hike instead.\nEvergreen joke\nTemplate: Hera Pheri - Kya gunda banega re tu",
+    "status": "pending",
+    "media_path": "generated/meme_20261208_2.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261208_2.jpg",
+    "telegram_message_id": 83
+  },
+  {
+    "id": "meme_20261208_3",
+    "date": "2026-12-08",
+    "created_at": "2026-12-08T02:30:58+00:00",
+    "kind": "reel",
+    "pillar": "food",
+    "urgent": false,
+    "timely": false,
+    "topic": "Ordering food online and realizing the final bill is double the menu price due to taxes and delivery fees",
+    "caption": "Itna tax toh government bhi nahi leti bhai, dil toot jata hai.\n\n#swiggy #zomato #foodie #relatable #desi",
+    "panel_text": [
+      "When food app shows items at cheap price but final bill includes tax delivery fee and handling fee"
+    ],
+    "hashtags": [
+      "#swiggy",
+      "#zomato",
+      "#foodie",
+      "#relatable",
+      "#desi"
+    ],
+    "template": {
+      "id": "123999232",
+      "name": "The Scroll Of Truth",
+      "group": "global",
+      "panels": 1,
+      "image_url": "https://i.imgflip.com/21tqf4.jpg",
+      "source": "Imgflip popularity feed"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the universal desi experience of ordering food on apps like Swiggy and Zomato and getting shocked by hidden surge charges and delivery fees.\nEvergreen joke\nTemplate: The Scroll Of Truth",
+    "status": "pending",
+    "media_path": "generated/meme_20261208_3.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261208_3.mp4",
+    "telegram_message_id": 84
+  },
+  {
+    "id": "meme_20261208_4",
+    "date": "2026-12-08",
+    "created_at": "2026-12-08T02:31:06+00:00",
+    "kind": "reel",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "Engineering students waiting for external practical viva results while internal gives random marks",
+    "caption": "Internal examiner ne viva me aise sawal puche ki result aane tak budhaapa aa gaya!\n\n#collegelife #engineering #viva #studentstruggle",
+    "panel_text": [
+      "Me waiting for my engineering practical results to release"
+    ],
+    "hashtags": [
+      "#collegelife",
+      "#engineering",
+      "#viva",
+      "#studentstruggle"
+    ],
+    "template": {
+      "id": "4087833",
+      "name": "Waiting Skeleton",
+      "group": "global",
+      "panels": 1,
+      "image_url": "https://i.imgflip.com/2fm6x.jpg",
+      "source": "Imgflip popularity feed"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable evergreen college struggle regarding practical exams and viva anxiety.\nEvergreen joke\nTemplate: Waiting Skeleton",
+    "status": "pending",
+    "media_path": "generated/meme_20261208_4.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261208_4.mp4",
+    "telegram_message_id": 85
+  },
+  {
+    "id": "meme_20261208_5",
+    "date": "2026-12-08",
+    "created_at": "2026-12-08T02:31:17+00:00",
+    "kind": "image",
+    "pillar": "viral_trend",
+    "urgent": false,
+    "timely": true,
+    "topic": "Markets climb in early trade on buying in IT stocks",
+    "caption": "Green portfolio dekhte hi aukaat se bahar sapne shuru! Tag that friend who checks Groww every two minutes.\n\n#stockmarket #relatable #desi #investing #humour",
+    "panel_text": [
+      "Portfolio down for months and green for one day",
+      "Planning retirement in Goa and buying a sports car"
+    ],
+    "hashtags": [
+      "#stockmarket",
+      "#relatable",
+      "#desi",
+      "#investing",
+      "#humour"
+    ],
+    "template": {
+      "id": "148909805",
+      "name": "Monkey Puppet",
+      "group": "global",
+      "panels": 2,
+      "image_url": "https://i.imgflip.com/2gnnjh.jpg",
+      "source": "Imgflip popularity feed"
+    },
+    "source": {
+      "title": "Markets climb in early trade on buying in IT stocks",
+      "link": "https://www.thehindu.com/business/markets/markets-climb-in-early-trade-on-buying-in-it-stocks/article71785806.ece",
+      "feed": "google_trends",
+      "trend": "gift nifty live",
+      "traffic": 5000
+    },
+    "source_url": "https://www.thehindu.com/business/markets/markets-climb-in-early-trade-on-buying-in-it-stocks/article71785806.ece",
+    "why_relevant": "IT stocks pushing markets up is a major daily discussion point among working professionals and retail investors across India.\nGoogle trend: gift nifty live (5,000+ searches)\nHeadline: Markets climb in early trade on buying in IT stocks\nTemplate: Monkey Puppet\nSource: https://www.thehindu.com/business/markets/markets-climb-in-early-trade-on-buying-in-it-stocks/article71785806.ece",
+    "status": "pending",
+    "media_path": "generated/meme_20261208_5.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261208_5.jpg",
+    "telegram_message_id": 86
+  },
+  {
+    "id": "meme_20261208_6",
+    "date": "2026-12-08",
+    "created_at": "2026-12-08T02:31:20+00:00",
+    "kind": "image",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": true,
+    "topic": "Ramayana box office collection milestone",
+    "caption": "Box office numbers ki speed dekh ke chakkar aa gaya bhai! 📈🎬\n\n#bollywood #boxoffice #ramayana #ranbirkapoor",
+    "panel_text": [
+      "Me watching Ramayana cross yet another box office record",
+      "Y'all got any more of those thousand crore collections?"
+    ],
+    "hashtags": [
+      "#bollywood",
+      "#boxoffice",
+      "#ramayana",
+      "#ranbirkapoor"
+    ],
+    "template": {
+      "id": "124055727",
+      "name": "Y'all Got Any More Of That",
+      "group": "global",
+      "panels": 2,
+      "image_url": "https://i.imgflip.com/21uy0f.jpg",
+      "source": "Imgflip popularity feed"
+    },
+    "source": {
+      "title": "Ramayana box office collection day 32: Ranbir Kapoor-starrer second Indian film to earn Rs 1,900 cr worldwide - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRFdVQWVlVW1xN21aWlhVVlJneXdZbVBVa3ZaNmdwMGhhZU10bXlqZGxGcHduNGpIZGRxcHhzcUpLc015dUhFV0ZTY2k2ZzlEQlNYZWRmRDNWeXIzUFdGMVRCTktyd2JmTkJKdjk3a0cycFBTdWE5SmctTnNySUtvUXNZWTZ6N3ZhMzRLRUtTZkNmd2N1eHRHRklESUFsLTZjVmlybFJ5cFltaEFsYTNsejVkaXBrbldaT3I4MlBQTC1EUjBwQnlFWERibEJJY0hsY2ExYk1OWTZwaUNkakZQekVtONIB6gFBVV95cUxOZ1k0bWZqYWh4ZzRYS3dyancybzVzVGNmRjcyZ3BONEZXNm04UzJ1N25mVzBKTVdiMWVSVlU1RUxYUUw0M2JxUzQ1X1I2VXVGdDhXT2lnVkxkZHMtTzlyMl9lazRvNm43dl9ja1ZwV29NVF8yTlEyejkzZTFSSU9NRzVsaEEtUlNfNWpYbmstVjgzWGtEVXlfRFZfeE5mT080bndXVklCN0NlWExFdElQZHFfTWpJTUU3QjItN1V4ZmR1UFpnVExWeXQxMmdXRkk4ZUs3clpFejk4NTQyNGN3Ym94aWlFWjl1VUE?oc=5",
+      "feed": "entertainment_news"
+    },
+    "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRFdVQWVlVW1xN21aWlhVVlJneXdZbVBVa3ZaNmdwMGhhZU10bXlqZGxGcHduNGpIZGRxcHhzcUpLc015dUhFV0ZTY2k2ZzlEQlNYZWRmRDNWeXIzUFdGMVRCTktyd2JmTkJKdjk3a0cycFBTdWE5SmctTnNySUtvUXNZWTZ6N3ZhMzRLRUtTZkNmd2N1eHRHRklESUFsLTZjVmlybFJ5cFltaEFsYTNsejVkaXBrbldaT3I4MlBQTC1EUjBwQnlFWERibEJJY0hsY2ExYk1OWTZwaUNkakZQekVtONIB6gFBVV95cUxOZ1k0bWZqYWh4ZzRYS3dyancybzVzVGNmRjcyZ3BONEZXNm04UzJ1N25mVzBKTVdiMWVSVlU1RUxYUUw0M2JxUzQ1X1I2VXVGdDhXT2lnVkxkZHMtTzlyMl9lazRvNm43dl9ja1ZwV29NVF8yTlEyejkzZTFSSU9NRzVsaEEtUlNfNWpYbmstVjgzWGtEVXlfRFZfeE5mT080bndXVklCN0NlWExFdElQZHFfTWpJTUU3QjItN1V4ZmR1UFpnVExWeXQxMmdXRkk4ZUs3clpFejk4NTQyNGN3Ym94aWlFWjl1VUE?oc=5",
+    "why_relevant": "The Ranbir Kapoor and Yash starrer Ramayana continues its massive box office dominance, crossing monumental global figures, making it a huge talking point across India.\nHeadline: Ramayana box office collection day 32: Ranbir Kapoor-starrer second Indian film to earn Rs 1,900 cr worldwide - The Indian Express\nTemplate: Y'all Got Any More Of That\nSource: https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRFdVQWVlVW1xN21aWlhVVlJneXdZbVBVa3ZaNmdwMGhhZU10bXlqZGxGcHduNGpIZGRxcHhzcUpLc015dUhFV0ZTY2k2ZzlEQlNYZWRmRDNWeXIzUFdGMVRCTktyd2JmTkJKdjk3a0cycFBTdWE5SmctTnNySUtvUXNZWTZ6N3ZhMzRLRUtTZkNmd2N1eHRHRklESUFsLTZjVmlybFJ5cFltaEFsYTNsejVkaXBrbldaT3I4MlBQTC1EUjBwQnlFWERibEJJY0hsY2ExYk1OWTZwaUNkakZQekVtONIB6gFBVV95cUxOZ1k0bWZqYWh4ZzRYS3dyancybzVzVGNmRjcyZ3BONEZXNm04UzJ1N25mVzBKTVdiMWVSVlU1RUxYUUw0M2JxUzQ1X1I2VXVGdDhXT2lnVkxkZHMtTzlyMl9lazRvNm43dl9ja1ZwV29NVF8yTlEyejkzZTFSSU9NRzVsaEEtUlNfNWpYbmstVjgzWGtEVXlfRFZfeE5mT080bndXVklCN0NlWExFdElQZHFfTWpJTUU3QjItN1V4ZmR1UFpnVExWeXQxMmdXRkk4ZUs3clpFejk4NTQyNGN3Ym94aWlFWjl1VUE?oc=5",
+    "status": "pending",
+    "media_path": "generated/meme_20261208_6.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261208_6.jpg",
+    "telegram_message_id": 87
   }
 ]
