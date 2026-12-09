@@ -1697,5 +1697,231 @@
     "telegram_message_id": 87,
     "approved_at": "2026-12-08T05:56:51+00:00",
     "error": "Instagram container failed (HTTP 400): Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+  },
+  {
+    "id": "meme_20261209_1",
+    "date": "2026-12-09",
+    "created_at": "2026-12-09T02:30:34+00:00",
+    "kind": "image",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "Engineering students pulling an all-nighter before the semester exam",
+    "caption": "Puri raat padhai karke bhi exam paper dekhne ke baad yehi haal hota hai. Tag that friend!\n\n#engineering #collegelife #exams #relatable #memes",
+    "panel_text": [
+      "Syllabus dekh ke lagta hai sab aata hai",
+      "Exam hall mein baithke pata chala syllabus hi alag tha"
+    ],
+    "hashtags": [
+      "#engineering",
+      "#collegelife",
+      "#exams",
+      "#relatable",
+      "#memes"
+    ],
+    "template": {
+      "id": "252600902",
+      "name": "Always Has Been",
+      "group": "global",
+      "panels": 2,
+      "image_url": "https://i.imgflip.com/46e43q.png",
+      "source": "Imgflip popularity feed"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable evergreen student struggle during exam season that resonates with hostel life and college students across India.\nEvergreen joke\nTemplate: Always Has Been",
+    "status": "pending",
+    "media_path": "generated/meme_20261209_1.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261209_1.jpg",
+    "telegram_message_id": 97
+  },
+  {
+    "id": "meme_20261209_2",
+    "date": "2026-12-09",
+    "created_at": "2026-12-09T02:30:37+00:00",
+    "kind": "image",
+    "pillar": "food",
+    "urgent": false,
+    "timely": false,
+    "topic": "Ordering food online and the extra delivery fee shock",
+    "caption": "Har baar sochte hain khud jaake le aayenge par laziness jeet jaati hai! Tag that friend.\n\n#foodie #relatable #zomato #desi",
+    "panel_text": [
+      "Jab bill mein delivery charge aur platform fee dekh lo",
+      "Babu Bhaiya, khana laya ya sone ki thali?"
+    ],
+    "hashtags": [
+      "#foodie",
+      "#relatable",
+      "#zomato",
+      "#desi"
+    ],
+    "template": {
+      "id": "in-paisa-laya",
+      "name": "Hera Pheri - Babu Bhaiya paisa laya?",
+      "group": "desi",
+      "panels": 2,
+      "image_url": "https://i.imgflip.com/343u7i.jpg",
+      "source": "Imgflip user template (Hera Pheri still); review rights before publishing"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the universal desi experience of ordering food online and seeing unexpected delivery surges.\nEvergreen joke\nTemplate: Hera Pheri - Babu Bhaiya paisa laya?",
+    "status": "pending",
+    "media_path": "generated/meme_20261209_2.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261209_2.jpg",
+    "telegram_message_id": 98
+  },
+  {
+    "id": "meme_20261209_3",
+    "date": "2026-12-09",
+    "created_at": "2026-12-09T02:30:57+00:00",
+    "kind": "image",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "Desi family weddings and the endless relatives asking about your career",
+    "caption": "Shadi me khana khane gaya tha, career counseling shuru ho gayi.\n\n#relatives #shaadiseason #desifamily #relatable",
+    "panel_text": [
+      "Me hiding in the corner at my cousin's wedding reception",
+      "Distant relatives finding me to ask 'beta ab aage kya plan hai'"
+    ],
+    "hashtags": [
+      "#relatives",
+      "#shaadiseason",
+      "#desifamily",
+      "#relatable"
+    ],
+    "template": {
+      "id": "in-mereko-andar-lo",
+      "name": "Abe mereko toh andar lo",
+      "group": "desi",
+      "panels": 2,
+      "image_url": "https://i.imgflip.com/32ukhd.jpg",
+      "source": "Imgflip user template (Hera Pheri still); review rights before publishing"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Every Indian family gathering features distant relatives asking the same intrusive career questions.\nEvergreen joke\nTemplate: Abe mereko toh andar lo",
+    "status": "pending",
+    "media_path": "generated/meme_20261209_3.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261209_3.jpg",
+    "telegram_message_id": 99
+  },
+  {
+    "id": "meme_20261209_4",
+    "date": "2026-12-09",
+    "created_at": "2026-12-09T02:31:00+00:00",
+    "kind": "image",
+    "pillar": "viral_trend",
+    "urgent": false,
+    "timely": true,
+    "topic": "School class monitor election through distributing snacks",
+    "caption": "Early lessons in political strategy. Bachpan se hi pure mla vibes! 📉😂\n\n#memes #schoolmemes #funny #desi",
+    "panel_text": [
+      "Becoming class monitor on merit and talent",
+      "Distributing packets of Kurkure to whole class to win votes"
+    ],
+    "hashtags": [
+      "#memes",
+      "#schoolmemes",
+      "#funny",
+      "#desi"
+    ],
+    "template": {
+      "id": "181913649",
+      "name": "Drake Hotline Bling",
+      "group": "global",
+      "panels": 2,
+      "image_url": "https://i.imgflip.com/30b1gx.jpg",
+      "source": "Imgflip popularity feed"
+    },
+    "source": {
+      "title": "‘Grooming factory’: Rajasthan Class 1 boy distributes Kurkure to become monitor - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMUxPQ0VoenBjTXRKdmxaaWpGZl9IOVo3cU5RMUlzd3F2QWhJVFNWQUtxOTkwLTFFS0NnUTFiVlZpZFkyckE2YXVYOVRvOGQteGxPcmd6Slh0Z095RUQxQmE2VVl4OHBjcnJBSmxROEZtZzk0Vms3VmNoN0pBREJUZjBNbFZ1eDJIY2tqVDhmMHNqRXlSM0NtU1JBMjQ4T1RhSmkwbHAyb2ZXY296SlZMVG5ld0plb0V4TEE0TExVVnE5MUozczdlbVVKRkZaWVhmY0xPU3VWeWdNZXc2RmgtOdIB5wFBVV95cUxOQkhiR083cUlra3ZQMERkMTl1a0lKUVRGMGsxQmFLVzZNUTAxRG56SGJNdHc2Rm5FcXpoTzlKRi10R292c05BbWU1cFU1NFppRnJwQXdna1pDVjdvV2hDd19jNmxhNlNXZ0h5Q0FVWUJmcXdzNWd4RjVmZkFkMkZieE1ZYnljUTR2eXE1UEV3WmNQMWxta3RHYUhiLVQ1ZXpIOGJUbnRGVlUzUk5oZkVkUjdpR1hyYnZ1SlhleXRDN3lFZUVVRG52WXRXdXRMUUNmY0ZBVENiWHhOTnBQUnBrWHYyWUt6UTg?oc=5",
+      "feed": "viral_news"
+    },
+    "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMUxPQ0VoenBjTXRKdmxaaWpGZl9IOVo3cU5RMUlzd3F2QWhJVFNWQUtxOTkwLTFFS0NnUTFiVlZpZFkyckE2YXVYOVRvOGQteGxPcmd6Slh0Z095RUQxQmE2VVl4OHBjcnJBSmxROEZtZzk0Vms3VmNoN0pBREJUZjBNbFZ1eDJIY2tqVDhmMHNqRXlSM0NtU1JBMjQ4T1RhSmkwbHAyb2ZXY296SlZMVG5ld0plb0V4TEE0TExVVnE5MUozczdlbVVKRkZaWVhmY0xPU3VWeWdNZXc2RmgtOdIB5wFBVV95cUxOQkhiR083cUlra3ZQMERkMTl1a0lKUVRGMGsxQmFLVzZNUTAxRG56SGJNdHc2Rm5FcXpoTzlKRi10R292c05BbWU1cFU1NFppRnJwQXdna1pDVjdvV2hDd19jNmxhNlNXZ0h5Q0FVWUJmcXdzNWd4RjVmZkFkMkZieE1ZYnljUTR2eXE1UEV3WmNQMWxta3RHYUhiLVQ1ZXpIOGJUbnRGVlUzUk5oZkVkUjdpR1hyYnZ1SlhleXRDN3lFZUVVRG52WXRXdXRMUUNmY0ZBVENiWHhOTnBQUnBrWHYyWUt6UTg?oc=5",
+    "why_relevant": "The viral news of a school student distributing snacks to become class monitor is trending everywhere online.\nHeadline: ‘Grooming factory’: Rajasthan Class 1 boy distributes Kurkure to become monitor - The Indian Express\nTemplate: Drake Hotline Bling\nSource: https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMUxPQ0VoenBjTXRKdmxaaWpGZl9IOVo3cU5RMUlzd3F2QWhJVFNWQUtxOTkwLTFFS0NnUTFiVlZpZFkyckE2YXVYOVRvOGQteGxPcmd6Slh0Z095RUQxQmE2VVl4OHBjcnJBSmxROEZtZzk0Vms3VmNoN0pBREJUZjBNbFZ1eDJIY2tqVDhmMHNqRXlSM0NtU1JBMjQ4T1RhSmkwbHAyb2ZXY296SlZMVG5ld0plb0V4TEE0TExVVnE5MUozczdlbVVKRkZaWVhmY0xPU3VWeWdNZXc2RmgtOdIB5wFBVV95cUxOQkhiR083cUlra3ZQMERkMTl1a0lKUVRGMGsxQmFLVzZNUTAxRG56SGJNdHc2Rm5FcXpoTzlKRi10R292c05BbWU1cFU1NFppRnJwQXdna1pDVjdvV2hDd19jNmxhNlNXZ0h5Q0FVWUJmcXdzNWd4RjVmZkFkMkZieE1ZYnljUTR2eXE1UEV3WmNQMWxta3RHYUhiLVQ1ZXpIOGJUbnRGVlUzUk5oZkVkUjdpR1hyYnZ1SlhleXRDN3lFZUVVRG52WXRXdXRMUUNmY0ZBVENiWHhOTnBQUnBrWHYyWUt6UTg?oc=5",
+    "status": "pending",
+    "media_path": "generated/meme_20261209_4.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261209_4.jpg",
+    "telegram_message_id": 100
+  },
+  {
+    "id": "meme_20261209_5",
+    "date": "2026-12-09",
+    "created_at": "2026-12-09T02:31:07+00:00",
+    "kind": "reel",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": true,
+    "topic": "Dharmendra 91st birth anniversary tribute and legacy",
+    "caption": "Classic movies aur desi dads ka yeh combination kabhi purana nahi hota yaar!\n\n#dharmendra #bollywood #nostalgia #desidad",
+    "panel_text": [
+      "When dad puts on Dharmendra ki purani film and starts giving life advice"
+    ],
+    "hashtags": [
+      "#dharmendra",
+      "#bollywood",
+      "#nostalgia",
+      "#desidad"
+    ],
+    "template": {
+      "id": "imt-74376",
+      "name": "Matches to yuhi badnaam hai, aag to teri DP ne laga rakhi hai bhai",
+      "group": "latest",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/matches-to-yuhi-badnam-hai.webp",
+      "added": "2026-11-17",
+      "source": "indianmemetemplates.com, added 2026-11-17"
+    },
+    "source": {
+      "title": "Dharmendra 91st birth anniversary: पापा धर्मेंद्र की याद में भावुक हुए सनी-बॉबी, 91वें जन्म दिवस पर बेटी ईशा ने भी लुटाया प्यार",
+      "link": "https://www.aajtak.in/entertainment/bollywood-news/story/dharmendra-91st-birth-anniversary-sunny-bobby-esha-deol-emotional-post-tmovj-dskc-2717110-2026-12-08",
+      "feed": "google_trends",
+      "trend": "सनी देओल",
+      "traffic": 200
+    },
+    "source_url": "https://www.aajtak.in/entertainment/bollywood-news/story/dharmendra-91st-birth-anniversary-sunny-bobby-esha-deol-emotional-post-tmovj-dskc-2717110-2026-12-08",
+    "why_relevant": "Dharmendra's birth anniversary is trending widely across searches and social media as fans and celebs remember the legendary actor.\nGoogle trend: सनी देओल (200+ searches)\nHeadline: Dharmendra 91st birth anniversary: पापा धर्मेंद्र की याद में भावुक हुए सनी-बॉबी, 91वें जन्म दिवस पर बेटी ईशा ने भी लुटाया प्यार\nTemplate: Matches to yuhi badnaam hai, aag to teri DP ne laga rakhi hai bhai\nSource: https://www.aajtak.in/entertainment/bollywood-news/story/dharmendra-91st-birth-anniversary-sunny-bobby-esha-deol-emotional-post-tmovj-dskc-2717110-2026-12-08",
+    "status": "pending",
+    "media_path": "generated/meme_20261209_5.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261209_5.mp4",
+    "telegram_message_id": 101
+  },
+  {
+    "id": "meme_20261209_6",
+    "date": "2026-12-09",
+    "created_at": "2026-12-09T02:31:15+00:00",
+    "kind": "reel",
+    "pillar": "festivals_seasons",
+    "urgent": false,
+    "timely": false,
+    "topic": "Winter morning struggle to wake up for office or college",
+    "caption": "Razai chhodna matlab pure din ki pehli aur sabse badi jung jeetna.\n\n#winter #relatable #morning #desi",
+    "panel_text": [
+      "Me looking at the freezing cold fog outside my warm blanket"
+    ],
+    "hashtags": [
+      "#winter",
+      "#relatable",
+      "#morning",
+      "#desi"
+    ],
+    "template": {
+      "id": "in-bahar-khatarnak-log",
+      "name": "Bahar bohot khatarnak log hain",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://i.imgflip.com/521vu9.jpg",
+      "source": "Imgflip user template; review rights before publishing"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Winter season universally makes getting out of blanket the hardest daily task for students and office-goers alike across India.\nEvergreen joke\nTemplate: Bahar bohot khatarnak log hain",
+    "status": "pending",
+    "media_path": "generated/meme_20261209_6.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261209_6.mp4",
+    "telegram_message_id": 102
   }
 ]
