@@ -1,20 +1,12 @@
 {
   "day": {
-    "date": "2026-12-09",
-    "generated": 6,
+    "date": "2026-12-10",
+    "generated": 0,
     "errors": 0,
     "breaking": 0,
-    "slots_done": [
-      "13:00",
-      "19:30",
-      "21:30"
-    ],
-    "batch_done": true,
-    "notices": [
-      "queue_low",
-      "empty_19:30",
-      "empty_21:30"
-    ]
+    "slots_done": [],
+    "batch_done": false,
+    "notices": []
   },
   "seen_updates": [
     711578785,
