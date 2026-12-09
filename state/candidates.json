@@ -1766,10 +1766,11 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relates to the universal desi experience of ordering food online and seeing unexpected delivery surges.\nEvergreen joke\nTemplate: Hera Pheri - Babu Bhaiya paisa laya?",
-    "status": "pending",
+    "status": "approved",
     "media_path": "generated/meme_20261209_2.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261209_2.jpg",
-    "telegram_message_id": 98
+    "telegram_message_id": 98,
+    "approved_at": "2026-12-09T05:25:25+00:00"
   },
   {
     "id": "meme_20261209_3",
