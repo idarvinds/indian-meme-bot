@@ -27,7 +27,7 @@
   "breaking_terms": [],
   "learned_pillars": {
     "office": 0.8,
-    "food": 0.8,
+    "food": 0.6,
     "tech_money": 0.6
   },
   "learned_reel_factor": 1.0
