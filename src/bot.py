@@ -34,6 +34,17 @@ HELP = ('Commands:\n/more [n] - make n more memes now (default 3)\n/queue - appr
         '/batch - run the daily batch again\n/refresh - update templates and GIFs to the latest trending now\n/retry <id> - re-queue a meme whose publishing failed\n/pause - stop generating and posting\n/resume - start again')
 
 
+REDEPLOY_ON_ATTEMPTS = (1, 3, 6, 10, 15)
+
+
+def request_redeploy():
+    """Ask the workflow's save step to re-run the GitHub Pages upload (e.g. after a Pages outage)."""
+    from src import store as store_module
+    path = store_module.STATE_DIR / 'redeploy'
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(iso() + '\n', encoding='utf-8')
+
+
 def moderator_id():
     return os.getenv('TELEGRAM_MODERATOR_USER_ID', '').strip()
 
@@ -298,8 +309,10 @@ class Engine:
         if not url:
             c['publish_attempts'] = c.get('publish_attempts', 0) + 1
             print('Media not public yet for', c['id'])
-            if c['publish_attempts'] == 4:
-                tg.notify('⚠️ ' + c['id'] + ' media is still not publicly reachable; check the GitHub Pages deploy.')
+            if c['publish_attempts'] in REDEPLOY_ON_ATTEMPTS:
+                request_redeploy()
+            if c['publish_attempts'] == 8:
+                tg.notify('⚠️ ' + c['id'] + ' media is still not publicly reachable after several GitHub Pages re-uploads. It stays queued and will post once the upload works; GitHub status: githubstatus.com')
             return False
         try:
             media_id = ig_publish(c, url)

@@ -18,10 +18,10 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -40,4 +40,13 @@ jobs:
           path: ${{ runner.temp }}/meme-site
       - name: Deploy media
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      # GitHub's Pages API sometimes has a blip; one more try a little later usually goes through.
+      - name: Wait before retrying
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 90
+      - name: Deploy media (retry)
+        id: retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4

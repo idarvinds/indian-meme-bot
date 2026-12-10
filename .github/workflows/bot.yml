@@ -69,6 +69,8 @@ jobs:
           mkdir -p generated state
           git config user.name 'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
+          redeploy=''
+          if [ -f state/redeploy ]; then redeploy=yes; rm -f state/redeploy; fi
           git add -A generated state
           if ! git diff --cached --quiet; then
             media=$(git diff --cached --name-only -- generated | head -1)
@@ -78,8 +80,9 @@ jobs:
               git pull -q --rebase -X theirs origin main || true
               sleep 3
             done
-            if [ -n "$media" ]; then gh workflow run deploy-images.yml --ref main -R "$GITHUB_REPOSITORY" || true; fi
+            if [ -n "$media" ]; then redeploy=yes; fi
           fi
+          if [ -n "$redeploy" ]; then gh workflow run deploy-images.yml --ref main -R "$GITHUB_REPOSITORY" || true; fi
       - name: Keep listening (polling mode only)
         if: steps.bot.outcome == 'success' && !cancelled()
         env:

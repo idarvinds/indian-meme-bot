@@ -112,6 +112,22 @@ class EngineTests(unittest.TestCase):
         self.engine.handle_updates([tap(1, 'a', 'meme_x_1', 101, user='99'), tap(2, 'a', 'meme_x_1', 999)])
         self.assertEqual(self.st.get('meme_x_1')['status'], 'pending')
 
+    def test_unreachable_media_requests_a_pages_redeploy_and_stays_queued(self):
+        c = self.st.get('meme_x_1')
+        c['status'] = 'approved'
+        flag = store.STATE_DIR / 'redeploy'
+        with mock.patch.object(self.engine, 'media_url', return_value=None), mock.patch.object(bot, 'ig_publish') as pub, \
+                mock.patch.object(bot, 'publishing_enabled', return_value=True):
+            self.assertFalse(self.engine.publish(c))
+            self.assertTrue(flag.exists())
+            flag.unlink()
+            self.assertFalse(self.engine.publish(c))
+            self.assertFalse(flag.exists())  # attempt 2: no redeploy
+            self.assertFalse(self.engine.publish(c))
+            self.assertTrue(flag.exists())  # attempt 3: again
+        pub.assert_not_called()
+        self.assertEqual(c['status'], 'approved')
+
     def test_post_now_publishes_immediately(self):
         with mock.patch.object(self.engine, 'media_url', return_value='https://x/1.jpg'), mock.patch.object(bot, 'ig_publish', return_value='IG1') as pub, \
                 mock.patch.object(bot, 'crosspost', return_value={}):
