@@ -2308,6 +2308,7 @@
     "media_path": "generated/meme_20261210_9.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261210_9.mp4",
     "telegram_message_id": 124,
-    "approved_at": "2026-12-10T13:09:16+00:00"
+    "approved_at": "2026-12-10T13:09:16+00:00",
+    "publish_attempts": 1
   }
 ]
