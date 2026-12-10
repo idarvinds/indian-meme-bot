@@ -65,6 +65,23 @@ class EngineTests(unittest.TestCase):
             p.stop()
         self.tmp.cleanup()
 
+    def test_templates_stay_blocked_for_thirty_days(self):
+        day = lambda n: (store.now_ist() - timedelta(days=n)).strftime('%Y-%m-%d')
+        self.st.candidates = [
+            dict(candidate('m_90'), date=day(31), template={'id': 'T-old'}),
+            dict(candidate('m_91'), date=day(29), template={'id': 'T-a'}),
+            dict(candidate('m_92'), date=day(10), template={'id': 'T-b'}, status='rejected'),
+            dict(candidate('m_93'), date=day(2), template={'id': 'T-a'}),
+            dict(candidate('m_94'), date=day(0), template={'id': 'T-d'}),
+        ]
+        self.assertEqual(self.st.recent_context()['template_ids'], ['T-b', 'T-a', 'T-d'])
+
+    def test_save_keeps_a_month_of_history(self):
+        day = lambda n: (store.now_ist() - timedelta(days=n)).strftime('%Y-%m-%d')
+        self.st.candidates = [dict(candidate('m_' + str(i)), date=day(20)) for i in range(700)]
+        self.st.save()
+        self.assertEqual(len(store.Store().candidates), 700)
+
     def test_approve_queues_and_labels(self):
         self.engine.handle_updates([tap(1, 'a', 'meme_x_1', 101)])
         self.assertEqual(self.st.get('meme_x_1')['status'], 'approved')

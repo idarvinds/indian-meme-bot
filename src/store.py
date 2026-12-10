@@ -36,6 +36,10 @@ PILLARS = {
 }
 
 
+TEMPLATE_COOLDOWN_DAYS = 30   # a template used once is not offered again for this long
+HISTORY_DAYS = 35
+
+
 def now_ist():
     return datetime.now(IST)
 
@@ -83,7 +87,10 @@ class Store:
         self.day()  # roll the per-day counters
 
     def save(self):
-        save_json(CANDIDATES_FILE, self.candidates[-600:])
+        # Keep at least the last HISTORY_DAYS of memes (the template cooldown reads them), and never fewer than 600.
+        cutoff = (now_ist() - timedelta(days=HISTORY_DAYS)).strftime('%Y-%m-%d')
+        keep = [c for i, c in enumerate(self.candidates) if i >= len(self.candidates) - 600 or c.get('date', '') >= cutoff]
+        save_json(CANDIDATES_FILE, keep)
         self.meta['seen_updates'] = self.meta.get('seen_updates', [])[-400:]
         save_json(META_FILE, self.meta)
         for name in LEGACY_FILES:  # migrated; keep the repo tidy
@@ -123,11 +130,19 @@ class Store:
         items = self.by_status('approved')
         return sorted(items, key=lambda c: (not c.get('urgent'), not c.get('timely'), c.get('approved_at') or ''))
 
-    def recent_context(self, template_window=15, topic_days=5):
+    def recent_context(self, template_days=None, topic_days=5):
+        """template_ids: every template used in the last TEMPLATE_COOLDOWN_DAYS, least recently used first."""
         recent = [c for c in self.candidates if c.get('status') not in ('expired_unseen',)]
         cutoff = (now_ist() - timedelta(days=topic_days)).strftime('%Y-%m-%d')
+        template_cutoff = (now_ist() - timedelta(days=template_days or TEMPLATE_COOLDOWN_DAYS)).strftime('%Y-%m-%d')
+        last_used = {}
+        for c in recent:
+            template_id = str((c.get('template') or {}).get('id', ''))
+            if template_id and c.get('date', '') >= template_cutoff:
+                last_used.pop(template_id, None)
+                last_used[template_id] = c['date']
         return {
-            'template_ids': [str(c.get('template', {}).get('id', '')) for c in recent[-template_window:] if c.get('template')],
+            'template_ids': list(last_used),
             'topics': [c['topic'] for c in reversed(recent) if c.get('date', '') >= cutoff and c.get('topic')][:15],
         }
 

@@ -86,6 +86,17 @@ class TemplateVarietyTests(unittest.TestCase):
         picked = shortlist_templates(small, avoid=['1', '2'], exclude=['drake'], rng=random.Random(2))
         self.assertEqual(sorted(t['id'] for t in picked), ['0', '1', '2', '3'])
 
+    def test_cooldown_holds_even_when_fewer_than_eight_unused_remain(self):
+        used = [t['id'] for t in self.templates[:-4]]
+        for seed in range(50):
+            picked = [t['id'] for t in shortlist_templates(self.templates, avoid=used, rng=random.Random(seed))]
+            self.assertEqual(sorted(picked), sorted(t['id'] for t in self.templates[-4:]))
+
+    def test_when_catalog_runs_dry_the_longest_unused_come_back_first(self):
+        used = [t['id'] for t in self.templates]  # oldest first
+        picked = {t['id'] for t in shortlist_templates(self.templates, avoid=used, rng=random.Random(5))}
+        self.assertEqual(picked, set(used[:8]))
+
     def test_shortlists_rotate_and_favour_desi_templates(self):
         rng = random.Random(3)
         counts = Counter(t['id'] for _ in range(300) for t in shortlist_templates(self.templates, rng=rng))
@@ -144,6 +155,10 @@ class LatestIndianTemplateTests(unittest.TestCase):
         self.assertGreater(by_id['imt-1']['weight'], by_id['imt-2']['weight'])
         self.assertGreater(by_id['imt-2']['weight'], by_id['imt-3']['weight'])
         self.assertEqual(by_id['imt-1']['panels'], 1)
+        archive = {t['id']: t for t in parse_latest_templates(posts, now=NOW, include_archive=True)}
+        self.assertEqual(sorted(archive), ['imt-1', 'imt-2', 'imt-3', 'imt-4'])
+        self.assertEqual(archive['imt-4']['group'], 'desi')
+        self.assertEqual(archive['imt-1']['group'], 'latest')
 
     def test_shortlist_gives_latest_templates_at_least_five_of_eight_slots(self):
         latest = [{'id': 'imt-' + str(i), 'name': 'L' + str(i), 'panels': 1, 'group': 'latest', 'weight': 5.0} for i in range(20)]

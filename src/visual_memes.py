@@ -19,6 +19,8 @@ CATALOG_URL = 'https://api.imgflip.com/get_memes'
 LATEST_INDIAN_API = 'https://indianmemetemplates.com/wp-json/wp/v2/posts'
 TRENDING_CATEGORY_IDS = {822}       # the site's "Trending" category
 LATEST_MAX_AGE_DAYS = 120
+ARCHIVE_PAGES = 3                   # 300 newest posts from the Indian template site
+MIN_FRESH = 3                       # below this many unused templates, fall back to the longest-unused ones
 LATEST_QUOTA = 5                    # of every 8-template shortlist, this many are latest desi templates
 IMAGE_HOSTS = ('i.imgflip.com', 'drive.google.com', 'indianmemetemplates.com')
 UA = {'User-Agent': 'Mozilla/5.0 (compatible; indian-meme-bot/2.0; +https://github.com/idarvinds/indian-meme-bot)'}
@@ -47,8 +49,11 @@ def template_blocked(text):
     return bool(BLOCKED_RE.search(re.sub(r'[-_.]', ' ', text)))
 
 
-def parse_latest_templates(posts, now=None, max_age_days=LATEST_MAX_AGE_DAYS):
-    """WordPress posts from indianmemetemplates.com -> templates, newest weighted highest."""
+def parse_latest_templates(posts, now=None, max_age_days=LATEST_MAX_AGE_DAYS, include_archive=False):
+    """WordPress posts from indianmemetemplates.com -> templates, newest weighted highest.
+
+    Posts newer than max_age_days are 'latest'; with include_archive, older ones become
+    evergreen desi templates so the 30-day no-repeat rule has a big enough pool."""
     now = now or datetime.now(timezone.utc)
     result = []
     for post in posts:
@@ -65,7 +70,10 @@ def parse_latest_templates(posts, now=None, max_age_days=LATEST_MAX_AGE_DAYS):
         if added.tzinfo is None:
             added = added.replace(tzinfo=timezone(timedelta(hours=5, minutes=30)))
         age_days = (now - added).total_seconds() / 86400
-        if not -1 <= age_days <= max_age_days:
+        if age_days < -1:
+            continue
+        archived = age_days > max_age_days
+        if archived and not include_archive:
             continue
         trending = bool(set(post.get('categories') or []) & TRENDING_CATEGORY_IDS)
         result.append({
@@ -73,30 +81,33 @@ def parse_latest_templates(posts, now=None, max_age_days=LATEST_MAX_AGE_DAYS):
             'name': title[:90],
             'image_url': image,
             'panels': 1,
-            'group': 'latest',
+            'group': 'desi' if archived else 'latest',
             'added': added.date().isoformat(),
             'trending': trending,
-            'weight': 1 + 6 * math.exp(-max(age_days, 0) / 30) + (3 if trending else 0),
+            'weight': (1.2 + (0.5 if trending else 0)) if archived else 1 + 6 * math.exp(-max(age_days, 0) / 30) + (3 if trending else 0),
             'usage': 'Latest desi template. The picture already shows this moment/dialogue; your panel is the relatable situation (setup) and the picture is the punchline.',
             'source': 'indianmemetemplates.com, added ' + added.date().isoformat(),
         })
     return result
 
 
-def fetch_latest_indian_templates(now=None):
+def fetch_latest_indian_templates(now=None, pages=ARCHIVE_PAGES):
+    """Newest posts first: the recent ones are 'latest', the rest widen the evergreen desi pool."""
     now = now or datetime.now(timezone.utc)
-    try:
-        response = requests.get(LATEST_INDIAN_API, headers=UA, timeout=25, params={
-            'per_page': 100, 'orderby': 'date', 'order': 'desc',
-            'after': (now - timedelta(days=LATEST_MAX_AGE_DAYS)).strftime('%Y-%m-%dT%H:%M:%S'),
-            '_fields': 'id,date,title,categories,jetpack_featured_media_url',
-        })
-        response.raise_for_status()
-        templates = parse_latest_templates(response.json(), now)
-    except (requests.RequestException, ValueError, TypeError, AttributeError) as error:
-        print('Latest Indian templates unavailable:', type(error).__name__)
-        return []
-    print('Latest Indian templates:', len(templates), '| newest:', [t['name'] for t in templates[:5]])
+    templates = []
+    for page in range(1, pages + 1):
+        try:
+            response = requests.get(LATEST_INDIAN_API, headers=UA, timeout=25, params={
+                'per_page': 100, 'page': page, 'orderby': 'date', 'order': 'desc',
+                '_fields': 'id,date,title,categories,jetpack_featured_media_url',
+            })
+            response.raise_for_status()
+            templates += parse_latest_templates(response.json(), now, include_archive=True)
+        except (requests.RequestException, ValueError, TypeError, AttributeError) as error:
+            print('Indian templates page', page, 'unavailable:', type(error).__name__)
+            break
+    latest = [t for t in templates if t['group'] == 'latest']
+    print('Indian templates:', len(templates), '(' + str(len(latest)) + ' latest) | newest:', [t['name'] for t in latest[:5]])
     return templates
 
 
@@ -145,12 +156,22 @@ def shortlist_templates(templates, avoid=(), exclude=(), k=SHORTLIST_SIZE, rng=r
     Up to latest_quota slots go to the newest Indian templates; the rest are filled
     from evergreen desi + global formats.
     exclude: never offer (too tall this run / already tried today).
-    avoid: recently used; only offered again if the pool would otherwise be too small.
+    avoid: used within the cooldown (30 days), least recently used first. These are not offered
+    while at least MIN_FRESH unused templates remain; only if the catalog runs that dry are the
+    longest-unused ones offered again.
     """
-    exclude, avoid = {str(x) for x in exclude}, {str(x) for x in avoid}
+    order = [str(x) for x in avoid]
+    exclude, avoid = {str(x) for x in exclude}, set(order)
     allowed = [t for t in templates if str(t['id']) not in exclude]
     fresh = [t for t in allowed if str(t['id']) not in avoid]
-    pool = fresh if len(fresh) >= k else fresh + [t for t in allowed if str(t['id']) in avoid]
+    pool = fresh
+    if len(fresh) < MIN_FRESH:
+        by_id = {str(t['id']): t for t in allowed}
+        oldest = [by_id[i] for i in order if i in by_id][:k - len(fresh)]
+        print('Template cooldown: only', len(fresh), 'unused templates left; reusing the', len(oldest), 'least recently used')
+        pool = fresh + oldest
+        k = len(pool)
+    k = min(k, len(pool))
     if not pool:
         raise RuntimeError('Every template was excluded; no candidate can be built')
     latest = [t for t in pool if t.get('group') == 'latest']
