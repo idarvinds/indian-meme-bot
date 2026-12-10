@@ -101,6 +101,8 @@ class Store:
     def day(self):
         day = self.meta.get('day') or {}
         if day.get('date') != today():
+            if day.get('date'):
+                self.meta['previous_day'] = day  # a late slot's grace window can run past midnight
             day = {'date': today(), 'generated': 0, 'errors': 0, 'breaking': 0, 'slots_done': [], 'batch_done': False, 'notices': []}
             self.meta['day'] = day
         return day

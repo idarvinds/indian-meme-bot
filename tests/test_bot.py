@@ -182,6 +182,20 @@ class EngineTests(unittest.TestCase):
                 self.engine.publish_due_slot()
         self.assertEqual(pub.call_count, 1)  # only 21:30 is within the 3-hour grace window
 
+    def test_late_slot_keeps_its_window_after_midnight(self):
+        self.st.candidates = [candidate('meme_x_1', 'approved'), candidate('meme_x_2', 'approved')]
+        now = store.now_ist()
+        self.st.meta['previous_day'] = {'date': (now - timedelta(days=1)).strftime('%Y-%m-%d'), 'slots_done': ['13:00', '19:30'], 'notices': []}
+        with mock.patch.object(bot, 'now_ist', return_value=now.replace(hour=0, minute=20)), mock.patch.object(self.engine, 'publish', return_value=True) as pub:
+            self.engine.publish_due_slot()
+            self.engine.publish_due_slot()
+        self.assertEqual(pub.call_count, 1)
+        self.assertIn('21:30', self.st.meta['previous_day']['slots_done'])
+        with mock.patch.object(bot, 'now_ist', return_value=now.replace(hour=1, minute=0)), mock.patch.object(self.engine, 'publish', return_value=True) as pub:
+            self.st.meta['previous_day']['slots_done'].remove('21:30')
+            self.engine.publish_due_slot()
+        pub.assert_not_called()  # 21:30 + 3h has passed
+
     def test_stale_memes_expire(self):
         self.st.candidates = [candidate('meme_x_1', hours_old=40), candidate('meme_x_2', 'approved', hours_old=50), candidate('meme_x_3', 'approved', hours_old=50, timely=False)]
         self.engine.expire()

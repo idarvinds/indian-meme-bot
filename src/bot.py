@@ -353,11 +353,18 @@ class Engine:
         if not publishing_enabled():
             return
         now, day = now_ist(), self.st.day()
-        for slot in self.cfg['post_slots_ist']:
+        yesterday = self.st.meta.get('previous_day') or {}
+        slots = []
+        if yesterday.get('date') == (now - timedelta(days=1)).strftime('%Y-%m-%d'):
+            # e.g. the 21:30 slot keeps its grace window after midnight
+            slots += [(yesterday, slot, -1) for slot in self.cfg['post_slots_ist']]
+        slots += [(day, slot, 0) for slot in self.cfg['post_slots_ist']]
+        for record, slot, offset in slots:
             hour, minute = (int(x) for x in slot.split(':'))
-            at = now.replace(hour=hour, minute=minute, second=0, microsecond=0)
-            if slot in day['slots_done'] or now < at or (now - at).total_seconds() > SLOT_GRACE_HOURS * 3600:
+            at = now.replace(hour=hour, minute=minute, second=0, microsecond=0) + timedelta(days=offset)
+            if slot in record.setdefault('slots_done', []) or now < at or (now - at).total_seconds() > SLOT_GRACE_HOURS * 3600:
                 continue
+            day = record
             c = self.pick_next()
             if c is None:
                 day['slots_done'].append(slot)
