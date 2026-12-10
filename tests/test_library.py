@@ -53,7 +53,8 @@ class LibraryTests(unittest.TestCase):
         lib = {'refreshed': '2026-12', 'refreshed_at': '2026-12-09T10:00', 'gifs': []}
         self.assertTrue(library.due(IST.replace(day=10), lib, gifs_enabled=True))
         self.assertFalse(library.due(IST.replace(day=10), lib, gifs_enabled=False))
-        self.assertFalse(library.due(IST.replace(day=9), lib, gifs_enabled=True))
+        self.assertTrue(library.due(IST.replace(day=9), lib, gifs_enabled=True))  # key added after today's refresh
+        self.assertFalse(library.due(IST.replace(day=9), dict(lib, gif_key=True), gifs_enabled=True))
 
     def test_build_marks_what_is_new_since_last_month(self):
         previous = {'refreshed': '2026-11', 'templates': [{'id': 'a'}], 'gifs': [gif(1)]}

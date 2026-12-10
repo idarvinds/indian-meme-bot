@@ -25,7 +25,7 @@ def due(now, library, gifs_enabled=False):
     month = now.strftime('%Y-%m')
     if not library.get('refreshed'):
         return True
-    if gifs_enabled and not library.get('gifs') and library.get('refreshed_at', '')[:10] != now.date().isoformat():
+    if gifs_enabled and not library.get('gifs') and (not library.get('gif_key') or library.get('refreshed_at', '')[:10] != now.date().isoformat()):
         return True
     last_day = calendar.monthrange(now.year, now.month)[1]
     return library.get('refreshed') != month and now.day == last_day and now.hour >= REFRESH_HOUR_IST
@@ -54,6 +54,7 @@ def refresh(now, trend_terms=()):
     if not templates:
         templates = [dict(t) for t in previous.get('templates', [])]
     library = build([dict(t) for t in templates], gif_source.collect_trending(trend_terms), previous, now)
+    library['gif_key'] = gif_source.enabled()
     save_json(LIBRARY_FILE, library)
     visual_memes.reset_cache()
     return library
