@@ -202,6 +202,14 @@ class EngineTests(unittest.TestCase):
             self.engine.duties()
         batch.assert_not_called()
 
+    def test_commands_posted_in_own_channel_work_and_other_channels_are_ignored(self):
+        post = lambda uid, chat, text: {'update_id': uid, 'channel_post': {'chat': {'id': chat, 'type': 'channel'}, 'sender_chat': {'id': chat}, 'text': text}}
+        with mock.patch.object(bot.tg, 'TELEGRAM_CHAT_ID', '-1001'), mock.patch.object(self.engine, 'batch') as batch:
+            self.engine.handle_updates([post(901, -1002, '/more 2')])
+            batch.assert_not_called()
+            self.engine.handle_updates([post(902, -1001, '/more 2')])
+        batch.assert_called_once_with(2, announce=False)
+
     def test_generation_failure_is_counted_and_reported(self):
         with mock.patch.object(bot.generator, 'collect_signals', side_effect=RuntimeError('feeds down')):
             self.assertIsNone(self.engine.generate('cricket', 'image'))

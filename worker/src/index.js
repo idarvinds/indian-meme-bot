@@ -110,13 +110,16 @@ async function handleTelegram(request, env, ctx, cfg) {
   }
   const update = await request.json();
   const cb = update.callback_query;
-  const msg = update.message;
+  const post = update.channel_post;
+  const msg = update.message || post;
   const from = String((cb || msg || {}).from?.id || '');
+  // Only channel admins can post in a channel, so a command posted in the bot's own channel counts as the moderator's.
+  const fromOwnChannel = Boolean(post && cfg.TELEGRAM_CHAT_ID && String(post.chat?.id) === String(cfg.TELEGRAM_CHAT_ID));
   if (cb && cb.data === 'x') {
     ctx.waitUntil(telegram(cfg, 'answerCallbackQuery', { callback_query_id: cb.id, text: 'Already handled' }));
     return new Response('ok');
   }
-  if (from !== String(cfg.TELEGRAM_MODERATOR_USER_ID)) {
+  if (from !== String(cfg.TELEGRAM_MODERATOR_USER_ID) && !fromOwnChannel) {
     if (cb) ctx.waitUntil(telegram(cfg, 'answerCallbackQuery', { callback_query_id: cb.id, text: 'Only the moderator can decide' }));
     return new Response('ok');
   }
@@ -149,6 +152,7 @@ async function handleSetup(request, env) {
     TELEGRAM_BOT_TOKEN: String(body.telegram_bot_token || ''),
     TELEGRAM_MODERATOR_USER_ID: String(body.telegram_moderator_user_id || ''),
     GH_DISPATCH_TOKEN: String(body.gh_dispatch_token || ''),
+    TELEGRAM_CHAT_ID: String(body.telegram_chat_id || ''),
   };
   if (!cfg.TELEGRAM_BOT_TOKEN || !/^\d+$/.test(cfg.TELEGRAM_MODERATOR_USER_ID) || !cfg.GH_DISPATCH_TOKEN) {
     return new Response('missing values', { status: 400 });

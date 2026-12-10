@@ -32,6 +32,7 @@ jobs:
           GH_DISPATCH_TOKEN: ${{ secrets.GH_DISPATCH_TOKEN }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_MODERATOR_USER_ID: ${{ secrets.TELEGRAM_MODERATOR_USER_ID }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           python3 - <<'PY'
           import hashlib, json, os, sys, urllib.error, urllib.request
@@ -50,7 +51,7 @@ jobs:
                   fail(req.full_url.split('?')[0].replace(os.environ['TELEGRAM_BOT_TOKEN'], '***') + ' answered HTTP ' + str(error.code) + ': ' + error.read().decode(errors='replace')[:300])
           oidc = call(urllib.request.Request(os.environ['ACTIONS_ID_TOKEN_REQUEST_URL'] + '&audience=indian-meme-bot-worker',
                                              headers={'Authorization': 'Bearer ' + os.environ['ACTIONS_ID_TOKEN_REQUEST_TOKEN']}))['value']
-          body = json.dumps({'telegram_bot_token': os.environ['TELEGRAM_BOT_TOKEN'], 'telegram_moderator_user_id': os.environ['TELEGRAM_MODERATOR_USER_ID'],
+          body = json.dumps({'telegram_bot_token': os.environ['TELEGRAM_BOT_TOKEN'], 'telegram_moderator_user_id': os.environ['TELEGRAM_MODERATOR_USER_ID'], 'telegram_chat_id': os.environ.get('TELEGRAM_CHAT_ID', ''),
                              'gh_dispatch_token': os.environ['GH_DISPATCH_TOKEN']}).encode()
           print('setup:', call(urllib.request.Request(url + '/setup', data=body, headers={'Authorization': 'Bearer ' + oidc, 'content-type': 'application/json'})))
           health = call(urllib.request.Request(url + '/health'))
@@ -58,7 +59,7 @@ jobs:
           if not health.get('connected'):
               fail('Worker did not store the configuration')
           token = os.environ['TELEGRAM_BOT_TOKEN']
-          hook = json.dumps({'url': url + '/telegram', 'allowed_updates': ['callback_query', 'message'],
+          hook = json.dumps({'url': url + '/telegram', 'allowed_updates': ['callback_query', 'message', 'channel_post'],
                              'secret_token': hashlib.sha256(('webhook:' + token).encode()).hexdigest()}).encode()
           result = call(urllib.request.Request('https://api.telegram.org/bot' + token + '/setWebhook', data=hook, headers={'content-type': 'application/json'}))
           print('setWebhook:', result.get('ok'), result.get('description'))

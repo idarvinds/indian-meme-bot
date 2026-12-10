@@ -98,6 +98,8 @@ class Engine:
                 work += self.handle_callback(update['callback_query'], answer)
             elif update.get('message'):
                 self.handle_message(update['message'])
+            elif update.get('channel_post'):
+                self.handle_message(update['channel_post'], channel=True)
         self.st.save()
         for item in work:
             self.do_work(*item)
@@ -145,8 +147,9 @@ class Engine:
         tg.set_label(c, '⚡ Posting now…')
         return [('post_now', c['id'])]
 
-    def handle_message(self, message):
-        if str(message.get('from', {}).get('id', '')) != moderator_id():
+    def handle_message(self, message, channel=False):
+        own_channel = channel and str(message.get('chat', {}).get('id', '')) == str(tg.TELEGRAM_CHAT_ID)
+        if str(message.get('from', {}).get('id', '')) != moderator_id() and not own_channel:
             return
         chat = message.get('chat', {}).get('id')
         words = (message.get('text') or '').strip().split()
@@ -525,7 +528,7 @@ def ack_inbox(url, keys):
 
 
 def poll(offset, timeout):
-    data = {'timeout': timeout, 'allowed_updates': ['callback_query', 'message']}
+    data = {'timeout': timeout, 'allowed_updates': ['callback_query', 'message', 'channel_post']}
     if offset is not None:
         data['offset'] = offset
     updates = tg.call('getUpdates', data, timeout=timeout + 15)
