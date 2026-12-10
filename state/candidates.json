@@ -2304,9 +2304,10 @@
     },
     "source_url": "https://www.indiatoday.in/technology/news/story/sbi-website-hacked-bank-denies-but-proof-is-all-over-internet-that-pak-hackers-got-into-sbi-servers-3058324-2026-12-10",
     "why_relevant": "SBI security rumors and server status have been trending heavily among Indian netizens, creating immediate everyday banking anxiety.\nGoogle trend: state bank of india (500+ searches)\nHeadline: SBI website hacked? Bank denies, but proof is all over internet that Pak hackers got into SBI servers\nTemplate: Angry Sticker\nSource: https://www.indiatoday.in/technology/news/story/sbi-website-hacked-bank-denies-but-proof-is-all-over-internet-that-pak-hackers-got-into-sbi-servers-3058324-2026-12-10",
-    "status": "pending",
+    "status": "approved",
     "media_path": "generated/meme_20261210_9.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261210_9.mp4",
-    "telegram_message_id": 124
+    "telegram_message_id": 124,
+    "approved_at": "2026-12-10T13:09:16+00:00"
   }
 ]
