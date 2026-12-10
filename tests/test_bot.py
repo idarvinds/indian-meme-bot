@@ -49,6 +49,7 @@ class EngineTests(unittest.TestCase):
             mock.patch.object(store, 'CANDIDATES_FILE', d / 'candidates.json'),
             mock.patch.object(store, 'META_FILE', d / 'meta.json'),
             mock.patch.object(store, 'STATE_DIR', d),
+            mock.patch.object(bot.library, 'LIBRARY_FILE', d / 'library.json'),
             mock.patch.object(bot, 'TELEGRAM_CHAT_ID', '-100'),
             mock.patch.object(tg, 'ui', self.rec.ui),
             mock.patch.object(tg, 'notify', self.rec.notify),

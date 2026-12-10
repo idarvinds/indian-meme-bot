@@ -64,7 +64,8 @@ def set_label(candidate, text):
 
 
 def preview_text(candidate):
-    kind = '🎬 Reel' if candidate.get('kind') == 'reel' else '🖼 Post'
+    is_gif = (candidate.get('template') or {}).get('group') == 'gif'
+    kind = ('🎞 GIF meme' if is_gif else '🎬 Reel') if candidate.get('kind') == 'reel' else '🖼 Post'
     head = ('⚡ BREAKING · ' if candidate.get('urgent') else '') + kind + ' · ' + candidate.get('pillar', '').replace('_', ' ') + ' · ' + candidate.get('topic', '')
     return '\n\n'.join(filter(None, [head, candidate.get('caption', ''), candidate.get('why_relevant', '')]))[:1020]
 

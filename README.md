@@ -44,7 +44,9 @@ Secrets:
 - `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` (numeric ID of your private review channel), `TELEGRAM_MODERATOR_USER_ID` (your numeric personal ID)
 - `GEMINI_API_KEY`
 - `INSTAGRAM_ACCESS_TOKEN`, `INSTAGRAM_USER_ID`
-- `GIPHY_API_KEY` *(optional)*: a free beta key from developers.giphy.com. It adds real animated reaction GIFs to Reels. Without it, Reels animate the latest Indian still templates.
+- `GIPHY_API_KEY` *(optional, free)*: a beta key from developers.giphy.com. It turns on GIF memes: trending and desi reaction GIFs with a caption, posted as Reels. Without it, Reels animate the latest Indian still templates.
+
+**Monthly refresh.** On the last day of each month at 10 PM IST the bot rebuilds `state/library.json` with that month's trending templates (Imgflip popularity, the Indian template site's newest 300) and GIFs (GIPHY trending + Indian searches + the month's Google Trends topics), weights the new arrivals up and sends a summary on Telegram. Send `/refresh` to do it right away. A template or GIF used once is not offered again for 30 days.
 
 Variables: `INSTAGRAM_PUBLISH_ENABLED=true` to actually post; `GEMINI_MODEL` (optional).
 

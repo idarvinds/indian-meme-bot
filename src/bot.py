@@ -20,7 +20,7 @@ from datetime import timedelta
 import requests
 
 from src import generate_meme as generator
-from src import gifs, reels
+from src import gifs, library, reels
 from src.crosspost import crosspost
 from src import telegram as tg
 from src.config import PUBLIC_BASE_URL, ROOT, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
@@ -31,7 +31,7 @@ MAX_ERRORS_PER_DAY = 8
 SLOT_GRACE_HOURS = 3
 PRUNE_AFTER_DAYS = 14
 HELP = ('Commands:\n/more [n] - make n more memes now (default 3)\n/queue - approved memes waiting to post\n/status - today, queue, what works best\n'
-        '/batch - run the daily batch again\n/retry <id> - re-queue a meme whose publishing failed\n/pause - stop generating and posting\n/resume - start again')
+        '/batch - run the daily batch again\n/refresh - update templates and GIFs to the latest trending now\n/retry <id> - re-queue a meme whose publishing failed\n/pause - stop generating and posting\n/resume - start again')
 
 
 def moderator_id():
@@ -172,6 +172,9 @@ class Engine:
         elif command == '/resume':
             self.st.meta['paused'] = False
             say('▶️ Resumed.')
+        elif command == '/refresh':
+            say('Refreshing templates and GIFs to what is trending now…')
+            self.monthly_refresh(force=True)
         elif command == '/retry' and len(words) > 1:
             c = self.st.get(words[1])
             if c and c.get('status') == 'publish_failed':
@@ -209,7 +212,7 @@ class Engine:
         try:
             recent = self.st.recent_context()
             if kind == 'reel' and templates is None:
-                templates = gifs.search(pillar, avoid=recent['template_ids'], rng=self.rng) or None
+                templates = gifs.search(pillar, avoid=recent['template_ids'], rng=self.rng, library_gifs=library.load().get('gifs', [])) or None
             idea = generator.ask_gemini(self.signals(), self.st.rejected_today(), recent, pillar=(pillar, desc, feeds, evergreen), kind=kind,
                                         exclude=exclude, templates=templates, sources=sources, avoid_captions=[a for a in avoid_captions if a])
             candidate_id = self.st.next_id()
@@ -455,11 +458,21 @@ class Engine:
             self.st.save()
             self.batch()
         self.publish_due_slot()
+        self.monthly_refresh()
         self.collect_insights()
         self.check_breaking()
         self.queue_warning()
         self.prune_media()
         self.st.save()
+
+    def monthly_refresh(self, force=False):
+        """Last day of the month: swap in this month's trending templates and GIFs."""
+        if not force and not library.due(now_ist(), library.load(), gifs.enabled()):
+            return None
+        terms = [t['term'] for t in self.signals().get('google_trends', [])[:6]]
+        result = library.refresh(now_ist(), terms)
+        tg.notify(library.summary(result))
+        return result
 
     def wants_listener(self):
         if self.st.meta.get('paused') or now_ist().hour >= 23 and now_ist().minute >= 45:

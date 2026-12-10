@@ -123,7 +123,26 @@ def catalog():
     return templates
 
 
+def reset_cache():
+    _CATALOG_CACHE.clear()
+
+
 def _build_catalog():
+    """Live feeds, with the monthly library filling gaps and its new arrivals weighted up."""
+    from src import library
+    saved = library.load().get('templates', [])
+    new_ids = {str(t['id']) for t in saved if t.get('new')}
+    merged = {str(m['id']): dict(m) for m in saved}
+    merged.update({str(m['id']): dict(m) for m in live_catalog()})
+    for template_id, t in merged.items():
+        if template_id in new_ids:
+            t['weight'] = float(t.get('weight', 1.0)) * 1.5
+    if not merged:
+        raise RuntimeError('No picture templates available; add templates/catalog.json or retry the template feed')
+    return list(merged.values())
+
+
+def live_catalog():
     custom = load_json(ROOT / 'templates' / 'catalog.json', [])
     for item in custom:
         item.setdefault('weight', 2.0)
@@ -141,8 +160,6 @@ def _build_catalog():
     merged = {str(m['id']): m for m in popular}
     merged.update({str(m['id']): m for m in custom})
     merged.update({str(m['id']): m for m in fetch_latest_indian_templates()})
-    if not merged:
-        raise RuntimeError('No picture templates available; add templates/catalog.json or retry the template feed')
     return list(merged.values())
 
 

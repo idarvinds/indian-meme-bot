@@ -1,6 +1,8 @@
-"""Animated reaction GIFs from GIPHY (optional; free beta key = 100 calls/hour).
+"""Animated reaction GIFs from GIPHY (free beta key = 100 calls/hour) for GIF memes.
 
-Without GIPHY_API_KEY the Reels pipeline animates the latest Indian still templates instead.
+GIFs come from the monthly library (state/library.json: GIPHY trending + Indian searches),
+topped up with live searches. Without GIPHY_API_KEY the Reels pipeline animates the latest
+Indian still templates instead.
 """
 import os
 import random
@@ -8,6 +10,7 @@ import random
 import requests
 
 GIPHY_SEARCH = 'https://api.giphy.com/v1/gifs/search'
+GIPHY_TRENDING = 'https://api.giphy.com/v1/gifs/trending'
 VIDEO_HOSTS = ('media.giphy.com', 'i.giphy.com') + tuple('media' + str(i) + '.giphy.com' for i in range(5))
 
 # What to search per pillar: desi reactions first, so clips feel Indian.
@@ -50,9 +53,51 @@ def parse_results(payload, max_seconds=12):
     return templates
 
 
-def search(pillar, avoid=(), k=8, rng=random):
+def _get(url, **params):
+    response = requests.get(url, timeout=20, params=dict(params, api_key=os.environ['GIPHY_API_KEY'].strip(), rating='pg-13'))
+    response.raise_for_status()
+    return parse_results(response.json())
+
+
+def collect_trending(trend_terms=(), per_query=25):
+    """Monthly GIF library: GIPHY's trending GIFs, desi reactions for every pillar, and this
+    month's Indian Google Trends topics. About 30 API calls, well inside the free hourly limit."""
     if not enabled():
         return []
+    found = {}
+
+    def add(items, pillars, trending=False):
+        for gif in items:
+            entry = found.setdefault(gif['id'], dict(gif, pillars=[], trending=False))
+            entry['pillars'] = sorted(set(entry['pillars']) | set(pillars))
+            entry['trending'] = entry['trending'] or trending
+    try:
+        add(_get(GIPHY_TRENDING, limit=50, country_code='IN'), list(PILLAR_QUERIES), trending=True)
+    except (requests.RequestException, ValueError) as error:
+        print('GIPHY trending unavailable:', type(error).__name__)
+    jobs = [(q, [pillar]) for pillar, queries in PILLAR_QUERIES.items() for q in queries[:2]]
+    jobs += [(term, ['viral_trend']) for term in list(trend_terms)[:6]]
+    for query, pillars in jobs:
+        try:
+            add(_get(GIPHY_SEARCH, q=query, limit=per_query, lang='en', country_code='IN'), pillars, trending=pillars == ['viral_trend'] and query in trend_terms)
+        except (requests.RequestException, ValueError) as error:
+            print('GIPHY search unavailable for', query + ':', type(error).__name__)
+    return list(found.values())
+
+
+def from_library(library_gifs, pillar, avoid=(), k=8, rng=random):
+    """GIFs for this pillar from the monthly library, trending and newly added ones first."""
+    avoid = {str(a) for a in avoid}
+    pool = [g for g in library_gifs if g['id'] not in avoid and (pillar in g.get('pillars', ()) or g.get('trending'))]
+    rng.shuffle(pool)
+    pool.sort(key=lambda g: (not g.get('trending'), not g.get('new')))
+    return pool[:k]
+
+
+def search(pillar, avoid=(), k=8, rng=random, library_gifs=()):
+    picked = from_library(library_gifs, pillar, avoid, k, rng)
+    if len(picked) >= 3 or not enabled():
+        return picked
     queries = list(PILLAR_QUERIES.get(pillar, PILLAR_QUERIES['viral_trend']))
     rng.shuffle(queries)
     found, avoid = [], {str(a) for a in avoid}
@@ -64,6 +109,6 @@ def search(pillar, avoid=(), k=8, rng=random):
             found += [t for t in parse_results(response.json()) if t['id'] not in avoid]
         except (requests.RequestException, ValueError) as error:
             print('GIPHY unavailable:', type(error).__name__)
-    unique = list({t['id']: t for t in found}.values())
+    unique = list({t['id']: t for t in picked + found}.values())
     rng.shuffle(unique)
     return unique[:k]
