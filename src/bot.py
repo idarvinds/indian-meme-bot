@@ -43,9 +43,26 @@ def derived_secret(label):
     return hashlib.sha256((label + ':' + TELEGRAM_BOT_TOKEN).encode()).hexdigest()
 
 
+def configured_worker_url():
+    try:
+        return str(json.loads((ROOT / 'config' / 'worker.json').read_text(encoding='utf-8')).get('url', '')).rstrip('/')
+    except (OSError, ValueError):
+        return ''
+
+
 def worker_url():
-    """The worker's base URL if Telegram's webhook points at it (set by the Connect workflow)."""
-    url = str(tg.call('getWebhookInfo', {}).get('url', ''))
+    """The worker's base URL if Telegram's webhook points at it (set by the Connect workflow).
+
+    If Telegram can't be reached this run, assume the configured worker is still in charge
+    rather than failing the whole run over a network blip."""
+    try:
+        url = str(tg.call('getWebhookInfo', {}).get('url', ''))
+    except RuntimeError as error:
+        fallback = configured_worker_url()
+        if not fallback:
+            raise
+        print('Warning:', error, '- using the configured worker', fallback)
+        return fallback
     return url[:-len('/telegram')] if url.endswith('/telegram') else ''
 
 

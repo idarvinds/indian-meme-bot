@@ -1,5 +1,6 @@
 """Telegram Bot API helpers: candidate previews with buttons, status labels, notices."""
 import json
+import time
 
 import requests
 
@@ -14,13 +15,21 @@ LABELS = {
 }
 
 
-def call(method, data, timeout=35):
+RETRY_WAITS = (2, 6)
+
+
+def call(method, data, timeout=35, sleep=time.sleep):
+    """Telegram API call; brief network blips are retried before giving up."""
     if not TELEGRAM_BOT_TOKEN:
         raise RuntimeError('Missing TELEGRAM_BOT_TOKEN secret')
-    try:
-        result = requests.post(f'{TELEGRAM_API}/bot{TELEGRAM_BOT_TOKEN}/{method}', json=data, timeout=timeout).json()
-    except (requests.RequestException, ValueError):
-        raise RuntimeError('Telegram network request failed: ' + method) from None
+    for wait in RETRY_WAITS + (None,):
+        try:
+            result = requests.post(f'{TELEGRAM_API}/bot{TELEGRAM_BOT_TOKEN}/{method}', json=data, timeout=timeout).json()
+            break
+        except (requests.RequestException, ValueError):
+            if wait is None:
+                raise RuntimeError('Telegram network request failed: ' + method) from None
+            sleep(wait)
     if not result.get('ok'):
         raise RuntimeError('Telegram ' + method + ': ' + result.get('description', 'request failed'))
     return result['result']
