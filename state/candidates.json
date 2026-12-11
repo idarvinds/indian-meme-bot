@@ -2396,11 +2396,19 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Captures the wholesome cultural crossover of language quirks during street shopping in Delhi.\nEvergreen joke\nTemplate: Mai gunda hu magar mere bhi kuch usool hai",
-    "status": "approved",
+    "status": "posted",
     "media_path": "generated/meme_20261211_2.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261211_2.jpg",
     "telegram_message_id": 128,
-    "approved_at": "2026-12-11T10:28:30+00:00"
+    "approved_at": "2026-12-11T10:28:30+00:00",
+    "posted_at": "2026-12-11T14:00:42+00:00",
+    "ig_media_id": "18149807101607842",
+    "post_now": false,
+    "crossposts": {
+      "facebook": {
+        "error": "Facebook photo failed (HTTP 403): {'message': '(#200) The permission(s) publish_actions are not available. It has been deprecated. If you want to provide a way for your app users to share content to Facebook, we encourage you to use our Sharing products instead.', 'type': 'OAuthException', 'code': 2"
+      }
+    }
   },
   {
     "id": "meme_20261211_3",
