@@ -2544,9 +2544,10 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relatable universal desi behavior of trying to eat healthy while secretly indulging in junk food toppings\nEvergreen joke\nTemplate: Woman Yelling At Cat",
-    "status": "pending",
+    "status": "approved",
     "media_path": "generated/meme_20261211_6.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261211_6.jpg",
-    "telegram_message_id": 132
+    "telegram_message_id": 132,
+    "approved_at": "2026-12-11T10:29:33+00:00"
   }
 ]
