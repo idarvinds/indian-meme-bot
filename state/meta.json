@@ -1,18 +1,12 @@
 {
   "day": {
-    "date": "2026-12-11",
-    "generated": 6,
+    "date": "2026-12-12",
+    "generated": 0,
     "errors": 0,
     "breaking": 0,
-    "slots_done": [
-      "13:00",
-      "19:30",
-      "21:30"
-    ],
-    "batch_done": true,
-    "notices": [
-      "queue_low"
-    ]
+    "slots_done": [],
+    "batch_done": false,
+    "notices": []
   },
   "seen_updates": [
     711578785,
@@ -37,5 +31,20 @@
     "tech_money": 0.6,
     "food": 0.6
   },
-  "learned_reel_factor": 1.0
+  "learned_reel_factor": 1.0,
+  "previous_day": {
+    "date": "2026-12-11",
+    "generated": 6,
+    "errors": 0,
+    "breaking": 0,
+    "slots_done": [
+      "13:00",
+      "19:30",
+      "21:30"
+    ],
+    "batch_done": true,
+    "notices": [
+      "queue_low"
+    ]
+  }
 }
