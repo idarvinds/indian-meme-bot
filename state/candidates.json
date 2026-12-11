@@ -2395,10 +2395,11 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Captures the wholesome cultural crossover of language quirks during street shopping in Delhi.\nEvergreen joke\nTemplate: Mai gunda hu magar mere bhi kuch usool hai",
-    "status": "pending",
+    "status": "approved",
     "media_path": "generated/meme_20261211_2.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261211_2.jpg",
-    "telegram_message_id": 128
+    "telegram_message_id": 128,
+    "approved_at": "2026-12-11T10:28:30+00:00"
   },
   {
     "id": "meme_20261211_3",
