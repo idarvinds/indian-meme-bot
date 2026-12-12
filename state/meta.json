@@ -4,7 +4,9 @@
     "generated": 6,
     "errors": 0,
     "breaking": 0,
-    "slots_done": [],
+    "slots_done": [
+      "13:00"
+    ],
     "batch_done": true,
     "notices": []
   },
@@ -28,8 +30,8 @@
   "breaking_checked_at": "2026-12-12T06:50:28+00:00",
   "breaking_terms": [],
   "learned_pillars": {
-    "office": 0.8,
     "tech_money": 0.6,
+    "office": 0.8,
     "food": 0.6
   },
   "learned_reel_factor": 1.0,
