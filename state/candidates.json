@@ -2958,5 +2958,47 @@
     "media_path": "generated/meme_20261212_9.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261212_9.mp4",
     "telegram_message_id": 151
+  },
+  {
+    "id": "meme_20261212_10",
+    "date": "2026-12-12",
+    "created_at": "2026-12-12T16:30:34+00:00",
+    "kind": "image",
+    "pillar": "viral_trend",
+    "urgent": true,
+    "timely": true,
+    "topic": "South Africa vs Bangladesh cricket match",
+    "caption": "Har baar ka dukh. Tag a die-hard cricket fan right now!\n\n#cricket #memes #banvsa #trending",
+    "panel_text": [
+      "Jab batting collapse ke baad Bangladesh fans khud ko bolte hain ki agli baar match nahi dekhenge"
+    ],
+    "hashtags": [
+      "#cricket",
+      "#memes",
+      "#banvsa",
+      "#trending"
+    ],
+    "template": {
+      "id": "imt-29065",
+      "name": "Kya bola tune",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/kya-bola-tune.jpg",
+      "added": "2023-03-04",
+      "source": "indianmemetemplates.com, added 2023-03-04"
+    },
+    "source": {
+      "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+      "link": "https://www.cricbuzz.com/cricket-match-forecast/148017/rsa-vs-ban-2nd-t20i-bangladesh-tour-of-south-africa-2026",
+      "feed": "google_trends",
+      "trend": "south africa vs bangladesh",
+      "traffic": 100000
+    },
+    "source_url": "https://www.cricbuzz.com/cricket-match-forecast/148017/rsa-vs-ban-2nd-t20i-bangladesh-tour-of-south-africa-2026",
+    "why_relevant": "The cricket match between South Africa and Bangladesh is currently trending high on Google Search with immense public interest.\nGoogle trend: south africa vs bangladesh (100,000+ searches)\nHeadline: Live Cricket Score, Schedule, Latest News, Stats & Videos\nTemplate: Kya bola tune\nSource: https://www.cricbuzz.com/cricket-match-forecast/148017/rsa-vs-ban-2nd-t20i-bangladesh-tour-of-south-africa-2026",
+    "status": "pending",
+    "media_path": "generated/meme_20261212_10.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261212_10.jpg",
+    "telegram_message_id": 153
   }
 ]
