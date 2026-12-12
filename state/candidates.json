@@ -2565,5 +2565,231 @@
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261211_6.jpg",
     "telegram_message_id": 132,
     "approved_at": "2026-12-11T10:29:33+00:00"
+  },
+  {
+    "id": "meme_20261212_1",
+    "date": "2026-12-12",
+    "created_at": "2026-12-12T02:30:28+00:00",
+    "kind": "image",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "Desi moms trying to find lost items that are right in front of them",
+    "caption": "Every single time without fail! Tag someone who does this.\n\n#desi #mom #relatable #comedy",
+    "panel_text": [
+      "Mummy asking where the TV remote is while holding it in her hand"
+    ],
+    "hashtags": [
+      "#desi",
+      "#mom",
+      "#relatable",
+      "#comedy"
+    ],
+    "template": {
+      "id": "imt-28803",
+      "name": "Ruko jara sabar karo",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/ruko-zara-sabar-karo.jpg",
+      "added": "2023-02-28",
+      "source": "indianmemetemplates.com, added 2023-02-28"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Every Indian household experiences the universal struggle of mom asking where something is while looking straight at it.\nEvergreen joke\nTemplate: Ruko jara sabar karo",
+    "status": "pending",
+    "media_path": "generated/meme_20261212_1.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261212_1.jpg",
+    "telegram_message_id": 138
+  },
+  {
+    "id": "meme_20261212_2",
+    "date": "2026-12-12",
+    "created_at": "2026-12-12T02:30:33+00:00",
+    "kind": "image",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "External examiner asking viva questions on a random physics practical experiment",
+    "caption": "Internal examiner saving me while external is ready to fail me\n\n#collegelife #viva #engineering #exams",
+    "panel_text": [
+      "Me explaining a totally wrong theory with full confidence during viva"
+    ],
+    "hashtags": [
+      "#collegelife",
+      "#viva",
+      "#engineering",
+      "#exams"
+    ],
+    "template": {
+      "id": "imt-42292",
+      "name": "Mr. Bean Cheating in Examination",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Mr.-Bean-Cheating.webp",
+      "added": "2025-05-24",
+      "source": "indianmemetemplates.com, added 2025-05-24"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable college hostel and exam struggle that every science and engineering student goes through during practicals.\nEvergreen joke\nTemplate: Mr. Bean Cheating in Examination",
+    "status": "pending",
+    "media_path": "generated/meme_20261212_2.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261212_2.jpg",
+    "telegram_message_id": 139
+  },
+  {
+    "id": "meme_20261212_3",
+    "date": "2026-12-12",
+    "created_at": "2026-12-12T02:30:35+00:00",
+    "kind": "image",
+    "pillar": "food",
+    "urgent": false,
+    "timely": false,
+    "topic": "Ordering extra spicy momos and regretting it the next morning",
+    "caption": "Worth every single tear. Tag that friend who loves extra spicy chutney! 🔥\n\n#momos #streetfood #foodie #relatable #desi",
+    "panel_text": [
+      "Me eating extra spicy red chutney with street side momos"
+    ],
+    "hashtags": [
+      "#momos",
+      "#streetfood",
+      "#foodie",
+      "#relatable",
+      "#desi"
+    ],
+    "template": {
+      "id": "imt-42445",
+      "name": "Lo karlo Iss shareer ke saath khilwad",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Lo-karlo-Iss-shareer-ke-saath-khilwad.webp",
+      "added": "2025-05-29",
+      "source": "indianmemetemplates.com, added 2025-05-29"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable universal desi food experience regarding street food consequences\nEvergreen joke\nTemplate: Lo karlo Iss shareer ke saath khilwad",
+    "status": "pending",
+    "media_path": "generated/meme_20261212_3.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261212_3.jpg",
+    "telegram_message_id": 140
+  },
+  {
+    "id": "meme_20261212_4",
+    "date": "2026-12-12",
+    "created_at": "2026-12-12T02:30:40+00:00",
+    "kind": "reel",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": true,
+    "topic": "Ramayana Box Office Collection Day and OTT Release",
+    "caption": "Pata nahi kab aayegi OTT pe, tab tak mummy purana wala hi dekh rahi hai! 🍿✨\n\n#bollywood #ott #relatable #memes",
+    "panel_text": [
+      "Waiting for big budget movie OTT release while family watches old TV serial reruns"
+    ],
+    "hashtags": [
+      "#bollywood",
+      "#ott",
+      "#relatable",
+      "#memes"
+    ],
+    "template": {
+      "id": "giphy-xSn3u86CDfsHQcgyRS",
+      "name": "Khan Sir",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media1.giphy.com/media/v1.Y2lkPTk4NTFiMGRkcjZxYXpwc2g4a29jOXA5dmI5OHpiaGM1bWJveWlyMmdnajd3eW14aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xSn3u86CDfsHQcgyRS/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": {
+      "title": "Ramayana Box Office Collection Day 37: Ranbir Kapoor's Film Sees Slight Jump Ahead Of OTT Release - NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWERYZkl6Zm80bThJd04yTnpZM0phNzBTNWxQd2x5QlN3Z1NVd1JhSnZwU2VCeFpGUmtuR3d3d1lobVZZV3YwcUctdUs0aTlxUUUxTzZRVTNpRGwyTHl6dkZnRkp2eHd4bnNBR19GcFlTV3NwNnhLQ19OR25RNFB3Z3FySXFyc3Z5czl5S3dxbjVXNTBnd05YZXlxM2JsNTRmbDhyOWp1M1E5ZEVWalFSaVY4cjR1YlJpMHd6LVFrTkh0eTZ6QV9adi03U3cwd3M3MXRrMGdqNi1Oa3o3SVE?oc=5",
+      "feed": "entertainment_news"
+    },
+    "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWERYZkl6Zm80bThJd04yTnpZM0phNzBTNWxQd2x5QlN3Z1NVd1JhSnZwU2VCeFpGUmtuR3d3d1lobVZZV3YwcUctdUs0aTlxUUUxTzZRVTNpRGwyTHl6dkZnRkp2eHd4bnNBR19GcFlTV3NwNnhLQ19OR25RNFB3Z3FySXFyc3Z5czl5S3dxbjVXNTBnd05YZXlxM2JsNTRmbDhyOWp1M1E5ZEVWalFSaVY4cjR1YlJpMHd6LVFrTkh0eTZ6QV9adi03U3cwd3M3MXRrMGdqNi1Oa3o3SVE?oc=5",
+    "why_relevant": "The massive box office run and upcoming OTT release of Ramayana starring Ranbir Kapoor is a major national entertainment trend.\nHeadline: Ramayana Box Office Collection Day 37: Ranbir Kapoor's Film Sees Slight Jump Ahead Of OTT Release - NDTV Profit\nTemplate: Khan Sir\nSource: https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWERYZkl6Zm80bThJd04yTnpZM0phNzBTNWxQd2x5QlN3Z1NVd1JhSnZwU2VCeFpGUmtuR3d3d1lobVZZV3YwcUctdUs0aTlxUUUxTzZRVTNpRGwyTHl6dkZnRkp2eHd4bnNBR19GcFlTV3NwNnhLQ19OR25RNFB3Z3FySXFyc3Z5czl5S3dxbjVXNTBnd05YZXlxM2JsNTRmbDhyOWp1M1E5ZEVWalFSaVY4cjR1YlJpMHd6LVFrTkh0eTZ6QV9adi03U3cwd3M3MXRrMGdqNi1Oa3o3SVE?oc=5",
+    "status": "pending",
+    "media_path": "generated/meme_20261212_4.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261212_4.mp4",
+    "telegram_message_id": 141
+  },
+  {
+    "id": "meme_20261212_5",
+    "date": "2026-12-12",
+    "created_at": "2026-12-12T02:30:44+00:00",
+    "kind": "image",
+    "pillar": "viral_trend",
+    "urgent": false,
+    "timely": true,
+    "topic": "Achanak barish aur sardi aane par kapde sukhane ki chinta",
+    "caption": "Yeh dukh khatam kahe nahi hota re baba! Tag that friend whose laundry always gets stuck in the rain.\n\n#weather #mumbai #delhi #relatable #winter",
+    "panel_text": [
+      "Jab achanak barish shuru ho jaye aur saare geele kapde terrace par hi reh jaye"
+    ],
+    "hashtags": [
+      "#weather",
+      "#mumbai",
+      "#delhi",
+      "#relatable",
+      "#winter"
+    ],
+    "template": {
+      "id": "imt-44107",
+      "name": "Vegeta in the rain",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Vegeta-in-the-rain.webp",
+      "added": "2025-09-02",
+      "source": "indianmemetemplates.com, added 2025-09-02"
+    },
+    "source": {
+      "title": "শনিবার থেকেই বৃষ্টি দক্ষিণবঙ্গে! কবে কতটা ভিজতে পারে কলকাতা? পারদ নামবে কবে থেকে? রইল পূর্বাভাস",
+      "link": "https://www.anandabazar.com/west-bengal/kolkata/light-rain-forecast-in-kolkata-and-surroundings-over-the-next-few-days-and-temperature-may-drop-after-that-dgtl/cid/1732226",
+      "feed": "google_trends",
+      "trend": "আবহাওয়া",
+      "traffic": 5000
+    },
+    "source_url": "https://www.anandabazar.com/west-bengal/kolkata/light-rain-forecast-in-kolkata-and-surroundings-over-the-next-few-days-and-temperature-may-drop-after-that-dgtl/cid/1732226",
+    "why_relevant": "Weather change and rain forecasts across regions make winter clothing and drying laundry a major daily struggle for every Indian household.\nGoogle trend: আবহাওয়া (5,000+ searches)\nHeadline: শনিবার থেকেই বৃষ্টি দক্ষিণবঙ্গে! কবে কতটা ভিজতে পারে কলকাতা? পারদ নামবে কবে থেকে? রইল পূর্বাভাস\nTemplate: Vegeta in the rain\nSource: https://www.anandabazar.com/west-bengal/kolkata/light-rain-forecast-in-kolkata-and-surroundings-over-the-next-few-days-and-temperature-may-drop-after-that-dgtl/cid/1732226",
+    "status": "pending",
+    "media_path": "generated/meme_20261212_5.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261212_5.jpg",
+    "telegram_message_id": 142
+  },
+  {
+    "id": "meme_20261212_6",
+    "date": "2026-12-12",
+    "created_at": "2026-12-12T02:30:49+00:00",
+    "kind": "reel",
+    "pillar": "festivals_seasons",
+    "urgent": false,
+    "timely": false,
+    "topic": "Winter morning waking up for office or college",
+    "caption": "Razai ka pyaar is totally next level fr.\n\n#winter #morning #relatable #memes",
+    "panel_text": [
+      "Me trying to leave the warm blanket on a winter morning"
+    ],
+    "hashtags": [
+      "#winter",
+      "#morning",
+      "#relatable",
+      "#memes"
+    ],
+    "template": {
+      "id": "giphy-ji6zzUZwNIuLS",
+      "name": "Confused Little Girl",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media4.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/ji6zzUZwNIuLS/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Winter season morning struggle is a timeless and universally relatable desi experience for students and office-goers alike.\nEvergreen joke\nTemplate: Confused Little Girl",
+    "status": "pending",
+    "media_path": "generated/meme_20261212_6.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261212_6.mp4",
+    "telegram_message_id": 143
   }
 ]
