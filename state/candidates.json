@@ -2835,5 +2835,119 @@
         "error": "Facebook reel start failed (HTTP 403): {'message': '(#200) Subject does not have permission to post videos on this target', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'AVJp3136GhXJG0IC-zJmfyl'}"
       }
     }
+  },
+  {
+    "id": "meme_20261212_7",
+    "date": "2026-12-12",
+    "created_at": "2026-12-12T14:21:25+00:00",
+    "kind": "reel",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "Copying entire answers from back bencher during semester exams",
+    "caption": "Jab answer sheet mein pura paragraph same to same likh diya lekin pass hone ki guarantee zero hai.\n\n#collegelife #examtimes #backbenchers #EngineeringLife",
+    "panel_text": [
+      "Me blindly copying spelling mistakes from the back bencher"
+    ],
+    "hashtags": [
+      "#collegelife",
+      "#examtimes",
+      "#backbenchers",
+      "#EngineeringLife"
+    ],
+    "template": {
+      "id": "giphy-3aWS69ssln4rluiLPR",
+      "name": "Money by haebom",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media1.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/3aWS69ssln4rluiLPR/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Evergreen college student struggle during exams that resonates with every Indian student who has survived on last minute jugaad.\nEvergreen joke\nTemplate: Money by haebom",
+    "status": "pending",
+    "media_path": "generated/meme_20261212_7.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261212_7.mp4",
+    "telegram_message_id": 149
+  },
+  {
+    "id": "meme_20261212_8",
+    "date": "2026-12-12",
+    "created_at": "2026-12-12T14:21:31+00:00",
+    "kind": "image",
+    "pillar": "office",
+    "urgent": false,
+    "timely": false,
+    "topic": "Manager asking to join a quick zoom call on Friday evening",
+    "caption": "Every single Friday evening trauma is real. Tag that colleague right now.\n\n#officelife #corporatememes #fridayvibes #relatable #corporatehumor",
+    "panel_text": [
+      "Manager saying: Just a quick minutes call before logging off for weekend"
+    ],
+    "hashtags": [
+      "#officelife",
+      "#corporatememes",
+      "#fridayvibes",
+      "#relatable",
+      "#corporatehumor"
+    ],
+    "template": {
+      "id": "imt-29372",
+      "name": "Ranveer Allahbadia/BeerBiceps Nodding Meme",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Ranveer-Allahbadia-Reaction.jpg",
+      "added": "2023-03-27",
+      "source": "indianmemetemplates.com, added 2023-03-27"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable universal corporate experience for office-goers facing weekend plans getting ruined by last-minute meetings.\nEvergreen joke\nTemplate: Ranveer Allahbadia/BeerBiceps Nodding Meme",
+    "status": "pending",
+    "media_path": "generated/meme_20261212_8.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261212_8.jpg",
+    "telegram_message_id": 150
+  },
+  {
+    "id": "meme_20261212_9",
+    "date": "2026-12-12",
+    "created_at": "2026-12-12T14:21:36+00:00",
+    "kind": "reel",
+    "pillar": "cricket",
+    "urgent": false,
+    "timely": true,
+    "topic": "Super League Kerala final and local football fan craze",
+    "caption": "Padosi ko laga earthquake aa gaya lekin bhai ka team jeet gaya!\n\n#football #final #desi #relatable #moood",
+    "panel_text": [
+      "Me watching my local team score a last-minute screamer in the final"
+    ],
+    "hashtags": [
+      "#football",
+      "#final",
+      "#desi",
+      "#relatable",
+      "#moood"
+    ],
+    "template": {
+      "id": "giphy-TAMDuYaNqQDVH7ZFlu",
+      "name": "Diljit Dosanjh Border by T-Series",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media1.giphy.com/media/v1.Y2lkPTk4NTFiMGRkcjZxYXpwc2g4a29jOXA5dmI5OHpiaGM1bWJveWlyMmdnajd3eW14aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/TAMDuYaNqQDVH7ZFlu/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": {
+      "title": "Super League Kerala 2026 Final LIVE Streaming info — When, where to watch Calicut FC vs Forca Kochi?",
+      "link": "https://sportstar.thehindu.com/football/indian-football/super-league-kerala-final-slk-2026-finale-calicut-fc-vs-forca-kochi-live-streaming-info-tv-channel-where-to-watch/article71807028.ece",
+      "feed": "google_trends",
+      "trend": "super league kerala",
+      "traffic": 2000
+    },
+    "source_url": "https://sportstar.thehindu.com/football/indian-football/super-league-kerala-final-slk-2026-finale-calicut-fc-vs-forca-kochi-live-streaming-info-tv-channel-where-to-watch/article71807028.ece",
+    "why_relevant": "Tapping into regional sports final fever where local fans go absolute wild for their home club matches.\nGoogle trend: super league kerala (2,000+ searches)\nHeadline: Super League Kerala 2026 Final LIVE Streaming info — When, where to watch Calicut FC vs Forca Kochi?\nTemplate: Diljit Dosanjh Border by T-Series\nSource: https://sportstar.thehindu.com/football/indian-football/super-league-kerala-final-slk-2026-finale-calicut-fc-vs-forca-kochi-live-streaming-info-tv-channel-where-to-watch/article71807028.ece",
+    "status": "pending",
+    "media_path": "generated/meme_20261212_9.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261212_9.mp4",
+    "telegram_message_id": 151
   }
 ]
