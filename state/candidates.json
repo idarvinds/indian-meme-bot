@@ -3000,5 +3000,233 @@
     "media_path": "generated/meme_20261212_10.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261212_10.jpg",
     "telegram_message_id": 153
+  },
+  {
+    "id": "meme_20261213_1",
+    "date": "2026-12-13",
+    "created_at": "2026-12-13T02:30:28+00:00",
+    "kind": "reel",
+    "pillar": "cricket",
+    "urgent": false,
+    "timely": true,
+    "topic": "IPL mini auction player bidding excitement",
+    "caption": "Paisa lagana hi asli passion hai\n\n#ipl #cricket #auction #memes",
+    "panel_text": [
+      "Me explaining my fantasy team logic to dad"
+    ],
+    "hashtags": [
+      "#ipl",
+      "#cricket",
+      "#auction",
+      "#memes"
+    ],
+    "template": {
+      "id": "giphy-mX4uaavhrZfCyUgjca",
+      "name": "Jai Courtney Family",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media0.giphy.com/media/v1.Y2lkPTk4NTFiMGRkYWluY3NnMTgza3RhaWRsenhxZDgwOHp6aTBlejloemRnZW1wb25jZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/mX4uaavhrZfCyUgjca/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": {
+      "title": "आईपीएल मिनी नीलामी: 'स्मार्ट खरीदार' बिगाड़ेंगे बोली में दूसरी टीमों का खेल, किस टीम की क्या है जरूरत? जानें",
+      "link": "https://www.amarujala.com/cricket/cricket-news/ipl-2027-mini-auction-smart-buyers-could-disrupt-rivals-plans-know-what-each-team-needs-analysis-2026-12-12",
+      "feed": "google_trends",
+      "trend": "इंडियन प्रीमियर लीग",
+      "traffic": 200
+    },
+    "source_url": "https://www.amarujala.com/cricket/cricket-news/ipl-2027-mini-auction-smart-buyers-could-disrupt-rivals-plans-know-what-each-team-needs-analysis-2026-12-12",
+    "why_relevant": "IPL auction trends spark massive fan discussions and fantasy league planning across India.\nGoogle trend: इंडियन प्रीमियर लीग (200+ searches)\nHeadline: आईपीएल मिनी नीलामी: 'स्मार्ट खरीदार' बिगाड़ेंगे बोली में दूसरी टीमों का खेल, किस टीम की क्या है जरूरत? जानें\nTemplate: Jai Courtney Family\nSource: https://www.amarujala.com/cricket/cricket-news/ipl-2027-mini-auction-smart-buyers-could-disrupt-rivals-plans-know-what-each-team-needs-analysis-2026-12-12",
+    "status": "pending",
+    "media_path": "generated/meme_20261213_1.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261213_1.mp4",
+    "telegram_message_id": 155
+  },
+  {
+    "id": "meme_20261213_2",
+    "date": "2026-12-13",
+    "created_at": "2026-12-13T02:30:34+00:00",
+    "kind": "reel",
+    "pillar": "food",
+    "urgent": false,
+    "timely": false,
+    "topic": "Ordering food on Swiggy and waiting for the delivery partner",
+    "caption": "Bhai thoda aur fast aa jaao, pet mein ghante baj rahe hain!\n\n#swiggy #foodie #relatable #desi",
+    "panel_text": [
+      "Me watching the delivery partner stop two streets away with my biryani"
+    ],
+    "hashtags": [
+      "#swiggy",
+      "#foodie",
+      "#relatable",
+      "#desi"
+    ],
+    "template": {
+      "id": "giphy-lGBecpB2dIMwt6ohfI",
+      "name": "Cute Cat Smile by Bashar",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media3.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/lGBecpB2dIMwt6ohfI/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Evergreen desi experience of tracking the delivery agent on the map when you are super hungry.\nEvergreen joke\nTemplate: Cute Cat Smile by Bashar",
+    "status": "pending",
+    "media_path": "generated/meme_20261213_2.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261213_2.mp4",
+    "telegram_message_id": 156
+  },
+  {
+    "id": "meme_20261213_3",
+    "date": "2026-12-13",
+    "created_at": "2026-12-13T02:30:37+00:00",
+    "kind": "image",
+    "pillar": "tech_money",
+    "urgent": false,
+    "timely": true,
+    "topic": "Bank FD interest rate hike and investment returns",
+    "caption": "Paisa ho toh aisi safety ho! Tag that friend who thinks FD makes him Warren Buffett.\n\n#finance #banking #relatable #memes",
+    "panel_text": [
+      "Jab bank manager bole ki FD rate badh gaya aur pure saal ka interest dekh kar rona aa jaye"
+    ],
+    "hashtags": [
+      "#finance",
+      "#banking",
+      "#relatable",
+      "#memes"
+    ],
+    "template": {
+      "id": "imt-37626",
+      "name": "Girl Crying at Diljit Dosanjh Concert",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/girl-crying-at-diljit-concert.webp",
+      "added": "2024-11-22",
+      "source": "indianmemetemplates.com, added 2024-11-22"
+    },
+    "source": {
+      "title": "ये बैंक दे रहा FD पर 8.6% ब्‍याज, जानें 5 लाख पर कितनी कमाई",
+      "link": "https://www.aajtak.in/business/utility/photo/bank-hike-fixed-deposit-rates-calculation-on-five-lakhs-tutd-2720287-2026-12-12",
+      "feed": "google_trends",
+      "trend": "निवेश",
+      "traffic": 100
+    },
+    "source_url": "https://www.aajtak.in/business/utility/photo/bank-hike-fixed-deposit-rates-calculation-on-five-lakhs-tutd-2720287-2026-12-12",
+    "why_relevant": "Banks increasing FD interest rates makes every middle-class Indian calculating fixed returns feel like a financial expert.\nGoogle trend: निवेश (100+ searches)\nHeadline: ये बैंक दे रहा FD पर 8.6% ब्‍याज, जानें 5 लाख पर कितनी कमाई\nTemplate: Girl Crying at Diljit Dosanjh Concert\nSource: https://www.aajtak.in/business/utility/photo/bank-hike-fixed-deposit-rates-calculation-on-five-lakhs-tutd-2720287-2026-12-12",
+    "status": "pending",
+    "media_path": "generated/meme_20261213_3.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261213_3.jpg",
+    "telegram_message_id": 157
+  },
+  {
+    "id": "meme_20261213_4",
+    "date": "2026-12-13",
+    "created_at": "2026-12-13T02:30:39+00:00",
+    "kind": "image",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": true,
+    "topic": "Shraddha Kapoor's film box office success compared to other releases",
+    "caption": "Achanak se box office numbers dekh kar sabka yahi haal hai!\n\n#bollywood #boxoffice #memes #trending",
+    "panel_text": [
+      "Jab friends bole ki weekend par movie plan cancel hai kyunki budget tight hai"
+    ],
+    "hashtags": [
+      "#bollywood",
+      "#boxoffice",
+      "#memes",
+      "#trending"
+    ],
+    "template": {
+      "id": "imt-28784",
+      "name": "Ye kaha dark hai ye toh zindagi hai",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/ye-kaha-dark-hai-ye-toh-zindagi-hai.jpg",
+      "added": "2023-02-28",
+      "source": "indianmemetemplates.com, added 2023-02-28"
+    },
+    "source": {
+      "title": "Eetha box office collection day 9: Shraddha Kapoor's film earns 10X as much as Salman Khan's Maatrubhumi, crosses ₹70 crore | Bollywood - Hindustan Times",
+      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNaVdGTXVBdnRmQ21EMVNzR2MtcWphTi1MSFMxUURVdGtIMmJ1eGdackllM2FlV0x5ampSUkQ2MDJCUUhuaGNqMFFsekoyRmJBcVdsWUQ1TFJPaDNlRmo5aUVLMURXdkRrbkFvQjVHREs5QUs1UVY5VEozUjdjRkI3YWtRb1A5RWswTTlkaXhRQURjLUhuQXlUNmlXUmp4X1Y5aG1uSGYzZTFsQ3lIcnR6MklCb1pqaUxpeDdfWmJHcHF2RFdOQVFvSGU5cTFOSEtESUQxbTV3T0NfeWdRUlRzU0dVd3FGSVZramE4QTBjUDVNNlI2MnNxWFBldjB1UDlYNHkwVXFaN0RCM0VXR05jeG8wb3NiVmlaZm1ZX2tBTWZCSERq0gGqAkFVX3lxTE9pNWtjMUV5V0Z1MHlrSmNYeWltMzFJbFZ4RHl5LUZ4bUw5T2Z0a1dZZkxYRThWM0dMS2hta0FsYjVVSHRxcWR1bk9SYkl0S2xNY1VwZlh6U3l3MGFVR3ljODZnRWdBTlhScFJGdjhfUTVGVUd6XzNkWjZUMTFVVldHcWFqaXcwU0JYT1AxWnRDTXpkWlZKV0ZHTlA5UHlKczc1MjFQVEF2MFZFWm1YM3otSUFwOTkybEgyS2hOd0ZmcU1HSGFKV2tVZ3lTeDFMTnQ0bU0zWEFVRWxsTlk0WUdqZ0prejd4d0cwcDdKSE5aa2ExNm5CX0pYSVRXOUZHMjdVOHBKVHJ4YlhueUJvOW1UM2VDX0RRcTgxajEtbENJUE9Pam5CeHFzVGc?oc=5",
+      "feed": "entertainment_news"
+    },
+    "source_url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNaVdGTXVBdnRmQ21EMVNzR2MtcWphTi1MSFMxUURVdGtIMmJ1eGdackllM2FlV0x5ampSUkQ2MDJCUUhuaGNqMFFsekoyRmJBcVdsWUQ1TFJPaDNlRmo5aUVLMURXdkRrbkFvQjVHREs5QUs1UVY5VEozUjdjRkI3YWtRb1A5RWswTTlkaXhRQURjLUhuQXlUNmlXUmp4X1Y5aG1uSGYzZTFsQ3lIcnR6MklCb1pqaUxpeDdfWmJHcHF2RFdOQVFvSGU5cTFOSEtESUQxbTV3T0NfeWdRUlRzU0dVd3FGSVZramE4QTBjUDVNNlI2MnNxWFBldjB1UDlYNHkwVXFaN0RCM0VXR05jeG8wb3NiVmlaZm1ZX2tBTWZCSERq0gGqAkFVX3lxTE9pNWtjMUV5V0Z1MHlrSmNYeWltMzFJbFZ4RHl5LUZ4bUw5T2Z0a1dZZkxYRThWM0dMS2hta0FsYjVVSHRxcWR1bk9SYkl0S2xNY1VwZlh6U3l3MGFVR3ljODZnRWdBTlhScFJGdjhfUTVGVUd6XzNkWjZUMTFVVldHcWFqaXcwU0JYT1AxWnRDTXpkWlZKV0ZHTlA5UHlKczc1MjFQVEF2MFZFWm1YM3otSUFwOTkybEgyS2hOd0ZmcU1HSGFKV2tVZ3lTeDFMTnQ0bU0zWEFVRWxsTlk0WUdqZ0prejd4d0cwcDdKSE5aa2ExNm5CX0pYSVRXOUZHMjdVOHBKVHJ4YlhueUJvOW1UM2VDX0RRcTgxajEtbENJUE9Pam5CeHFzVGc?oc=5",
+    "why_relevant": "Shraddha Kapoor's film box office collection surge is trending massively across entertainment news and social media feeds.\nHeadline: Eetha box office collection day 9: Shraddha Kapoor's film earns 10X as much as Salman Khan's Maatrubhumi, crosses ₹70 crore | Bollywood - Hindustan Times\nTemplate: Ye kaha dark hai ye toh zindagi hai\nSource: https://news.google.com/rss/articles/CBMipAJBVV95cUxNaVdGTXVBdnRmQ21EMVNzR2MtcWphTi1MSFMxUURVdGtIMmJ1eGdackllM2FlV0x5ampSUkQ2MDJCUUhuaGNqMFFsekoyRmJBcVdsWUQ1TFJPaDNlRmo5aUVLMURXdkRrbkFvQjVHREs5QUs1UVY5VEozUjdjRkI3YWtRb1A5RWswTTlkaXhRQURjLUhuQXlUNmlXUmp4X1Y5aG1uSGYzZTFsQ3lIcnR6MklCb1pqaUxpeDdfWmJHcHF2RFdOQVFvSGU5cTFOSEtESUQxbTV3T0NfeWdRUlRzU0dVd3FGSVZramE4QTBjUDVNNlI2MnNxWFBldjB1UDlYNHkwVXFaN0RCM0VXR05jeG8wb3NiVmlaZm1ZX2tBTWZCSERq0gGqAkFVX3lxTE9pNWtjMUV5V0Z1MHlrSmNYeWltMzFJbFZ4RHl5LUZ4bUw5T2Z0a1dZZkxYRThWM0dMS2hta0FsYjVVSHRxcWR1bk9SYkl0S2xNY1VwZlh6U3l3MGFVR3ljODZnRWdBTlhScFJGdjhfUTVGVUd6XzNkWjZUMTFVVldHcWFqaXcwU0JYT1AxWnRDTXpkWlZKV0ZHTlA5UHlKczc1MjFQVEF2MFZFWm1YM3otSUFwOTkybEgyS2hOd0ZmcU1HSGFKV2tVZ3lTeDFMTnQ0bU0zWEFVRWxsTlk0WUdqZ0prejd4d0cwcDdKSE5aa2ExNm5CX0pYSVRXOUZHMjdVOHBKVHJ4YlhueUJvOW1UM2VDX0RRcTgxajEtbENJUE9Pam5CeHFzVGc?oc=5",
+    "status": "pending",
+    "media_path": "generated/meme_20261213_4.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261213_4.jpg",
+    "telegram_message_id": 158
+  },
+  {
+    "id": "meme_20261213_5",
+    "date": "2026-12-13",
+    "created_at": "2026-12-13T02:30:43+00:00",
+    "kind": "reel",
+    "pillar": "office",
+    "urgent": false,
+    "timely": false,
+    "topic": "Manager scheduling a surprise appraisal meeting",
+    "caption": "Jab Friday evening ko manager ka message aaye 'Bhai ek quick call hai'\n\n#corporatelife #officememes #relatable #mondayblues",
+    "panel_text": [
+      "Manager: Can we have a quick sync-up call right now?"
+    ],
+    "hashtags": [
+      "#corporatelife",
+      "#officememes",
+      "#relatable",
+      "#mondayblues"
+    ],
+    "template": {
+      "id": "giphy-cg0AbC5heAd4ip7vIO",
+      "name": "Aamir Khan Son",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media0.giphy.com/media/v1.Y2lkPTk4NTFiMGRkcjZxYXpwc2g4a29jOXA5dmI5OHpiaGM1bWJveWlyMmdnajd3eW14aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/cg0AbC5heAd4ip7vIO/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the universal corporate anxiety around appraisal meetings and HR catch-ups.\nEvergreen joke\nTemplate: Aamir Khan Son",
+    "status": "pending",
+    "media_path": "generated/meme_20261213_5.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261213_5.mp4",
+    "telegram_message_id": 159
+  },
+  {
+    "id": "meme_20261213_6",
+    "date": "2026-12-13",
+    "created_at": "2026-12-13T02:30:48+00:00",
+    "kind": "reel",
+    "pillar": "festivals_seasons",
+    "urgent": false,
+    "timely": false,
+    "topic": "Wedding season relative asking about career plans",
+    "caption": "Shadi mein khana kam aur gyan jyada milta hai\n\n#shaadi #relatives #desi #humor",
+    "panel_text": [
+      "Sharma uncle asking your package at a wedding buffet"
+    ],
+    "hashtags": [
+      "#shaadi",
+      "#relatives",
+      "#desi",
+      "#humor"
+    ],
+    "template": {
+      "id": "giphy-QsmBnZDjn2m7adF69M",
+      "name": "Sarcastic Shah Rukh Khan by Amazon miniTV",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkcjZxYXpwc2g4a29jOXA5dmI5OHpiaGM1bWJveWlyMmdnajd3eW14aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/QsmBnZDjn2m7adF69M/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Wedding season brings endless family gatherings and the mandatory unsolicited career advice from distant relatives.\nEvergreen joke\nTemplate: Sarcastic Shah Rukh Khan by Amazon miniTV",
+    "status": "pending",
+    "media_path": "generated/meme_20261213_6.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261213_6.mp4",
+    "telegram_message_id": 160
   }
 ]
