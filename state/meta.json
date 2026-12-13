@@ -5,7 +5,8 @@
     "errors": 0,
     "breaking": 0,
     "slots_done": [
-      "13:00"
+      "13:00",
+      "19:30"
     ],
     "batch_done": true,
     "notices": [
@@ -38,11 +39,11 @@
     "south africa vs bangladesh"
   ],
   "learned_pillars": {
-    "office": 0.8,
-    "food": 0.6,
     "festivals_seasons": 0.6,
+    "regional": 0.8,
     "tech_money": 1.8,
-    "regional": 0.8
+    "office": 0.8,
+    "food": 0.6
   },
   "learned_reel_factor": 1.8,
   "previous_day": {
