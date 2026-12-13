@@ -2921,11 +2921,12 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relatable universal corporate experience for office-goers facing weekend plans getting ruined by last-minute meetings.\nEvergreen joke\nTemplate: Ranveer Allahbadia/BeerBiceps Nodding Meme",
-    "status": "approved",
+    "status": "publish_failed",
     "media_path": "generated/meme_20261212_8.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261212_8.jpg",
     "telegram_message_id": 150,
-    "approved_at": "2026-12-13T03:38:54+00:00"
+    "approved_at": "2026-12-13T03:38:54+00:00",
+    "error": "page token: Instagram publish failed (HTTP 400): Media ID is not available | Instagram token: Instagram container failed (HTTP 400): Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
   },
   {
     "id": "meme_20261212_9",
