@@ -2843,6 +2843,15 @@
       "facebook": {
         "error": "Facebook reel start failed (HTTP 403): {'message': '(#200) Subject does not have permission to post videos on this target', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'AVJp3136GhXJG0IC-zJmfyl'}"
       }
+    },
+    "insights_24h": {
+      "reach": 110,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 119,
+      "score": 0.0
     }
   },
   {
@@ -3073,11 +3082,19 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Evergreen desi experience of tracking the delivery agent on the map when you are super hungry.\nEvergreen joke\nTemplate: Cute Cat Smile by Bashar",
-    "status": "approved",
+    "status": "posted",
     "media_path": "generated/meme_20261213_2.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261213_2.mp4",
     "telegram_message_id": 156,
-    "approved_at": "2026-12-13T03:39:37+00:00"
+    "approved_at": "2026-12-13T03:39:37+00:00",
+    "posted_at": "2026-12-13T07:31:04+00:00",
+    "ig_media_id": "18654513892006625",
+    "post_now": false,
+    "crossposts": {
+      "facebook": {
+        "error": "Facebook reel start failed (HTTP 403): {'message': '(#200) Subject does not have permission to post videos on this target', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'AEm4G4Iw3VU0JAK2j34nxKk'}"
+      }
+    }
   },
   {
     "id": "meme_20261213_3",
