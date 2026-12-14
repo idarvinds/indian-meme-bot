@@ -3510,9 +3510,10 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relatable evergreen college experience of night-before-exam panic studying across India.\nEvergreen joke\nTemplate: Shocked Eyes by MOODMAN",
-    "status": "pending",
+    "status": "approved",
     "media_path": "generated/meme_20261214_6.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261214_6.mp4",
-    "telegram_message_id": 172
+    "telegram_message_id": 172,
+    "approved_at": "2026-12-14T08:06:14+00:00"
   }
 ]
