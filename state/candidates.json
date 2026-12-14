@@ -3266,5 +3266,235 @@
         "error": "Facebook reel start failed (HTTP 403): {'message': '(#200) Subject does not have permission to post videos on this target', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'AlPgPIk2n4zCf4uVuW8PUSr'}"
       }
     }
+  },
+  {
+    "id": "meme_20261214_1",
+    "date": "2026-12-14",
+    "created_at": "2026-12-14T02:30:31+00:00",
+    "kind": "image",
+    "pillar": "cricket",
+    "urgent": false,
+    "timely": true,
+    "topic": "Ex-cricketers criticising team performance on TV debates",
+    "caption": "Expert advice level max! Tag a friend who watches every post match show. #CricketFans #MatchDay #DesiHumor #TeamIndia\n\n#CricketFans #MatchDay #DesiHumor #TeamIndia",
+    "panel_text": [
+      "Jab TV news par ex-cricketers match haar ke baad analysis dene lagte hain"
+    ],
+    "hashtags": [
+      "#CricketFans",
+      "#MatchDay",
+      "#DesiHumor",
+      "#TeamIndia"
+    ],
+    "template": {
+      "id": "imt-37624",
+      "name": "Sachai chupai gayi , Afwa Udayi gayi",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Sacchai-Chupai-Gayi-Abhinav-Arora.webp",
+      "added": "2024-11-22",
+      "source": "indianmemetemplates.com, added 2024-11-22"
+    },
+    "source": {
+      "title": "Missed 400, shaky combinations: India's issues go beyond dew as flaws exposed in Vizag - India Today",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcXE4cnF2WVVJRkZSUThWUTZjdS1SY1lCQlF5TTJrSnFkRVRjelRQZFlfeHhlbllYSTdXRVhpUDlBZ0NkWW1TWkg0R0o2TExLS1dNTFUyU0dIMXZROGptaHg2cWQwNDZXNHRzV0stcnBpWkpNVW1kNi12a3Fob2dvZzlwTGNLZ3hDR1VUNDZXY1FsQkJNU2g2Mzl6T3VJVXF6REdnUERORlo2M2dpellPeVhRMFJld0VFMHBtNEFYM3rSAcYBQVVfeXFMUGdSRnZKSEdKSEVoYlBGM0x5cnJIYWRtVnhWbFh4ZDhpZkJrb2JUbFhibVBDYUhCSWp3aElCbjNDOUZ6bHhtX2U0MENEbnUwU2lId25YeVRUWmVBdGd6dzRReExiekdYQzZnQUF6MnU4Y1Byc2NFQnlzaVI0WkJGR3UwQ3RaV2huSVprRzk1aW1kSlN0TVYzUmR1eG1vUkd2REJxdDVzNldXcDBjWWJCdkRILUNzYXA3R0NMbVlWZzhfWS0wN0xB?oc=5",
+      "feed": "cricket_news",
+      "trend": "today",
+      "traffic": 500
+    },
+    "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcXE4cnF2WVVJRkZSUThWUTZjdS1SY1lCQlF5TTJrSnFkRVRjelRQZFlfeHhlbllYSTdXRVhpUDlBZ0NkWW1TWkg0R0o2TExLS1dNTFUyU0dIMXZROGptaHg2cWQwNDZXNHRzV0stcnBpWkpNVW1kNi12a3Fob2dvZzlwTGNLZ3hDR1VUNDZXY1FsQkJNU2g2Mzl6T3VJVXF6REdnUERORlo2M2dpellPeVhRMFJld0VFMHBtNEFYM3rSAcYBQVVfeXFMUGdSRnZKSEdKSEVoYlBGM0x5cnJIYWRtVnhWbFh4ZDhpZkJrb2JUbFhibVBDYUhCSWp3aElCbjNDOUZ6bHhtX2U0MENEbnUwU2lId25YeVRUWmVBdGd6dzRReExiekdYQzZnQUF6MnU4Y1Byc2NFQnlzaVI0WkJGR3UwQ3RaV2huSVprRzk1aW1kSlN0TVYzUmR1eG1vUkd2REJxdDVzNldXcDBjWWJCdkRILUNzYXA3R0NMbVlWZzhfWS0wN0xB?oc=5",
+    "why_relevant": "Cricket discussions and expert studio panel debates after matches are trending among fans.\nGoogle trend: today (500+ searches)\nHeadline: Missed 400, shaky combinations: India's issues go beyond dew as flaws exposed in Vizag - India Today\nTemplate: Sachai chupai gayi , Afwa Udayi gayi\nSource: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcXE4cnF2WVVJRkZSUThWUTZjdS1SY1lCQlF5TTJrSnFkRVRjelRQZFlfeHhlbllYSTdXRVhpUDlBZ0NkWW1TWkg0R0o2TExLS1dNTFUyU0dIMXZROGptaHg2cWQwNDZXNHRzV0stcnBpWkpNVW1kNi12a3Fob2dvZzlwTGNLZ3hDR1VUNDZXY1FsQkJNU2g2Mzl6T3VJVXF6REdnUERORlo2M2dpellPeVhRMFJld0VFMHBtNEFYM3rSAcYBQVVfeXFMUGdSRnZKSEdKSEVoYlBGM0x5cnJIYWRtVnhWbFh4ZDhpZkJrb2JUbFhibVBDYUhCSWp3aElCbjNDOUZ6bHhtX2U0MENEbnUwU2lId25YeVRUWmVBdGd6dzRReExiekdYQzZnQUF6MnU4Y1Byc2NFQnlzaVI0WkJGR3UwQ3RaV2huSVprRzk1aW1kSlN0TVYzUmR1eG1vUkd2REJxdDVzNldXcDBjWWJCdkRILUNzYXA3R0NMbVlWZzhfWS0wN0xB?oc=5",
+    "status": "pending",
+    "media_path": "generated/meme_20261214_1.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261214_1.jpg",
+    "telegram_message_id": 167
+  },
+  {
+    "id": "meme_20261214_2",
+    "date": "2026-12-14",
+    "created_at": "2026-12-14T02:30:34+00:00",
+    "kind": "image",
+    "pillar": "tech_money",
+    "urgent": false,
+    "timely": true,
+    "topic": "Winning a car in a touch the car challenge contest",
+    "caption": "Pata nahi kab milegi gaadi par sapne pure ho rahe hain!\n\n#desimemes #cars #trending #humour",
+    "panel_text": [
+      "Me touching the showroom display car for hours to win it"
+    ],
+    "hashtags": [
+      "#desimemes",
+      "#cars",
+      "#trending",
+      "#humour"
+    ],
+    "template": {
+      "id": "imt-28791",
+      "name": "Samajh rahe ho Harsh Beniwal",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/samajh-rahe-ho.jpg",
+      "added": "2023-02-28",
+      "source": "indianmemetemplates.com, added 2023-02-28"
+    },
+    "source": {
+      "title": "'टच द कार चैलेंज' में श्याम कुमार बने चैंपियन, 16 लाख की कार जीती, रनर-अप को भी मिली गाड़ी",
+      "link": "https://www.bbc.com/hindi/articles/cmrrgv7y0jggo",
+      "feed": "google_trends",
+      "trend": "कार",
+      "traffic": 1000
+    },
+    "source_url": "https://www.bbc.com/hindi/articles/cmrrgv7y0jggo",
+    "why_relevant": "Car winning contest trends capture viral desi dreams of getting rich quick or showing off skills.\nGoogle trend: कार (1,000+ searches)\nHeadline: 'टच द कार चैलेंज' में श्याम कुमार बने चैंपियन, 16 लाख की कार जीती, रनर-अप को भी मिली गाड़ी\nTemplate: Samajh rahe ho Harsh Beniwal\nSource: https://www.bbc.com/hindi/articles/cmrrgv7y0jggo",
+    "status": "pending",
+    "media_path": "generated/meme_20261214_2.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261214_2.jpg",
+    "telegram_message_id": 168
+  },
+  {
+    "id": "meme_20261214_3",
+    "date": "2026-12-14",
+    "created_at": "2026-12-14T02:30:42+00:00",
+    "kind": "reel",
+    "pillar": "viral_trend",
+    "urgent": false,
+    "timely": true,
+    "topic": "Dense fog weather alert in northern India",
+    "caption": "Padosi ki gaadi pe haath laga ke check karna padta hai ki apni hai ya nahi! 💀\n\n#winter #fog #relatable #desi",
+    "panel_text": [
+      "Me trying to find my own bike in the office parking during morning fog"
+    ],
+    "hashtags": [
+      "#winter",
+      "#fog",
+      "#relatable",
+      "#desi"
+    ],
+    "template": {
+      "id": "giphy-Fn0ysbG90HX0uj5shv",
+      "name": "Peace Dont Talk To Me",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/Fn0ysbG90HX0uj5shv/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": {
+      "title": "IMD issues orange alert for dense to very dense fog in Punjab, Uttar Pradesh",
+      "link": "https://newsonair.gov.in/imd-issues-orange-alert-for-dense-to-very-dense-fog-in-punjab-uttar-pradesh/",
+      "feed": "google_trends",
+      "trend": "today's weather",
+      "traffic": 1000
+    },
+    "source_url": "https://newsonair.gov.in/imd-issues-orange-alert-for-dense-to-very-dense-fog-in-punjab-uttar-pradesh/",
+    "why_relevant": "The IMD orange alert for dense fog across Punjab and UP is a major trending topic as people deal with extreme winter visibility issues.\nGoogle trend: today's weather (1,000+ searches)\nHeadline: IMD issues orange alert for dense to very dense fog in Punjab, Uttar Pradesh\nTemplate: Peace Dont Talk To Me\nSource: https://newsonair.gov.in/imd-issues-orange-alert-for-dense-to-very-dense-fog-in-punjab-uttar-pradesh/",
+    "status": "pending",
+    "media_path": "generated/meme_20261214_3.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261214_3.mp4",
+    "telegram_message_id": 169
+  },
+  {
+    "id": "meme_20261214_4",
+    "date": "2026-12-14",
+    "created_at": "2026-12-14T02:30:48+00:00",
+    "kind": "reel",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "Desi mom hiding cash inside old grocery biscuit tins",
+    "caption": "Trust issues started right here in the living room.\n\n#desimom #relatable #childhoodmemories #indianhousehold",
+    "panel_text": [
+      "Me opening the butter cookies box to eat one biscuit"
+    ],
+    "hashtags": [
+      "#desimom",
+      "#relatable",
+      "#childhoodmemories",
+      "#indianhousehold"
+    ],
+    "template": {
+      "id": "giphy-fXnRObM8Q0RkOmR5nf",
+      "name": "No Way Funny Meme",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/fXnRObM8Q0RkOmR5nf/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Every Indian kid has experienced the betrayal of opening a Parle-G tin expecting biscuits only to find mummy's emergency cash stash.\nEvergreen joke\nTemplate: No Way Funny Meme",
+    "status": "pending",
+    "media_path": "generated/meme_20261214_4.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261214_4.mp4",
+    "telegram_message_id": 170
+  },
+  {
+    "id": "meme_20261214_5",
+    "date": "2026-12-14",
+    "created_at": "2026-12-14T02:30:55+00:00",
+    "kind": "reel",
+    "pillar": "regional",
+    "urgent": false,
+    "timely": false,
+    "topic": "Trying to explain directions in your home city using local landmarks instead of road names",
+    "caption": "Google Maps could never compete with 'woh purane wale temple ke paas se right' energy.\n\n#memes #desithings #relatable #funnymemes",
+    "panel_text": [
+      "Wahan se left lo jahan purani halwai ki dukan thi!"
+    ],
+    "hashtags": [
+      "#memes",
+      "#desithings",
+      "#relatable",
+      "#funnymemes"
+    ],
+    "template": {
+      "id": "giphy-ILx3tjWgaP0cjUf0Wx",
+      "name": "Dance Animation",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media0.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/ILx3tjWgaP0cjUf0Wx/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Captures the classic Indian quirk of giving directions based on old shops and temples rather than GPS street names.\nEvergreen joke\nTemplate: Dance Animation",
+    "status": "pending",
+    "media_path": "generated/meme_20261214_5.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261214_5.mp4",
+    "telegram_message_id": 171
+  },
+  {
+    "id": "meme_20261214_6",
+    "date": "2026-12-14",
+    "created_at": "2026-12-14T02:31:03+00:00",
+    "kind": "reel",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "Engineering students studying the entire semester syllabus one night before the exam",
+    "caption": "Engineering life mein raat baaki baat baaki aur syllabus abhi baaki!\n\n#collegelife #engineering #exams #hostel",
+    "panel_text": [
+      "Me opening the textbook at three AM the night before semester exams"
+    ],
+    "hashtags": [
+      "#collegelife",
+      "#engineering",
+      "#exams",
+      "#hostel"
+    ],
+    "template": {
+      "id": "giphy-FY8c5SKwiNf1EtZKGs",
+      "name": "Shocked Eyes by MOODMAN",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media0.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/FY8c5SKwiNf1EtZKGs/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable evergreen college experience of night-before-exam panic studying across India.\nEvergreen joke\nTemplate: Shocked Eyes by MOODMAN",
+    "status": "pending",
+    "media_path": "generated/meme_20261214_6.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261214_6.mp4",
+    "telegram_message_id": 172
   }
 ]
