@@ -34,15 +34,15 @@
     711578803,
     711578804
   ],
-  "breaking_checked_at": "2026-12-15T06:40:27+00:00",
+  "breaking_checked_at": "2026-12-15T07:40:32+00:00",
   "breaking_terms": [
     "south africa vs bangladesh"
   ],
   "learned_pillars": {
-    "office": 0.8,
-    "food": 0.88,
     "festivals_seasons": 0.6,
+    "office": 0.8,
     "tech_money": 1.8,
+    "food": 0.88,
     "regional": 0.8
   },
   "learned_reel_factor": 1.8,
