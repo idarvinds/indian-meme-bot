@@ -2644,6 +2644,15 @@
       "saved": 0,
       "views": 0,
       "score": 0.0
+    },
+    "insights_72h": {
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 0,
+      "score": 0.0
     }
   },
   {
@@ -3558,6 +3567,15 @@
       "facebook": {
         "error": "Facebook reel start failed (HTTP 403): {'message': '(#200) Subject does not have permission to post videos on this target', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'AlL-HQRWKv2n4QKlWB0WdXd'}"
       }
+    },
+    "insights_24h": {
+      "reach": 120,
+      "likes": 7,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 128,
+      "score": 58.33
     }
   },
   {
