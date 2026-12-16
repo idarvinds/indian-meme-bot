@@ -9,7 +9,8 @@
     ],
     "batch_done": true,
     "notices": [
-      "empty_13:00"
+      "empty_13:00",
+      "queue_low"
     ]
   },
   "seen_updates": [
@@ -34,7 +35,7 @@
     711578803,
     711578804
   ],
-  "breaking_checked_at": "2026-12-16T11:20:37+00:00",
+  "breaking_checked_at": "2026-12-16T12:30:25+00:00",
   "breaking_terms": [
     "south africa vs bangladesh"
   ],
