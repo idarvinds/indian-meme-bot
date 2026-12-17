@@ -4165,10 +4165,11 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relatable universal desi household habit during train travel where parents pack enough food to feed the whole compartment.\nEvergreen joke\nTemplate: Aaye Haye Itna Sukoon",
-    "status": "pending",
+    "status": "approved",
     "media_path": "generated/meme_20261217_3.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261217_3.jpg",
-    "telegram_message_id": 202
+    "telegram_message_id": 202,
+    "approved_at": "2026-12-17T04:55:30+00:00"
   },
   {
     "id": "meme_20261217_4",
@@ -4200,10 +4201,11 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relates to the universal desi struggle of paying high café bills for normal items.\nEvergreen joke\nTemplate: Dog Smile by MOODMAN",
-    "status": "pending",
+    "status": "approved",
     "media_path": "generated/meme_20261217_4.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261217_4.mp4",
-    "telegram_message_id": 203
+    "telegram_message_id": 203,
+    "approved_at": "2026-12-17T04:55:30+00:00"
   },
   {
     "id": "meme_20261217_5",
