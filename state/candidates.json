@@ -4327,10 +4327,11 @@
     },
     "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRktReEMxSEZXWkQzbjlvSzJmSlp5RVZOQXFwaXA2Q2VPNWdQcEhjTmhWb2Y0LUl5eXBXZXBWakdCZDFXbURaczI3R3J0X2RzYW9ZMDhRRmo4eXNQTUFCZ1BFTm9mWmF4ZFN0OEJIQnI3akhJaXgxbmdJa053a19GUkxXTEExNjQyMWdIQnMxS0twRThzWlVubUNIR01oNVIzOVR2clk0VUdxNktqcVphRVFRNjFqYWsxcWtvZEhTNUJWVGRDNFJRRG9Ub0RqRjltRXVkS09EZGx6ZHBhbU9na2xOX3B4SVNsb1VZSDVxOTk?oc=5",
     "why_relevant": "Fits the North India winter season theme as people struggle with freezing water temperatures in the morning.\nHeadline: Delhi-NCR wakes up to dense fog, biting cold as winter tightens grip across North India - The Times of India\nTemplate: Excited Season 2 by The Office\nSource: https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRktReEMxSEZXWkQzbjlvSzJmSlp5RVZOQXFwaXA2Q2VPNWdQcEhjTmhWb2Y0LUl5eXBXZXBWakdCZDFXbURaczI3R3J0X2RzYW9ZMDhRRmo4eXNQTUFCZ1BFTm9mWmF4ZFN0OEJIQnI3akhJaXgxbmdJa053a19GUkxXTEExNjQyMWdIQnMxS0twRThzWlVubUNIR01oNVIzOVR2clk0VUdxNktqcVphRVFRNjFqYWsxcWtvZEhTNUJWVGRDNFJRRG9Ub0RqRjltRXVkS09EZGx6ZHBhbU9na2xOX3B4SVNsb1VZSDVxOTk?oc=5",
-    "status": "pending",
+    "status": "approved",
     "media_path": "generated/meme_20261217_7.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261217_7.mp4",
-    "telegram_message_id": 209
+    "telegram_message_id": 209,
+    "approved_at": "2026-12-17T09:15:57+00:00"
   },
   {
     "id": "meme_20261217_8",
