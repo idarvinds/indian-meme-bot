@@ -3594,6 +3594,15 @@
       "saved": 0,
       "views": 128,
       "score": 58.33
+    },
+    "insights_72h": {
+      "reach": 122,
+      "likes": 7,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 133,
+      "score": 57.38
     }
   },
   {
@@ -3858,11 +3867,19 @@
     },
     "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONjVuY2xiMThKZW5qbmhzUmZmLU1BSnB1RmJtR1g5M0RKb2ltc1djNEhSR2hvOFNlc1hEN0xkU0NyaG1fcWJ2UVdFOU5FUXBTVno4T2JFSzRLeDRvcnI0WFVGM1R2ZWpOVDd2bUhkVzZHa182T3prRXFvcV83ODNFLS1qNjNoS0lKUmpvNEd5Q0FoekRxTmtUeGdrV0p1emh4Z1ZlNS1CSW5LZmJEZDBQNnlR0gG3AUFVX3lxTE1WUmpJVG9xSV9QckxZS3U1N19HcFFCNThjQS1DaXBXak1sOUpLalpwN0xLQlNYOUtZdlFPc0FDeW1DV3pkQmZ0ZzBvVTdXeVdQa1l1VmRUQWV3NDRvenprQlJpak5ZYkpMVXJTWUxIWWl3c0ZCbEs2bzRwaEF3SHo3S2xPc2RUZUtkcDF0U3hOSHpEbjdNa0p5NmhjQnFIazE2SGppc0puX0poN2xRdVA5cl9aQmxCZw?oc=5",
     "why_relevant": "Big budget movie extended version release causing humorous debates among fans about paying extra money for just seven minutes.\nHeadline: Ramayana Part 1 Extended Version Has Just 7 Extra Minutes, Netizens Ask ‘Who Will Pay For This?’ - iDiva\nTemplate: Confused Dog by MOODMAN\nSource: https://news.google.com/rss/articles/CBMisgFBVV95cUxONjVuY2xiMThKZW5qbmhzUmZmLU1BSnB1RmJtR1g5M0RKb2ltc1djNEhSR2hvOFNlc1hEN0xkU0NyaG1fcWJ2UVdFOU5FUXBTVno4T2JFSzRLeDRvcnI0WFVGM1R2ZWpOVDd2bUhkVzZHa182T3prRXFvcV83ODNFLS1qNjNoS0lKUmpvNEd5Q0FoekRxTmtUeGdrV0p1emh4Z1ZlNS1CSW5LZmJEZDBQNnlR0gG3AUFVX3lxTE1WUmpJVG9xSV9QckxZS3U1N19HcFFCNThjQS1DaXBXak1sOUpLalpwN0xLQlNYOUtZdlFPc0FDeW1DV3pkQmZ0ZzBvVTdXeVdQa1l1VmRUQWV3NDRvenprQlJpak5ZYkpMVXJTWUxIWWl3c0ZCbEs2bzRwaEF3SHo3S2xPc2RUZUtkcDF0U3hOSHpEbjdNa0p5NmhjQnFIazE2SGppc0puX0poN2xRdVA5cl9aQmxCZw?oc=5",
-    "status": "approved",
+    "status": "posted",
     "media_path": "generated/meme_20261216_1.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261216_1.mp4",
     "telegram_message_id": 189,
-    "approved_at": "2026-12-17T07:38:00+00:00"
+    "approved_at": "2026-12-17T07:38:00+00:00",
+    "posted_at": "2026-12-17T14:01:21+00:00",
+    "ig_media_id": "18140106616791335",
+    "post_now": false,
+    "crossposts": {
+      "facebook": {
+        "error": "Facebook reel start failed (HTTP 403): {'message': '(#200) Subject does not have permission to post videos on this target', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'AWr14LVsX4JDjMxbal-wApx'}"
+      }
+    }
   },
   {
     "id": "meme_20261216_2",
