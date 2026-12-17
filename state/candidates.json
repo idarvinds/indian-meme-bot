@@ -4055,5 +4055,229 @@
     "media_path": "generated/meme_20261216_6.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261216_6.mp4",
     "telegram_message_id": 194
+  },
+  {
+    "id": "meme_20261217_1",
+    "date": "2026-12-17",
+    "created_at": "2026-12-17T02:31:08+00:00",
+    "kind": "image",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "Engineering students writing extra pages in exams",
+    "caption": "Examiner ko playwright bana dete hain sabhi backbenchers!\n\n#collegelife #examfever #engineering #relatable",
+    "panel_text": [
+      "Me writing full page emotional story about life in exam sheet"
+    ],
+    "hashtags": [
+      "#collegelife",
+      "#examfever",
+      "#engineering",
+      "#relatable"
+    ],
+    "template": {
+      "id": "imt-30361",
+      "name": "Uncle ji mujhe paani pila dijiye",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Uncle-ji-mujhe-paani-pila-dijiye.jpg",
+      "added": "2023-06-29",
+      "source": "indianmemetemplates.com, added 2023-06-29"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Evergreen relatable struggle of filling exam answer sheets with random stories just to increase page count.\nEvergreen joke\nTemplate: Uncle ji mujhe paani pila dijiye",
+    "status": "pending",
+    "media_path": "generated/meme_20261217_1.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261217_1.jpg",
+    "telegram_message_id": 200
+  },
+  {
+    "id": "meme_20261217_2",
+    "date": "2026-12-17",
+    "created_at": "2026-12-17T02:31:15+00:00",
+    "kind": "reel",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": true,
+    "topic": "Old-school rules as No. 1-ranked South Africa await Fleming's England",
+    "caption": "Jab Sunday match dekhne ka plan full dukh mein badal jaye.\n\n#cricket #memes #sports #england",
+    "panel_text": [
+      "Me watching my team collapse after scoring zero runs"
+    ],
+    "hashtags": [
+      "#cricket",
+      "#memes",
+      "#sports",
+      "#england"
+    ],
+    "template": {
+      "id": "giphy-OpPyw0U5IGZDog5K4U",
+      "name": "Scream",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/OpPyw0U5IGZDog5K4U/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": {
+      "title": "Old-school rules as No. 1-ranked South Africa await Fleming's England",
+      "link": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-1st-test-1525671/match-preview",
+      "feed": "google_trends",
+      "trend": "sa vs eng",
+      "traffic": 10000
+    },
+    "source_url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-1st-test-1525671/match-preview",
+    "why_relevant": "The SA vs ENG cricket rivalry captures peak desi sports fan emotions across every group chat.\nGoogle trend: sa vs eng (10,000+ searches)\nHeadline: Old-school rules as No. 1-ranked South Africa await Fleming's England\nTemplate: Scream\nSource: https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-1st-test-1525671/match-preview",
+    "status": "pending",
+    "media_path": "generated/meme_20261217_2.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261217_2.mp4",
+    "telegram_message_id": 201
+  },
+  {
+    "id": "meme_20261217_3",
+    "date": "2026-12-17",
+    "created_at": "2026-12-17T02:31:35+00:00",
+    "kind": "image",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "Desi parents packing extra food for every train journey",
+    "caption": "Puri sabzi aur dabba bhar ke aam ka achar is standard train travel starter pack! Tag that friend whose mom packs enough food for the TTE too.\n\n#desimemes #indianparents #relatable #trainjourney",
+    "panel_text": [
+      "Mummy packing train food for a two hour journey assuming a famine is coming"
+    ],
+    "hashtags": [
+      "#desimemes",
+      "#indianparents",
+      "#relatable",
+      "#trainjourney"
+    ],
+    "template": {
+      "id": "imt-28821",
+      "name": "Aaye Haye Itna Sukoon",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/aaye-haye-itna-sukoon.jpg",
+      "added": "2023-03-01",
+      "source": "indianmemetemplates.com, added 2023-03-01"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable universal desi household habit during train travel where parents pack enough food to feed the whole compartment.\nEvergreen joke\nTemplate: Aaye Haye Itna Sukoon",
+    "status": "pending",
+    "media_path": "generated/meme_20261217_3.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261217_3.jpg",
+    "telegram_message_id": 202
+  },
+  {
+    "id": "meme_20261217_4",
+    "date": "2026-12-17",
+    "created_at": "2026-12-17T02:31:41+00:00",
+    "kind": "reel",
+    "pillar": "food",
+    "urgent": false,
+    "timely": false,
+    "topic": "Ordering coffee or fancy food and regretting the price",
+    "caption": "Jab bill dekh kar andar se rona aaye lekin smile karni pade.\n\n#relatable #foodie #desi #cafe",
+    "panel_text": [
+      "Me looking at bill after paying cafe prices for tapri chai"
+    ],
+    "hashtags": [
+      "#relatable",
+      "#foodie",
+      "#desi",
+      "#cafe"
+    ],
+    "template": {
+      "id": "giphy-Fu3OjBQiCs3s0ZuLY3",
+      "name": "Dog Smile by MOODMAN",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/Fu3OjBQiCs3s0ZuLY3/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the universal desi struggle of paying high café bills for normal items.\nEvergreen joke\nTemplate: Dog Smile by MOODMAN",
+    "status": "pending",
+    "media_path": "generated/meme_20261217_4.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261217_4.mp4",
+    "telegram_message_id": 203
+  },
+  {
+    "id": "meme_20261217_5",
+    "date": "2026-12-17",
+    "created_at": "2026-12-17T02:31:49+00:00",
+    "kind": "reel",
+    "pillar": "tech_money",
+    "urgent": false,
+    "timely": true,
+    "topic": "IPL auction massive bids and player prices",
+    "caption": "Itna paisa dekh kar mere UPI server ka bhi system hang ho gaya bhai! 💀\n\n#iplauction #money #relatable #desi",
+    "panel_text": [
+      "Me looking at my bank balance after seeing crore rupee IPL bids"
+    ],
+    "hashtags": [
+      "#iplauction",
+      "#money",
+      "#relatable",
+      "#desi"
+    ],
+    "template": {
+      "id": "giphy-3ohjV1B2hIxyqc0y88",
+      "name": "Tiger Zinda Hai",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media3.giphy.com/media/v1.Y2lkPTk4NTFiMGRkcjZxYXpwc2g4a29jOXA5dmI5OHpiaGM1bWJveWlyMmdnajd3eW14aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3ohjV1B2hIxyqc0y88/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": {
+      "title": "IPL వేలంలో తెలుగు కుర్రాడికి జాక్ పాట్.. రూ.15.25 కోట్ల భారీ ధరకు దక్కించుకున్న SRH",
+      "link": "https://www.v6velugu.com/ap-cricketer-bailapudi-yashwanth-hit-the-jackpot-in-the-ipl-auction",
+      "feed": "google_trends",
+      "trend": "సన్రైజర్స్ హైదరాబాద్",
+      "traffic": 500
+    },
+    "source_url": "https://www.v6velugu.com/ap-cricketer-bailapudi-yashwanth-hit-the-jackpot-in-the-ipl-auction",
+    "why_relevant": "IPL auction news trend capturing massive crore bids which relates to desi discussions on money and startup/stock market craziness\nGoogle trend: సన్రైజర్స్ హైదరాబాద్ (500+ searches)\nHeadline: IPL వేలంలో తెలుగు కుర్రాడికి జాక్ పాట్.. రూ.15.25 కోట్ల భారీ ధరకు దక్కించుకున్న SRH\nTemplate: Tiger Zinda Hai\nSource: https://www.v6velugu.com/ap-cricketer-bailapudi-yashwanth-hit-the-jackpot-in-the-ipl-auction",
+    "status": "pending",
+    "media_path": "generated/meme_20261217_5.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261217_5.mp4",
+    "telegram_message_id": 204
+  },
+  {
+    "id": "meme_20261217_6",
+    "date": "2026-12-17",
+    "created_at": "2026-12-17T02:31:56+00:00",
+    "kind": "reel",
+    "pillar": "festivals_seasons",
+    "urgent": false,
+    "timely": false,
+    "topic": "Wedding season relentless family functions and relatives asking about career",
+    "caption": "Sharma ji ki beti is already settled, beta tu apna dekh lo.\n\n#weddingseason #relatives #desi #shaadi",
+    "panel_text": [
+      "Me entering the wedding hall trying to avoid that one aunty."
+    ],
+    "hashtags": [
+      "#weddingseason",
+      "#relatives",
+      "#desi",
+      "#shaadi"
+    ],
+    "template": {
+      "id": "giphy-xaZfaMveb2WljrLOuJ",
+      "name": "Video Game Dance",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media0.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/xaZfaMveb2WljrLOuJ/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Wedding season brings endless social obligations and uncomfortable relative questions.\nEvergreen joke\nTemplate: Video Game Dance",
+    "status": "pending",
+    "media_path": "generated/meme_20261217_6.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261217_6.mp4",
+    "telegram_message_id": 205
   }
 ]
