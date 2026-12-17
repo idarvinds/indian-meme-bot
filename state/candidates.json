@@ -4087,10 +4087,11 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Evergreen relatable struggle of filling exam answer sheets with random stories just to increase page count.\nEvergreen joke\nTemplate: Uncle ji mujhe paani pila dijiye",
-    "status": "pending",
+    "status": "approved",
     "media_path": "generated/meme_20261217_1.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261217_1.jpg",
-    "telegram_message_id": 200
+    "telegram_message_id": 200,
+    "approved_at": "2026-12-17T04:54:59+00:00"
   },
   {
     "id": "meme_20261217_2",
