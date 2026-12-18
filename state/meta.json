@@ -5,7 +5,8 @@
     "errors": 0,
     "breaking": 0,
     "slots_done": [
-      "13:00"
+      "13:00",
+      "19:30"
     ],
     "batch_done": true,
     "notices": []
@@ -42,7 +43,7 @@
     711578813,
     711578814
   ],
-  "breaking_checked_at": "2026-12-18T13:00:37+00:00",
+  "breaking_checked_at": "2026-12-18T14:01:07+00:00",
   "breaking_terms": [
     "south africa vs bangladesh"
   ],
