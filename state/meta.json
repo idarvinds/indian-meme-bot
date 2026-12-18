@@ -48,12 +48,13 @@
     "south africa vs bangladesh"
   ],
   "learned_pillars": {
-    "festivals_seasons": 0.6,
+    "food": 0.6,
+    "college": 1.52,
     "regional": 0.8,
     "office": 0.8,
-    "tech_money": 1.45,
-    "food": 0.62,
-    "college": 1.8
+    "bollywood_ott": 1.8,
+    "festivals_seasons": 0.6,
+    "tech_money": 1.13
   },
   "learned_reel_factor": 1.8,
   "previous_day": {

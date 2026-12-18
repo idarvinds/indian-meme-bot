@@ -3879,6 +3879,15 @@
       "facebook": {
         "error": "Facebook reel start failed (HTTP 403): {'message': '(#200) Subject does not have permission to post videos on this target', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'AWr14LVsX4JDjMxbal-wApx'}"
       }
+    },
+    "insights_24h": {
+      "reach": 121,
+      "likes": 4,
+      "comments": 0,
+      "shares": 1,
+      "saved": 0,
+      "views": 149,
+      "score": 66.12
     }
   },
   {
