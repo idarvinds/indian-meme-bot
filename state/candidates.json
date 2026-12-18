@@ -4949,5 +4949,119 @@
     "media_path": "generated/meme_20261218_12.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261218_12.jpg",
     "telegram_message_id": 235
+  },
+  {
+    "id": "meme_20261218_13",
+    "date": "2026-12-18",
+    "created_at": "2026-12-18T17:29:14+00:00",
+    "kind": "image",
+    "pillar": "regional",
+    "urgent": false,
+    "timely": false,
+    "topic": "North Indian vs South Indian trying to understand each other's auto-rickshaw bargaining style",
+    "caption": "Auto ride in a new state is always an extreme sport. Tag a friend who gets lost instantly!\n\n#relatable #autorickshaw #desimemes #indiathings",
+    "panel_text": [
+      "When you ask an auto bhaiya in Bangalore meter se chaloge kya"
+    ],
+    "hashtags": [
+      "#relatable",
+      "#autorickshaw",
+      "#desimemes",
+      "#indiathings"
+    ],
+    "template": {
+      "id": "imt-41929",
+      "name": "Nah tum log ka naam nahi hai",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Nah-tum-log-ka-naam-nahi-hai.webp",
+      "added": "2025-05-17",
+      "source": "indianmemetemplates.com, added 2025-05-17"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Captures the fun linguistic and cultural contrast between different states in India with absolute affection.\nEvergreen joke\nTemplate: Nah tum log ka naam nahi hai",
+    "status": "pending",
+    "media_path": "generated/meme_20261218_13.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261218_13.jpg",
+    "telegram_message_id": 238
+  },
+  {
+    "id": "meme_20261218_14",
+    "date": "2026-12-18",
+    "created_at": "2026-12-18T17:29:25+00:00",
+    "kind": "reel",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "Engineering students pulling an all-nighter before end semester exams",
+    "caption": "Engineering life mein raat lambi aur syllabus endless hota hai\n\n#collegelife #engineering #exams #hostel",
+    "panel_text": [
+      "Me trying to finish a whole semester syllabus in four hours"
+    ],
+    "hashtags": [
+      "#collegelife",
+      "#engineering",
+      "#exams",
+      "#hostel"
+    ],
+    "template": {
+      "id": "giphy-GTywSIhrVUo0p5gDJE",
+      "name": "Cat Tongue",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media3.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/GTywSIhrVUo0p5gDJE/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates universally to college student exam season struggles across India\nEvergreen joke\nTemplate: Cat Tongue",
+    "status": "pending",
+    "media_path": "generated/meme_20261218_14.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261218_14.mp4",
+    "telegram_message_id": 239
+  },
+  {
+    "id": "meme_20261218_15",
+    "date": "2026-12-18",
+    "created_at": "2026-12-18T17:29:49+00:00",
+    "kind": "image",
+    "pillar": "tech_money",
+    "urgent": false,
+    "timely": true,
+    "topic": "National Stock Exchange shares hitting a new high",
+    "caption": "Jab bhi stock market green hota hai, apna portfolio red hi kyu milta hai? Tag that friend who thinks he is Warren Buffett!\n\n#stockmarket #nse #investing #relatable #finance",
+    "panel_text": [
+      "Me checking my portfolio after buying one share of NSE at peak price"
+    ],
+    "hashtags": [
+      "#stockmarket",
+      "#nse",
+      "#investing",
+      "#relatable",
+      "#finance"
+    ],
+    "template": {
+      "id": "imt-42080",
+      "name": "Master Vijay Running Scene",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/master-vijay-running.webp",
+      "added": "2025-05-19",
+      "source": "indianmemetemplates.com, added 2025-05-19"
+    },
+    "source": {
+      "title": "NSEના શેરમાં એક મહિનામાં 25%નો ઉછાળો! ₹2,595ની નવી ઊંચાઈએ પહોંચ્યો, મોર્ગન સ્ટેનલીએ વધુ તેજીની કરી આગાહી",
+      "link": "https://www.gstv.in/news/business/nses-stock-surges-by-25-in-a-month-it-reached-a-new-high-of-rs2595-and-morgan-stanley-predicted-further-rise",
+      "feed": "google_trends",
+      "trend": "નેશનલ સ્ટોક એક્સચેન્જ",
+      "traffic": 200
+    },
+    "source_url": "https://www.gstv.in/news/business/nses-stock-surges-by-25-in-a-month-it-reached-a-new-high-of-rs2595-and-morgan-stanley-predicted-further-rise",
+    "why_relevant": "NSE stock price hitting a new high with strong market gains is widely talked about among retail investors and finance bros.\nGoogle trend: નેશનલ સ્ટોક એક્સચેન્જ (200+ searches)\nHeadline: NSEના શેરમાં એક મહિનામાં 25%નો ઉછાળો! ₹2,595ની નવી ઊંચાઈએ પહોંચ્યો, મોર્ગન સ્ટેનલીએ વધુ તેજીની કરી આગાહી\nTemplate: Master Vijay Running Scene\nSource: https://www.gstv.in/news/business/nses-stock-surges-by-25-in-a-month-it-reached-a-new-high-of-rs2595-and-morgan-stanley-predicted-further-rise",
+    "status": "pending",
+    "media_path": "generated/meme_20261218_15.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261218_15.jpg",
+    "telegram_message_id": 240
   }
 ]
