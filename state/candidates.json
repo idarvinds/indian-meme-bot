@@ -4563,10 +4563,11 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Extremely relatable desi student experience of night-before-exam survival hustle.\nEvergreen joke\nTemplate: Golden Girls Dancing by TV Land",
-    "status": "pending",
+    "status": "approved",
     "media_path": "generated/meme_20261218_3.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261218_3.mp4",
-    "telegram_message_id": 218
+    "telegram_message_id": 218,
+    "approved_at": "2026-12-18T07:38:00+00:00"
   },
   {
     "id": "meme_20261218_4",
@@ -4599,10 +4600,11 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Exams are starting across India and student anxiety is universally relatable.\nEvergreen joke\nTemplate: Aapki tarah mai bhi mayus hu lekin umeed par duniya kayam hain",
-    "status": "pending",
+    "status": "approved",
     "media_path": "generated/meme_20261218_4.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261218_4.jpg",
-    "telegram_message_id": 219
+    "telegram_message_id": 219,
+    "approved_at": "2026-12-18T07:38:00+00:00"
   },
   {
     "id": "meme_20261218_5",
