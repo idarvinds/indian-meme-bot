@@ -4679,5 +4679,122 @@
     "media_path": "generated/meme_20261218_6.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261218_6.mp4",
     "telegram_message_id": 221
+  },
+  {
+    "id": "meme_20261218_7",
+    "date": "2026-12-18",
+    "created_at": "2026-12-18T07:39:24+00:00",
+    "kind": "reel",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "Desi moms making tea for unexpected guests while judging them silently",
+    "caption": "Achanak ghar aaye rishtedaar aur andar kitchen mein chal raha silent war. Relate kar paaye toh share karo!\n\n#desimom #relatives #indianhousehold #memes",
+    "panel_text": [
+      "Mummy smiling at unexpected relatives while checking old cups"
+    ],
+    "hashtags": [
+      "#desimom",
+      "#relatives",
+      "#indianhousehold",
+      "#memes"
+    ],
+    "template": {
+      "id": "giphy-ZTn64X3DFwRFoEMY65",
+      "name": "I Love You",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkYWluY3NnMTgza3RhaWRsenhxZDgwOHp6aTBlejloemRnZW1wb25jZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ZTn64X3DFwRFoEMY65/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Evergreen desi household experience that every Indian relates to instantly.\nEvergreen joke\nTemplate: I Love You",
+    "status": "pending",
+    "media_path": "generated/meme_20261218_7.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261218_7.mp4",
+    "telegram_message_id": 225
+  },
+  {
+    "id": "meme_20261218_8",
+    "date": "2026-12-18",
+    "created_at": "2026-12-18T07:39:30+00:00",
+    "kind": "image",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": true,
+    "topic": "Golmaal trailer and comedy franchise nostalgia",
+    "caption": "Pure comedy or what? Tag that friend who laughs at every bad joke!\n\n#golmaal #bollywood #memes #comedy",
+    "panel_text": [
+      "Me trying to explain my career plan to my relatives during family dinner"
+    ],
+    "hashtags": [
+      "#golmaal",
+      "#bollywood",
+      "#memes",
+      "#comedy"
+    ],
+    "template": {
+      "id": "imt-36165",
+      "name": "Kyu re kya kiya tune",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/kyu-re-kya-kiya-tune.webp",
+      "added": "2024-09-13",
+      "source": "indianmemetemplates.com, added 2024-09-13"
+    },
+    "source": {
+      "title": "Golmaal 5 Trailer To Be Out On....",
+      "link": "https://www.rediff.com/news/commentary/2026/dec/17/golmaal-5-trailer-to-be-out-on..../b8859b533cddb22af613e152dceedeb6",
+      "feed": "google_trends",
+      "trend": "golmaal 5 trailer",
+      "traffic": 500
+    },
+    "source_url": "https://www.rediff.com/news/commentary/2026/dec/17/golmaal-5-trailer-to-be-out-on..../b8859b533cddb22af613e152dceedeb6",
+    "why_relevant": "Golmaal trailer trends high on search and resonates with comedy lovers across India.\nGoogle trend: golmaal 5 trailer (500+ searches)\nHeadline: Golmaal 5 Trailer To Be Out On....\nTemplate: Kyu re kya kiya tune\nSource: https://www.rediff.com/news/commentary/2026/dec/17/golmaal-5-trailer-to-be-out-on..../b8859b533cddb22af613e152dceedeb6",
+    "status": "pending",
+    "media_path": "generated/meme_20261218_8.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261218_8.jpg",
+    "telegram_message_id": 226
+  },
+  {
+    "id": "meme_20261218_9",
+    "date": "2026-12-18",
+    "created_at": "2026-12-18T07:39:35+00:00",
+    "kind": "reel",
+    "pillar": "viral_trend",
+    "urgent": false,
+    "timely": true,
+    "topic": "Indian grandparents skydiving in Thailand viral video",
+    "caption": "When dada-dadi decide to live their best life while you are still struggling to wake up for office.\n\n#relatable #grandparents #thailand #trending #comedy",
+    "panel_text": [
+      "Dada-dadi after booking skydiving in Thailand secretly from their retirement fund"
+    ],
+    "hashtags": [
+      "#relatable",
+      "#grandparents",
+      "#thailand",
+      "#trending",
+      "#comedy"
+    ],
+    "template": {
+      "id": "giphy-z7JIYcnIS91Kz5CEbg",
+      "name": "Chilling Amazon Prime Video by Prime Video India",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media3.giphy.com/media/v1.Y2lkPTk4NTFiMGRkcjZxYXpwc2g4a29jOXA5dmI5OHpiaGM1bWJveWlyMmdnajd3eW14aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/z7JIYcnIS91Kz5CEbg/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": {
+      "title": "Indian Grandparents, Aged 75 And 80, Go Skydiving In Thailand, Viral Video Wins Hearts - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSUtNQkl4SGZCQm5jcHdrUzdCZFd2OE5UaXNhUlI3UTBLWlZUYldzNk01bVk0TzY2MmN6YzUxQ2tfVEk0eHAydFBEeUFLZjZ6UEhkZXkwcGRWTzdPaUI2UHBva09IU1Z3cVJleEhBbC04VzVBMV9mMVRtT1RTYXlnd0pDdWZERjJSTXdqRU9ZM2lFbUdBM3pIWU42cnNhNnZ5THExZUVFVElrZXRGU29uVjVvTUFXSXhZbk5WM1dB0gHGAUFVX3lxTE1wTG1zTHQ2aHZwQkh5a2JPYi1zNHFzSEdVU29OSHJ2LXI5STZUdDAtOEIySDF2SFFBUDJ5RXlxQ2R4NnFDX18tWEpNdXhjTzRqUkFsNy1GampBMi1Ld2FBVEptLS1uMG9NRl83enFEeDI0WWNmcl95Mm9qd1VuUE0xSEZoTGRzQ05lR19UYk0yU0hoRGx5a0Z5QXNfVHlaMWNya0x1ZnExOXBVZm5GR2loX3ZxS1prVUh4SXM4VmEzYlE2azdvQQ?oc=5",
+      "feed": "viral_news"
+    },
+    "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSUtNQkl4SGZCQm5jcHdrUzdCZFd2OE5UaXNhUlI3UTBLWlZUYldzNk01bVk0TzY2MmN6YzUxQ2tfVEk0eHAydFBEeUFLZjZ6UEhkZXkwcGRWTzdPaUI2UHBva09IU1Z3cVJleEhBbC04VzVBMV9mMVRtT1RTYXlnd0pDdWZERjJSTXdqRU9ZM2lFbUdBM3pIWU42cnNhNnZ5THExZUVFVElrZXRGU29uVjVvTUFXSXhZbk5WM1dB0gHGAUFVX3lxTE1wTG1zTHQ2aHZwQkh5a2JPYi1zNHFzSEdVU29OSHJ2LXI5STZUdDAtOEIySDF2SFFBUDJ5RXlxQ2R4NnFDX18tWEpNdXhjTzRqUkFsNy1GampBMi1Ld2FBVEptLS1uMG9NRl83enFEeDI0WWNmcl95Mm9qd1VuUE0xSEZoTGRzQ05lR19UYk0yU0hoRGx5a0Z5QXNfVHlaMWNya0x1ZnExOXBVZm5GR2loX3ZxS1prVUh4SXM4VmEzYlE2azdvQQ?oc=5",
+    "why_relevant": "The viral video of Indian grandparents doing skydiving in Thailand has taken social media by storm, creating massive wholesome chatter across all family group chats.\nHeadline: Indian Grandparents, Aged 75 And 80, Go Skydiving In Thailand, Viral Video Wins Hearts - NDTV\nTemplate: Chilling Amazon Prime Video by Prime Video India\nSource: https://news.google.com/rss/articles/CBMivgFBVV95cUxOSUtNQkl4SGZCQm5jcHdrUzdCZFd2OE5UaXNhUlI3UTBLWlZUYldzNk01bVk0TzY2MmN6YzUxQ2tfVEk0eHAydFBEeUFLZjZ6UEhkZXkwcGRWTzdPaUI2UHBva09IU1Z3cVJleEhBbC04VzVBMV9mMVRtT1RTYXlnd0pDdWZERjJSTXdqRU9ZM2lFbUdBM3pIWU42cnNhNnZ5THExZUVFVElrZXRGU29uVjVvTUFXSXhZbk5WM1dB0gHGAUFVX3lxTE1wTG1zTHQ2aHZwQkh5a2JPYi1zNHFzSEdVU29OSHJ2LXI5STZUdDAtOEIySDF2SFFBUDJ5RXlxQ2R4NnFDX18tWEpNdXhjTzRqUkFsNy1GampBMi1Ld2FBVEptLS1uMG9NRl83enFEeDI0WWNmcl95Mm9qd1VuUE0xSEZoTGRzQ05lR19UYk0yU0hoRGx5a0Z5QXNfVHlaMWNya0x1ZnExOXBVZm5GR2loX3ZxS1prVUh4SXM4VmEzYlE2azdvQQ?oc=5",
+    "status": "pending",
+    "media_path": "generated/meme_20261218_9.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261218_9.mp4",
+    "telegram_message_id": 227
   }
 ]
