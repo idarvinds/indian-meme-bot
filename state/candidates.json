@@ -4831,5 +4831,123 @@
         "error": "Facebook reel start failed (HTTP 403): {'message': '(#200) Subject does not have permission to post videos on this target', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'AAnCfGpPyM_F8zgJj__AFUM'}"
       }
     }
+  },
+  {
+    "id": "meme_20261218_10",
+    "date": "2026-12-18",
+    "created_at": "2026-12-18T17:10:59+00:00",
+    "kind": "image",
+    "pillar": "cricket",
+    "urgent": false,
+    "timely": true,
+    "topic": "IPL auction player prices and fan reactions",
+    "caption": "Paisa barbaad bc! Tag that friend who claims he can play better than auction stars.\n\n#ipl #cricket #auction #memes",
+    "panel_text": [
+      "Jab franchesi kisi khiladi ko carore mein kharide aur wo pehla match hi duck pe out ho jaye"
+    ],
+    "hashtags": [
+      "#ipl",
+      "#cricket",
+      "#auction",
+      "#memes"
+    ],
+    "template": {
+      "id": "imt-37705",
+      "name": "DSP Siraj Memes",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/dsp-siraj.png",
+      "added": "2024-11-24",
+      "source": "indianmemetemplates.com, added 2024-11-24"
+    },
+    "source": {
+      "title": "IPL 2027 Auction: 28 करोड़ में बिके मथीशा पथिराना, हाथ आएंगे सिर्फ 18 करोड़; जानें बाकी 10 करोड़ का क्या होगा",
+      "link": "https://navbharatlive.com/sports/cricket/pl-2027-aiuction-matheesha-pathirana-28-crore-mumbai-indians-bcci-rule-18-crore-salary-rdu99",
+      "feed": "google_trends",
+      "trend": "एबी डी विलियर्स",
+      "traffic": 200
+    },
+    "source_url": "https://navbharatlive.com/sports/cricket/pl-2027-aiuction-matheesha-pathirana-28-crore-mumbai-indians-bcci-rule-18-crore-salary-rdu99",
+    "why_relevant": "IPL auction news and player price bidding trends are viral topics on social media right now.\nGoogle trend: एबी डी विलियर्स (200+ searches)\nHeadline: IPL 2027 Auction: 28 करोड़ में बिके मथीशा पथिराना, हाथ आएंगे सिर्फ 18 करोड़; जानें बाकी 10 करोड़ का क्या होगा\nTemplate: DSP Siraj Memes\nSource: https://navbharatlive.com/sports/cricket/pl-2027-aiuction-matheesha-pathirana-28-crore-mumbai-indians-bcci-rule-18-crore-salary-rdu99",
+    "status": "pending",
+    "media_path": "generated/meme_20261218_10.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261218_10.jpg",
+    "telegram_message_id": 233
+  },
+  {
+    "id": "meme_20261218_11",
+    "date": "2026-12-18",
+    "created_at": "2026-12-18T17:11:09+00:00",
+    "kind": "reel",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "Desi relative asking inappropriate life questions at family function",
+    "caption": "Phupha ji trying to ruin your mood within seconds of entering the wedding hall.\n\n#family #relatives #shaadi #relatable #desi",
+    "panel_text": [
+      "When distant relative asks about your salary and shaadi plans"
+    ],
+    "hashtags": [
+      "#family",
+      "#relatives",
+      "#shaadi",
+      "#relatable",
+      "#desi"
+    ],
+    "template": {
+      "id": "giphy-OwyqYk287c8ozUtXkL",
+      "name": "Javier Bardem Hot Ones by First We Feast",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media4.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/OwyqYk287c8ozUtXkL/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the universal desi family experience of distant relatives interrogating youth about marriage and career during weddings.\nEvergreen joke\nTemplate: Javier Bardem Hot Ones by First We Feast",
+    "status": "pending",
+    "media_path": "generated/meme_20261218_11.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261218_11.mp4",
+    "telegram_message_id": 234
+  },
+  {
+    "id": "meme_20261218_12",
+    "date": "2026-12-18",
+    "created_at": "2026-12-18T17:11:38+00:00",
+    "kind": "image",
+    "pillar": "viral_trend",
+    "urgent": false,
+    "timely": true,
+    "topic": "Family Carries Gas Stove To Snow-Covered Hillside To Make Tea, Sparks Online Debate",
+    "caption": "Chai is an emotion, mountains are just a backdrop for the ultimate desi kitchen setup!\n\n#chaidaar #mountains #desimemes #relatable",
+    "panel_text": [
+      "Me trying to explain to my dad that we are on a mountain trip, not a caterer's wedding camp"
+    ],
+    "hashtags": [
+      "#chaidaar",
+      "#mountains",
+      "#desimemes",
+      "#relatable"
+    ],
+    "template": {
+      "id": "imt-35938",
+      "name": "Puneet Superstar breaking his phone",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Puneet-Superstar-breaking-his-phone.webp",
+      "added": "2024-09-06",
+      "source": "indianmemetemplates.com, added 2024-09-06"
+    },
+    "source": {
+      "title": "Viral Video: Family Carries Gas Stove To Snow-Covered Hillside To Make Tea, Sparks Online Debate - Curly Tales",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS21SS3loQUN5Q1M3ZVhOM2Q2bUNDWWx3LVFPdkZHNmJPSGZqdkxPek1vMEM4XzZvcjhqZGNjcUp5d1djZTV5eFFYaUtsSEN3ejR6SjBBaE80b2IxOGluNE1WVU5HSUR5WU1Xa05Xc0RuRndmTkJWbU1aU0ZGU3R1QVFmMXRJSFhKVmVCRjNLMkFMaW1DeEtQUUVYOFNZZXVEZEJWS0RzSERpZWZYdHRCbmFjeXI0MGFmN3VLQ0xJc3hwOW1neXg0Q2lhSE1xd9IB0wFBVV95cUxPWk1zUUJOMy1yYWFsWmxXb2xKU3gzNENsN3JPdTNhbXdCdzlLb1gxZWZFR0ZremtDREJoNkhNbEVZU3prUE9EYm14TmgzRWlnQmtuN1kwVVQxajl6YVJhZXMxSlZXZmFwYWV6eGxvVkFxd2JGMlMzVkpoMFkwbGZZU0dZSEo5YTBvREc3b0Nkcm11YVBZaS1OTE9LNjhuOTRXYXZIaUQ0TzJHUW1HQ1Q5S0d0eHpveUk0bzcwYUV2czlqQXp5VVVOZzVhREZ6VHVmSVFF?oc=5",
+      "feed": "viral_news"
+    },
+    "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS21SS3loQUN5Q1M3ZVhOM2Q2bUNDWWx3LVFPdkZHNmJPSGZqdkxPek1vMEM4XzZvcjhqZGNjcUp5d1djZTV5eFFYaUtsSEN3ejR6SjBBaE80b2IxOGluNE1WVU5HSUR5WU1Xa05Xc0RuRndmTkJWbU1aU0ZGU3R1QVFmMXRJSFhKVmVCRjNLMkFMaW1DeEtQUUVYOFNZZXVEZEJWS0RzSERpZWZYdHRCbmFjeXI0MGFmN3VLQ0xJc3hwOW1neXg0Q2lhSE1xd9IB0wFBVV95cUxPWk1zUUJOMy1yYWFsWmxXb2xKU3gzNENsN3JPdTNhbXdCdzlLb1gxZWZFR0ZremtDREJoNkhNbEVZU3prUE9EYm14TmgzRWlnQmtuN1kwVVQxajl6YVJhZXMxSlZXZmFwYWV6eGxvVkFxd2JGMlMzVkpoMFkwbGZZU0dZSEo5YTBvREc3b0Nkcm11YVBZaS1OTE9LNjhuOTRXYXZIaUQ0TzJHUW1HQ1Q5S0d0eHpveUk0bzcwYUV2czlqQXp5VVVOZzVhREZ6VHVmSVFF?oc=5",
+    "why_relevant": "It is a top viral trend online where people carried a gas stove to a snowy hill just to make chai, triggering massive desi chatter.\nHeadline: Viral Video: Family Carries Gas Stove To Snow-Covered Hillside To Make Tea, Sparks Online Debate - Curly Tales\nTemplate: Puneet Superstar breaking his phone\nSource: https://news.google.com/rss/articles/CBMizgFBVV95cUxPS21SS3loQUN5Q1M3ZVhOM2Q2bUNDWWx3LVFPdkZHNmJPSGZqdkxPek1vMEM4XzZvcjhqZGNjcUp5d1djZTV5eFFYaUtsSEN3ejR6SjBBaE80b2IxOGluNE1WVU5HSUR5WU1Xa05Xc0RuRndmTkJWbU1aU0ZGU3R1QVFmMXRJSFhKVmVCRjNLMkFMaW1DeEtQUUVYOFNZZXVEZEJWS0RzSERpZWZYdHRCbmFjeXI0MGFmN3VLQ0xJc3hwOW1neXg0Q2lhSE1xd9IB0wFBVV95cUxPWk1zUUJOMy1yYWFsWmxXb2xKU3gzNENsN3JPdTNhbXdCdzlLb1gxZWZFR0ZremtDREJoNkhNbEVZU3prUE9EYm14TmgzRWlnQmtuN1kwVVQxajl6YVJhZXMxSlZXZmFwYWV6eGxvVkFxd2JGMlMzVkpoMFkwbGZZU0dZSEo5YTBvREc3b0Nkcm11YVBZaS1OTE9LNjhuOTRXYXZIaUQ0TzJHUW1HQ1Q5S0d0eHpveUk0bzcwYUV2czlqQXp5VVVOZzVhREZ6VHVmSVFF?oc=5",
+    "status": "pending",
+    "media_path": "generated/meme_20261218_12.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261218_12.jpg",
+    "telegram_message_id": 235
   }
 ]
