@@ -4221,6 +4221,15 @@
       "facebook": {
         "error": "Facebook photo failed (HTTP 403): {'message': '(#200) The permission(s) publish_actions are not available. It has been deprecated. If you want to provide a way for your app users to share content to Facebook, we encourage you to use our Sharing products instead.', 'type': 'OAuthException', 'code': 2"
       }
+    },
+    "insights_24h": {
+      "reach": 1,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 3,
+      "score": 1000.0
     }
   },
   {
@@ -4609,11 +4618,19 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Exams are starting across India and student anxiety is universally relatable.\nEvergreen joke\nTemplate: Aapki tarah mai bhi mayus hu lekin umeed par duniya kayam hain",
-    "status": "approved",
+    "status": "posted",
     "media_path": "generated/meme_20261218_4.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261218_4.jpg",
     "telegram_message_id": 219,
-    "approved_at": "2026-12-18T07:38:00+00:00"
+    "approved_at": "2026-12-18T07:38:00+00:00",
+    "posted_at": "2026-12-18T16:00:47+00:00",
+    "ig_media_id": "18446094910177484",
+    "post_now": false,
+    "crossposts": {
+      "facebook": {
+        "error": "Facebook photo failed (HTTP 403): {'message': '(#200) The permission(s) publish_actions are not available. It has been deprecated. If you want to provide a way for your app users to share content to Facebook, we encourage you to use our Sharing products instead.', 'type': 'OAuthException', 'code': 2"
+      }
+    }
   },
   {
     "id": "meme_20261218_5",

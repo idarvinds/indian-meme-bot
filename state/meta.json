@@ -6,10 +6,13 @@
     "breaking": 0,
     "slots_done": [
       "13:00",
-      "19:30"
+      "19:30",
+      "21:30"
     ],
     "batch_done": true,
-    "notices": []
+    "notices": [
+      "queue_low"
+    ]
   },
   "seen_updates": [
     711578785,
@@ -48,15 +51,16 @@
     "south africa vs bangladesh"
   ],
   "learned_pillars": {
-    "food": 0.6,
-    "college": 1.52,
-    "regional": 0.8,
+    "family": 1.8,
     "office": 0.8,
-    "bollywood_ott": 1.8,
+    "tech_money": 0.6,
+    "college": 0.75,
     "festivals_seasons": 0.6,
-    "tech_money": 1.13
+    "regional": 0.8,
+    "bollywood_ott": 0.98,
+    "food": 0.6
   },
-  "learned_reel_factor": 1.8,
+  "learned_reel_factor": 0.6,
   "previous_day": {
     "date": "2026-12-17",
     "generated": 9,
