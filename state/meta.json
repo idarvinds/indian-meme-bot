@@ -8,7 +8,9 @@
       "13:00"
     ],
     "batch_done": true,
-    "notices": []
+    "notices": [
+      "queue_low"
+    ]
   },
   "seen_updates": [
     711578785,
