@@ -5553,5 +5553,119 @@
     "media_path": "generated/meme_20261219_12.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261219_12.jpg",
     "telegram_message_id": 264
+  },
+  {
+    "id": "meme_20261219_13",
+    "date": "2026-12-19",
+    "created_at": "2026-12-19T13:19:19+00:00",
+    "kind": "image",
+    "pillar": "cricket",
+    "urgent": false,
+    "timely": true,
+    "topic": "Bengal cricket team win in Vijay Hazare trophy",
+    "caption": "Pura tournament tuk-tuk karke aakhri ball pe boundary maarne ki alag hi khushi hai bro!\n\n#cricket #desimemes #colonymatch #funny",
+    "panel_text": [
+      "Jab local colony match mein tumhari team bina practice ke final jeet jaye"
+    ],
+    "hashtags": [
+      "#cricket",
+      "#desimemes",
+      "#colonymatch",
+      "#funny"
+    ],
+    "template": {
+      "id": "imt-41808",
+      "name": "Lord Shiva Parvati Laughing",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Lord-Shiva-Parvati-Laughing.jpg",
+      "added": "2025-05-14",
+      "source": "indianmemetemplates.com, added 2025-05-14"
+    },
+    "source": {
+      "title": "পোড়েল, অভিমন্যু, সুদীপের শতরান! রেকর্ড রান তুলে ওড়িশাকে হারিয়ে বিজয় হজারেতে জয়ে ফিরল বাংলা",
+      "link": "https://www.anandabazar.com/sports/cricket/bengal-beats-odisha-after-two-back-to-back-loss-in-vijay-hazare-trophy-dgtl/cid/1734169",
+      "feed": "google_trends",
+      "trend": "বাংলা ক্রিকেট দল",
+      "traffic": 500
+    },
+    "source_url": "https://www.anandabazar.com/sports/cricket/bengal-beats-odisha-after-two-back-to-back-loss-in-vijay-hazare-trophy-dgtl/cid/1734169",
+    "why_relevant": "Trending cricket match performance by Bengal team with major centuries making waves among fans.\nGoogle trend: বাংলা ক্রিকেট দল (500+ searches)\nHeadline: পোড়েল, অভিমন্যু, সুদীপের শতরান! রেকর্ড রান তুলে ওড়িশাকে হারিয়ে বিজয় হজারেতে জয়ে ফিরল বাংলা\nTemplate: Lord Shiva Parvati Laughing\nSource: https://www.anandabazar.com/sports/cricket/bengal-beats-odisha-after-two-back-to-back-loss-in-vijay-hazare-trophy-dgtl/cid/1734169",
+    "status": "pending",
+    "media_path": "generated/meme_20261219_13.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261219_13.jpg",
+    "telegram_message_id": 267
+  },
+  {
+    "id": "meme_20261219_14",
+    "date": "2026-12-19",
+    "created_at": "2026-12-19T13:19:23+00:00",
+    "kind": "image",
+    "pillar": "regional",
+    "urgent": false,
+    "timely": false,
+    "topic": "Trying to impress a shopkeeper in Sarojini Nagar using broken Hindi",
+    "caption": "Bhaiya thoda kam karlo, hum bhi yahi ke hain! Share this with your friends who struggle with local slang.\n\n#relatable #delhincr #market #comedy #desimemes",
+    "panel_text": [
+      "Me trying to bargain in Delhi after watching one Bollywood movie"
+    ],
+    "hashtags": [
+      "#relatable",
+      "#delhincr",
+      "#market",
+      "#comedy",
+      "#desimemes"
+    ],
+    "template": {
+      "id": "imt-43328",
+      "name": "Guy talking to a brick wall",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/guy-talking-to-a-brick-wall.webp",
+      "added": "2025-07-26",
+      "source": "indianmemetemplates.com, added 2025-07-26"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Captures the classic funny struggle of non-Hindi speakers trying to bargain in Delhi markets with ultimate confidence.\nEvergreen joke\nTemplate: Guy talking to a brick wall",
+    "status": "pending",
+    "media_path": "generated/meme_20261219_14.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261219_14.jpg",
+    "telegram_message_id": 268
+  },
+  {
+    "id": "meme_20261219_15",
+    "date": "2026-12-19",
+    "created_at": "2026-12-19T13:19:28+00:00",
+    "kind": "reel",
+    "pillar": "festivals_seasons",
+    "urgent": false,
+    "timely": false,
+    "topic": "Winter morning struggle to get out of razai for office",
+    "caption": "Roz subah ka yehi dukh hai, koi razai se kheech ke nikalo mujhe!\n\n#winter #relatable #mornings #office",
+    "panel_text": [
+      "Me trying to leave my warm razai on a winter office morning"
+    ],
+    "hashtags": [
+      "#winter",
+      "#relatable",
+      "#mornings",
+      "#office"
+    ],
+    "template": {
+      "id": "giphy-s3v3rPCRAWmK7hChNX",
+      "name": "Happy Dog",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media3.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/s3v3rPCRAWmK7hChNX/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Winter season is evergreen and universally relatable across India as mornings become freezing cold.\nEvergreen joke\nTemplate: Happy Dog",
+    "status": "pending",
+    "media_path": "generated/meme_20261219_15.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261219_15.mp4",
+    "telegram_message_id": 269
   }
 ]
