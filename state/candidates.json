@@ -4598,11 +4598,19 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Extremely relatable desi student experience of night-before-exam survival hustle.\nEvergreen joke\nTemplate: Golden Girls Dancing by TV Land",
-    "status": "approved",
+    "status": "posted",
     "media_path": "generated/meme_20261218_3.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261218_3.mp4",
     "telegram_message_id": 218,
-    "approved_at": "2026-12-18T07:38:00+00:00"
+    "approved_at": "2026-12-18T07:38:00+00:00",
+    "posted_at": "2026-12-19T16:01:10+00:00",
+    "ig_media_id": "18115858097179451",
+    "post_now": false,
+    "crossposts": {
+      "facebook": {
+        "error": "Facebook reel start failed (HTTP 403): {'message': '(#200) Subject does not have permission to post videos on this target', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'AdjCydstXHdxVyfZypQ_4c_'}"
+      }
+    }
   },
   {
     "id": "meme_20261218_4",
@@ -4647,6 +4655,15 @@
       "facebook": {
         "error": "Facebook photo failed (HTTP 403): {'message': '(#200) The permission(s) publish_actions are not available. It has been deprecated. If you want to provide a way for your app users to share content to Facebook, we encourage you to use our Sharing products instead.', 'type': 'OAuthException', 'code': 2"
       }
+    },
+    "insights_24h": {
+      "reach": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 1,
+      "score": 0.0
     }
   },
   {
