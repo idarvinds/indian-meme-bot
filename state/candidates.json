@@ -5910,5 +5910,47 @@
     "media_path": "generated/meme_20261219_21.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261219_21.mp4",
     "telegram_message_id": 280
+  },
+  {
+    "id": "meme_20261219_22",
+    "date": "2026-12-19",
+    "created_at": "2026-12-19T15:21:43+00:00",
+    "kind": "image",
+    "pillar": "viral_trend",
+    "urgent": true,
+    "timely": true,
+    "topic": "India Women cricket team match excitement",
+    "caption": "True story during every nail biting women in blue match! Tag a cricket buddy right now.\n\n#cricket #womeninblue #matchday #bleedblue",
+    "panel_text": [
+      "Me waiting for Indian women cricket team to hit back to back boundaries in the death overs"
+    ],
+    "hashtags": [
+      "#cricket",
+      "#womeninblue",
+      "#matchday",
+      "#bleedblue"
+    ],
+    "template": {
+      "id": "imt-42288",
+      "name": "Mr Bean Waiting",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/mr-bean-waiting.jpeg",
+      "added": "2025-05-24",
+      "source": "indianmemetemplates.com, added 2025-05-24"
+    },
+    "source": {
+      "title": "South Africa Women vs India Women: 2nd ODI predictions, key players and team analysis",
+      "link": "https://www.cricketworld.com/match-predictions-india-women-tour-of-south-africa-2026-2nd-odi-match-south-africa-women-vs-india-women-december-19th/114881.htm",
+      "feed": "google_trends",
+      "trend": "india women's national cricket team vs south africa women's national cricket team",
+      "traffic": 100000
+    },
+    "source_url": "https://www.cricketworld.com/match-predictions-india-women-tour-of-south-africa-2026-2nd-odi-match-south-africa-women-vs-india-women-december-19th/114881.htm",
+    "why_relevant": "High search volume on Google Trends for India Women vs South Africa Women match.\nGoogle trend: india women's national cricket team vs south africa women's national cricket team (100,000+ searches)\nHeadline: South Africa Women vs India Women: 2nd ODI predictions, key players and team analysis\nTemplate: Mr Bean Waiting\nSource: https://www.cricketworld.com/match-predictions-india-women-tour-of-south-africa-2026-2nd-odi-match-south-africa-women-vs-india-women-december-19th/114881.htm",
+    "status": "pending",
+    "media_path": "generated/meme_20261219_22.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261219_22.jpg",
+    "telegram_message_id": 281
   }
 ]

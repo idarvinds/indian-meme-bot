@@ -1,9 +1,9 @@
 {
   "day": {
     "date": "2026-12-19",
-    "generated": 21,
+    "generated": 22,
     "errors": 0,
-    "breaking": 0,
+    "breaking": 1,
     "slots_done": [
       "13:00",
       "19:30"
@@ -56,9 +56,10 @@
     711578824,
     711578825
   ],
-  "breaking_checked_at": "2026-12-19T14:20:31+00:00",
+  "breaking_checked_at": "2026-12-19T15:20:38+00:00",
   "breaking_terms": [
-    "south africa vs bangladesh"
+    "south africa vs bangladesh",
+    "india women's national cricket team vs south africa women's national cricket team"
   ],
   "learned_pillars": {
     "tech_money": 0.6,
