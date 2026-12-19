@@ -5802,5 +5802,113 @@
     "media_path": "generated/meme_20261219_18.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261219_18.jpg",
     "telegram_message_id": 275
+  },
+  {
+    "id": "meme_20261219_19",
+    "date": "2026-12-19",
+    "created_at": "2026-12-19T14:10:11+00:00",
+    "kind": "image",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "Engineering students pulling an all-nighter before the exam",
+    "caption": "Pura semester soye, ab raat bhar jagke engineering conquer karenge! Tag that one friend.\n\n#engineering #collegelife #exams #hostel",
+    "panel_text": [
+      "Syllabus bada hai aur exam subah hai, par homies ke sath chill scene hai"
+    ],
+    "hashtags": [
+      "#engineering",
+      "#collegelife",
+      "#exams",
+      "#hostel"
+    ],
+    "template": {
+      "id": "imt-37637",
+      "name": "Chill Guy",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/chill-guy.png",
+      "added": "2024-11-22",
+      "source": "indianmemetemplates.com, added 2024-11-22"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable evergreen hostel life experience where students study the entire syllabus in one night before the exam.\nEvergreen joke\nTemplate: Chill Guy",
+    "status": "pending",
+    "media_path": "generated/meme_20261219_19.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261219_19.jpg",
+    "telegram_message_id": 278
+  },
+  {
+    "id": "meme_20261219_20",
+    "date": "2026-12-19",
+    "created_at": "2026-12-19T14:10:13+00:00",
+    "kind": "image",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "Desi parents comparing report cards or achievements with Sharma ji ka beta",
+    "caption": "Sharma ji ka beta standard is permanent emotional damage.\n\n#memes #desi #family #relatable",
+    "panel_text": [
+      "Me telling my parents I got marks above average in exams"
+    ],
+    "hashtags": [
+      "#memes",
+      "#desi",
+      "#family",
+      "#relatable"
+    ],
+    "template": {
+      "id": "imt-29531",
+      "name": "Aapko to jhooth bolna bhi nahi aata",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/aapko-to-jhooth-bolna-bhi-nahi-aata.jpg",
+      "added": "2023-04-08",
+      "source": "indianmemetemplates.com, added 2023-04-08"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Every Indian student or young adult grows up facing the ultimate comparison with Sharma ji ka beta, making it an evergreen relatable family experience.\nEvergreen joke\nTemplate: Aapko to jhooth bolna bhi nahi aata",
+    "status": "pending",
+    "media_path": "generated/meme_20261219_20.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261219_20.jpg",
+    "telegram_message_id": 279
+  },
+  {
+    "id": "meme_20261219_21",
+    "date": "2026-12-19",
+    "created_at": "2026-12-19T14:10:19+00:00",
+    "kind": "reel",
+    "pillar": "food",
+    "urgent": false,
+    "timely": false,
+    "topic": "Mummy forcing extra food on guests and family members",
+    "caption": "Mummy ka pyaar aur unka extra khana kabhi khatam nahi hota yaar.\n\n#mummypyaar #desi #food #relatable #indianmom",
+    "panel_text": [
+      "Me: Pet bhar gaya, aur nahi kha sakta\nMummy: Bas ek aur choti roti le le"
+    ],
+    "hashtags": [
+      "#mummypyaar",
+      "#desi",
+      "#food",
+      "#relatable",
+      "#indianmom"
+    ],
+    "template": {
+      "id": "giphy-wUrCLUHzvOqL7oXsRj",
+      "name": "For You Love by Alejandra Baiz",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkYWluY3NnMTgza3RhaWRsenhxZDgwOHp6aTBlejloemRnZW1wb25jZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/wUrCLUHzvOqL7oXsRj/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable Indian household experience where mothers never believe anyone is actually full.\nEvergreen joke\nTemplate: For You Love by Alejandra Baiz",
+    "status": "pending",
+    "media_path": "generated/meme_20261219_21.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261219_21.mp4",
+    "telegram_message_id": 280
   }
 ]
