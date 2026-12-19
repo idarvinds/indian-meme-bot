@@ -1,7 +1,7 @@
 {
   "day": {
     "date": "2026-12-19",
-    "generated": 15,
+    "generated": 18,
     "errors": 0,
     "breaking": 0,
     "slots_done": [
@@ -52,21 +52,23 @@
     711578820,
     711578821,
     711578822,
-    711578823
+    711578823,
+    711578824
   ],
   "breaking_checked_at": "2026-12-19T13:15:31+00:00",
   "breaking_terms": [
     "south africa vs bangladesh"
   ],
   "learned_pillars": {
-    "regional": 0.8,
-    "college": 0.76,
-    "family": 1.8,
-    "festivals_seasons": 0.6,
-    "food": 0.6,
     "tech_money": 0.6,
+    "college": 0.77,
+    "bollywood_ott": 1.0,
+    "viral_trend": 0.85,
     "office": 0.8,
-    "bollywood_ott": 0.99
+    "food": 0.6,
+    "festivals_seasons": 0.6,
+    "family": 1.8,
+    "regional": 0.8
   },
   "learned_reel_factor": 0.6,
   "previous_day": {
