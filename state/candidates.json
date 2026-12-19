@@ -4262,11 +4262,19 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relates to the universal desi struggle of paying high café bills for normal items.\nEvergreen joke\nTemplate: Dog Smile by MOODMAN",
-    "status": "approved",
+    "status": "posted",
     "media_path": "generated/meme_20261217_4.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261217_4.mp4",
     "telegram_message_id": 203,
-    "approved_at": "2026-12-17T04:55:30+00:00"
+    "approved_at": "2026-12-17T04:55:30+00:00",
+    "posted_at": "2026-12-19T07:31:10+00:00",
+    "ig_media_id": "18153279706564031",
+    "post_now": false,
+    "crossposts": {
+      "facebook": {
+        "error": "Facebook reel start failed (HTTP 403): {'message': '(#200) Subject does not have permission to post videos on this target', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'AjtSk0690_dIYBfPC_cWQPO'}"
+      }
+    }
   },
   {
     "id": "meme_20261217_5",
