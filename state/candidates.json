@@ -5110,7 +5110,7 @@
     "created_at": "2026-12-19T02:30:38+00:00",
     "kind": "image",
     "pillar": "office",
-    "urgent": false,
+    "urgent": true,
     "timely": false,
     "topic": "Getting zero hike during appraisal season after working overtime",
     "caption": "HR bolte hain company growth ho rahi hai, bas employee ki bank balance nahi ho rahi! Tag that colleague who needs this.\n\n#corporatelife #appraisalseason #officememes #relatable",
@@ -5135,10 +5135,19 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relates to the universal corporate experience of working hard all year only to receive a minimal or zero hike during appraisal season.\nEvergreen joke\nTemplate: Wolverine lying in bed looking at a picture frame",
-    "status": "pending",
+    "status": "posted",
     "media_path": "generated/meme_20261219_2.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261219_2.jpg",
-    "telegram_message_id": 243
+    "telegram_message_id": 243,
+    "approved_at": "2026-12-19T05:03:32+00:00",
+    "post_now": false,
+    "posted_at": "2026-12-19T05:03:42+00:00",
+    "ig_media_id": "17928814170448039",
+    "crossposts": {
+      "facebook": {
+        "error": "Facebook photo failed (HTTP 403): {'message': '(#200) The permission(s) publish_actions are not available. It has been deprecated. If you want to provide a way for your app users to share content to Facebook, we encourage you to use our Sharing products instead.', 'type': 'OAuthException', 'code': 2"
+      }
+    }
   },
   {
     "id": "meme_20261219_3",
