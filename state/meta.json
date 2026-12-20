@@ -58,15 +58,15 @@
     "india women's national cricket team vs south africa women's national cricket team"
   ],
   "learned_pillars": {
-    "bollywood_ott": 1.01,
+    "office": 0.6,
     "festivals_seasons": 0.6,
-    "family": 1.8,
-    "viral_trend": 0.85,
-    "office": 0.8,
-    "food": 0.6,
-    "college": 0.78,
+    "tech_money": 0.6,
+    "college": 0.79,
     "regional": 0.8,
-    "tech_money": 0.6
+    "family": 1.8,
+    "viral_trend": 0.86,
+    "bollywood_ott": 1.02,
+    "food": 0.6
   },
   "learned_reel_factor": 0.6,
   "previous_day": {
