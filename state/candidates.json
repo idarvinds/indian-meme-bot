@@ -5970,5 +5970,230 @@
     "media_path": "generated/meme_20261219_22.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261219_22.jpg",
     "telegram_message_id": 281
+  },
+  {
+    "id": "meme_20261220_1",
+    "date": "2026-12-20",
+    "created_at": "2026-12-20T02:30:32+00:00",
+    "kind": "image",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "College attendance shortage panic and jugaad",
+    "caption": "Internal calculation is tougher than endsem papers fr 💀\n\n#collegelife #engineering #students #hostel",
+    "panel_text": [
+      "Me explaining to HOD why I need attendance for fever I got months ago"
+    ],
+    "hashtags": [
+      "#collegelife",
+      "#engineering",
+      "#students",
+      "#hostel"
+    ],
+    "template": {
+      "id": "imt-41759",
+      "name": "Sanni Dancer Meme Template",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/sanni-dancer.webp",
+      "added": "2025-05-12",
+      "source": "indianmemetemplates.com, added 2025-05-12"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable student experience of dealing with low attendance and begging professors for medical certificates.\nEvergreen joke\nTemplate: Sanni Dancer Meme Template",
+    "status": "pending",
+    "media_path": "generated/meme_20261220_1.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261220_1.jpg",
+    "telegram_message_id": 284
+  },
+  {
+    "id": "meme_20261220_2",
+    "date": "2026-12-20",
+    "created_at": "2026-12-20T02:30:52+00:00",
+    "kind": "image",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "Entering a noisy family shaadi where distant relatives start asking about career plans",
+    "caption": "Phupha ji asking about package straight after salaam is a core desi memory.\n\n#shaadiseason #relatives #desi #family",
+    "panel_text": [
+      "Me entering the shaadi hall ignoring distant relatives"
+    ],
+    "hashtags": [
+      "#shaadiseason",
+      "#relatives",
+      "#desi",
+      "#family"
+    ],
+    "template": {
+      "id": "imt-28871",
+      "name": "Pucha Kisine Aman Dhattarwal",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Pucha-kisine-Aman-dhattarwal.jpg",
+      "added": "2023-03-02",
+      "source": "indianmemetemplates.com, added 2023-03-02"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable universal desi wedding scenario faced by every young adult in India\nEvergreen joke\nTemplate: Pucha Kisine Aman Dhattarwal",
+    "status": "pending",
+    "media_path": "generated/meme_20261220_2.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261220_2.jpg",
+    "telegram_message_id": 285
+  },
+  {
+    "id": "meme_20261220_3",
+    "date": "2026-12-20",
+    "created_at": "2026-12-20T02:30:58+00:00",
+    "kind": "reel",
+    "pillar": "viral_trend",
+    "urgent": false,
+    "timely": true,
+    "topic": "Virat Kohli cricket match performance",
+    "caption": "Jab crease par ho king toh tension kyu lena bhai! 👑🔥\n\n#viratkohli #teamindia #cricket #trending",
+    "panel_text": [
+      "Me watching King Kohli hit another masterclass century"
+    ],
+    "hashtags": [
+      "#viratkohli",
+      "#teamindia",
+      "#cricket",
+      "#trending"
+    ],
+    "template": {
+      "id": "giphy-3dBnWqmtXrjSOJipPH",
+      "name": "Tom And Jerry Cat",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media0.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/3dBnWqmtXrjSOJipPH/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": {
+      "title": "గిల్ 172, కోహ్లీ 107.. శ్రీలంకపై భారత్ ఘన విజయం.. సిరీస్ కైవసం",
+      "link": "https://www.v6velugu.com/team-india-defeat-sri-lanka-and-seal-the-series",
+      "feed": "google_trends",
+      "trend": "విరాట్ కోహ్లి",
+      "traffic": 500
+    },
+    "source_url": "https://www.v6velugu.com/team-india-defeat-sri-lanka-and-seal-the-series",
+    "why_relevant": "Virat Kohli's stellar form and massive search interest across India make it top trending cricket chatter today.\nGoogle trend: విరాట్ కోహ్లి (500+ searches)\nHeadline: గిల్ 172, కోహ్లీ 107.. శ్రీలంకపై భారత్ ఘన విజయం.. సిరీస్ కైవసం\nTemplate: Tom And Jerry Cat\nSource: https://www.v6velugu.com/team-india-defeat-sri-lanka-and-seal-the-series",
+    "status": "pending",
+    "media_path": "generated/meme_20261220_3.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261220_3.mp4",
+    "telegram_message_id": 286
+  },
+  {
+    "id": "meme_20261220_4",
+    "date": "2026-12-20",
+    "created_at": "2026-12-20T02:31:01+00:00",
+    "kind": "image",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": true,
+    "topic": "Shah Rukh Khan box office clash reaction",
+    "caption": "Pehle weekend ki crowd se bachne ka ninja technique. Tag that movie buddy!\n\n#bollywood #shahrukhkhan #movietime #relatable",
+    "panel_text": [
+      "Me explaining to my friends why I am not buying movie tickets on the first weekend."
+    ],
+    "hashtags": [
+      "#bollywood",
+      "#shahrukhkhan",
+      "#movietime",
+      "#relatable"
+    ],
+    "template": {
+      "id": "imt-35777",
+      "name": "Mummy Kaisi Hain",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/mummy-kaisi-hain.webp",
+      "added": "2024-08-31",
+      "source": "indianmemetemplates.com, added 2024-08-31"
+    },
+    "source": {
+      "title": "Shah Rukh Khan Reacts To King vs Avengers Doomsday Box Office Clash: \"Main Dehshat Hoon - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWkZLeFRnRldZTFRESFh2cDdkXy10Zl9QazcwOXdHc29yaTFlZWNIQ0tfbmE3WHk0U2hsME9tY1o5YzdhWFRrcGsyRTBabVZrYjFUMGVJVTk0c0dyblYzOTdTbWlfVDNzTTM0X1A1TC1hNDE0MGdyRUZaUHFOdWNxYUNqekhGeVdNOVJaWFFqTFhxenNYekxvdGU2QXc5Uk5sVG1DckZ4cWN0S1VNaUZubGJYT2ZrX0pmMFNQenZyU2FkZG5tRDNTVtIB0AFBVV95cUxNZGhwVERBM3A3aVhGejVBRUtZUVozaTduak4xd1lhR3lFSHpNYUd3VE1abmNNQ3cxOVZNQlNPZi1YMUItdFItU0hPbG95cUthbzQ1bVN4Y0d1N2k3ZEVCQnQ1WmxmY2pUUlFzV1dJTXJweVRXa3YtUk0yZ1dpbGRQdUNJbTZpUTZJOC1mS01RVVlUVDlIeVNkZktzemVLNGlKSWVQbWxwdlV3OHVabWp5REY0X3c5d1JDdmZEUEZQajdhRVJDWkNMc00wdFFBQUtm?oc=5",
+      "feed": "entertainment_news"
+    },
+    "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWkZLeFRnRldZTFRESFh2cDdkXy10Zl9QazcwOXdHc29yaTFlZWNIQ0tfbmE3WHk0U2hsME9tY1o5YzdhWFRrcGsyRTBabVZrYjFUMGVJVTk0c0dyblYzOTdTbWlfVDNzTTM0X1A1TC1hNDE0MGdyRUZaUHFOdWNxYUNqekhGeVdNOVJaWFFqTFhxenNYekxvdGU2QXc5Uk5sVG1DckZ4cWN0S1VNaUZubGJYT2ZrX0pmMFNQenZyU2FkZG5tRDNTVtIB0AFBVV95cUxNZGhwVERBM3A3aVhGejVBRUtZUVozaTduak4xd1lhR3lFSHpNYUd3VE1abmNNQ3cxOVZNQlNPZi1YMUItdFItU0hPbG95cUthbzQ1bVN4Y0d1N2k3ZEVCQnQ1WmxmY2pUUlFzV1dJTXJweVRXa3YtUk0yZ1dpbGRQdUNJbTZpUTZJOC1mS01RVVlUVDlIeVNkZktzemVLNGlKSWVQbWxwdlV3OHVabWp5REY0X3c5d1JDdmZEUEZQajdhRVJDWkNMc00wdFFBQUtm?oc=5",
+    "why_relevant": "Shah Rukh Khan box office clash statement is trending heavily in entertainment news.\nHeadline: Shah Rukh Khan Reacts To King vs Avengers Doomsday Box Office Clash: \"Main Dehshat Hoon - NDTV\nTemplate: Mummy Kaisi Hain\nSource: https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWkZLeFRnRldZTFRESFh2cDdkXy10Zl9QazcwOXdHc29yaTFlZWNIQ0tfbmE3WHk0U2hsME9tY1o5YzdhWFRrcGsyRTBabVZrYjFUMGVJVTk0c0dyblYzOTdTbWlfVDNzTTM0X1A1TC1hNDE0MGdyRUZaUHFOdWNxYUNqekhGeVdNOVJaWFFqTFhxenNYekxvdGU2QXc5Uk5sVG1DckZ4cWN0S1VNaUZubGJYT2ZrX0pmMFNQenZyU2FkZG5tRDNTVtIB0AFBVV95cUxNZGhwVERBM3A3aVhGejVBRUtZUVozaTduak4xd1lhR3lFSHpNYUd3VE1abmNNQ3cxOVZNQlNPZi1YMUItdFItU0hPbG95cUthbzQ1bVN4Y0d1N2k3ZEVCQnQ1WmxmY2pUUlFzV1dJTXJweVRXa3YtUk0yZ1dpbGRQdUNJbTZpUTZJOC1mS01RVVlUVDlIeVNkZktzemVLNGlKSWVQbWxwdlV3OHVabWp5REY0X3c5d1JDdmZEUEZQajdhRVJDWkNMc00wdFFBQUtm?oc=5",
+    "status": "pending",
+    "media_path": "generated/meme_20261220_4.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261220_4.jpg",
+    "telegram_message_id": 287
+  },
+  {
+    "id": "meme_20261220_5",
+    "date": "2026-12-20",
+    "created_at": "2026-12-20T02:31:04+00:00",
+    "kind": "image",
+    "pillar": "regional",
+    "urgent": false,
+    "timely": false,
+    "topic": "When someone from Delhi tries to explain directions in South Bangalore",
+    "caption": "Map has left the chat completely. Tag a friend who gets lost in Silk Board.\n\n#bangalore #delhi #relatable #memes",
+    "panel_text": [
+      "Me asking for address in Bangalore and they say take left near the third BDA complex"
+    ],
+    "hashtags": [
+      "#bangalore",
+      "#delhi",
+      "#relatable",
+      "#memes"
+    ],
+    "template": {
+      "id": "imt-44102",
+      "name": "IShowSpeed and Ibai awkwardly looking each other",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/IShowSpeed-and-Ibai-awkwardly-looking-each-other.webp",
+      "added": "2025-09-02",
+      "source": "indianmemetemplates.com, added 2025-09-02"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Captures the classic North vs South urban navigation confusion with affectionate humor.\nEvergreen joke\nTemplate: IShowSpeed and Ibai awkwardly looking each other",
+    "status": "pending",
+    "media_path": "generated/meme_20261220_5.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261220_5.jpg",
+    "telegram_message_id": 288
+  },
+  {
+    "id": "meme_20261220_6",
+    "date": "2026-12-20",
+    "created_at": "2026-12-20T02:31:06+00:00",
+    "kind": "image",
+    "pillar": "office",
+    "urgent": false,
+    "timely": false,
+    "topic": "Monday morning office status update meeting with manager",
+    "caption": "True story of every Monday morning corporate trap. Tag that friend who always says 'Kal dekhte hai'!\n\n#officememes #corporate #mondayblues #relatable",
+    "panel_text": [
+      "Manager asking for the project update on Monday morning before chai"
+    ],
+    "hashtags": [
+      "#officememes",
+      "#corporate",
+      "#mondayblues",
+      "#relatable"
+    ],
+    "template": {
+      "id": "imt-29543",
+      "name": "Aaj mood nahi kar raha isse kal dekhte hai",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Aaj-mood-nahi-kar-raha-isse-kal-dekhte-hai.jpg",
+      "added": "2023-04-09",
+      "source": "indianmemetemplates.com, added 2023-04-09"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Evergreen struggle of every Indian corporate employee dealing with Monday status calls and zero weekend progress.\nEvergreen joke\nTemplate: Aaj mood nahi kar raha isse kal dekhte hai",
+    "status": "pending",
+    "media_path": "generated/meme_20261220_6.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261220_6.jpg",
+    "telegram_message_id": 289
   }
 ]
