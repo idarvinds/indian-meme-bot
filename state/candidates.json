@@ -6204,5 +6204,48 @@
     "media_path": "generated/meme_20261220_6.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261220_6.jpg",
     "telegram_message_id": 289
+  },
+  {
+    "id": "meme_20261220_7",
+    "date": "2026-12-20",
+    "created_at": "2026-12-20T05:50:34+00:00",
+    "kind": "image",
+    "pillar": "viral_trend",
+    "urgent": true,
+    "timely": true,
+    "topic": "Kadaake ki thand aur kohra",
+    "caption": "Pehle laga tha winter romance hoga, yahan toh roz subah survival task chal raha hai.\n\n#winter #coldwave #desi #relatable #morning",
+    "panel_text": [
+      "Subah subah office jaane ke liye thande paani se nahate hue tum."
+    ],
+    "hashtags": [
+      "#winter",
+      "#coldwave",
+      "#desi",
+      "#relatable",
+      "#morning"
+    ],
+    "template": {
+      "id": "imt-41885",
+      "name": "Putin Walking",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/putin-walking.webp",
+      "added": "2025-05-16",
+      "source": "indianmemetemplates.com, added 2025-05-16"
+    },
+    "source": {
+      "title": "कहीं घना कोहरा तो कहीं शीतलहर का असर, कड़ाके की ठंड के बीच दिल्ली-UP समेत 10 राज्यों में घनी धुंध का अलर्ट",
+      "link": "https://www.aajtak.in/india/news/story/dense-fog-cold-wave-alert-delhi-up-10-states-weather-update-ntc-aktw-dskc-2725399-2026-12-19",
+      "feed": "google_trends",
+      "trend": "पश्चिमी विक्षोभ",
+      "traffic": 200000
+    },
+    "source_url": "https://www.aajtak.in/india/news/story/dense-fog-cold-wave-alert-delhi-up-10-states-weather-update-ntc-aktw-dskc-2725399-2026-12-19",
+    "why_relevant": "Severe cold wave and heavy fog alerts across northern states are trending high on search.\nGoogle trend: पश्चिमी विक्षोभ (200,000+ searches)\nHeadline: कहीं घना कोहरा तो कहीं शीतलहर का असर, कड़ाके की ठंड के बीच दिल्ली-UP समेत 10 राज्यों में घनी धुंध का अलर्ट\nTemplate: Putin Walking\nSource: https://www.aajtak.in/india/news/story/dense-fog-cold-wave-alert-delhi-up-10-states-weather-update-ntc-aktw-dskc-2725399-2026-12-19",
+    "status": "pending",
+    "media_path": "generated/meme_20261220_7.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261220_7.jpg",
+    "telegram_message_id": 290
   }
 ]
