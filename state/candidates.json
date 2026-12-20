@@ -6420,5 +6420,119 @@
     "media_path": "generated/meme_20261220_10.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261220_10.mp4",
     "telegram_message_id": 298
+  },
+  {
+    "id": "meme_20261220_11",
+    "date": "2026-12-20",
+    "created_at": "2026-12-20T14:58:17+00:00",
+    "kind": "image",
+    "pillar": "cricket",
+    "urgent": false,
+    "timely": true,
+    "topic": "ILT20 Final ADKR vs GG",
+    "caption": "Aadhi raat tak match dekhne ka nateeja yehi hota hai bhai! Tag your sleepy friend.\n\n#cricket #ilt #office #memes",
+    "panel_text": [
+      "Jab raat ko do baje match dekhne ke baad subah office time pe uthna pade"
+    ],
+    "hashtags": [
+      "#cricket",
+      "#ilt",
+      "#office",
+      "#memes"
+    ],
+    "template": {
+      "id": "imt-42104",
+      "name": "Dog smiling while another barking",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Dog-smiling-while-another-barking.webp",
+      "added": "2025-05-19",
+      "source": "indianmemetemplates.com, added 2025-05-19"
+    },
+    "source": {
+      "title": "ADKR vs GG, Final, International League T20 2026 - Commentary",
+      "link": "https://www.cricbuzz.com/live-cricket-scores/175480/adkr-vs-gg-final-international-league-t20-2026",
+      "feed": "google_trends",
+      "trend": "ilt20",
+      "traffic": 5000
+    },
+    "source_url": "https://www.cricbuzz.com/live-cricket-scores/175480/adkr-vs-gg-final-international-league-t20-2026",
+    "why_relevant": "High search volume trend on international league t20 final match between ADKR and GG.\nGoogle trend: ilt20 (5,000+ searches)\nHeadline: ADKR vs GG, Final, International League T20 2026 - Commentary\nTemplate: Dog smiling while another barking\nSource: https://www.cricbuzz.com/live-cricket-scores/175480/adkr-vs-gg-final-international-league-t20-2026",
+    "status": "pending",
+    "media_path": "generated/meme_20261220_11.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261220_11.jpg",
+    "telegram_message_id": 301
+  },
+  {
+    "id": "meme_20261220_12",
+    "date": "2026-12-20",
+    "created_at": "2026-12-20T14:58:24+00:00",
+    "kind": "reel",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "Engineering students studying the entire syllabus one night before exams",
+    "caption": "Engineering ka syllabus aur raat ka safar dono lambe hote hain!\n\n#collegelife #engineering #exams #relatable #studentlife",
+    "panel_text": [
+      "Me unlocking hidden genius powers hours before the sem exam"
+    ],
+    "hashtags": [
+      "#collegelife",
+      "#engineering",
+      "#exams",
+      "#relatable",
+      "#studentlife"
+    ],
+    "template": {
+      "id": "giphy-tBMJThh8HDUdfleU9U",
+      "name": "Serbia Albania",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media0.giphy.com/media/v1.Y2lkPTk4NTFiMGRkYWluY3NnMTgza3RhaWRsenhxZDgwOHp6aTBlejloemRnZW1wb25jZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/tBMJThh8HDUdfleU9U/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the universal desi student experience of cramming all semester subjects during one night before the exam.\nEvergreen joke\nTemplate: Serbia Albania",
+    "status": "pending",
+    "media_path": "generated/meme_20261220_12.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261220_12.mp4",
+    "telegram_message_id": 302
+  },
+  {
+    "id": "meme_20261220_13",
+    "date": "2026-12-20",
+    "created_at": "2026-12-20T14:58:28+00:00",
+    "kind": "image",
+    "pillar": "office",
+    "urgent": false,
+    "timely": false,
+    "topic": "Appraisal meeting with manager where hike discussions happen",
+    "caption": "HR: 'We value your contribution.' Contribution:\n\n#officememes #corporate #corporatelife #appraisal",
+    "panel_text": [
+      "Manager explaining why company performance was low during annual appraisal"
+    ],
+    "hashtags": [
+      "#officememes",
+      "#corporate",
+      "#corporatelife",
+      "#appraisal"
+    ],
+    "template": {
+      "id": "imt-36274",
+      "name": "Aap kab sahi the koi yaad nahi rakhta",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/aap-kab-sahi-the.webp",
+      "added": "2024-09-19",
+      "source": "indianmemetemplates.com, added 2024-09-19"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable corporate appraisal and hike struggle universally faced by employees.\nEvergreen joke\nTemplate: Aap kab sahi the koi yaad nahi rakhta",
+    "status": "pending",
+    "media_path": "generated/meme_20261220_13.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261220_13.jpg",
+    "telegram_message_id": 303
   }
 ]
