@@ -70,15 +70,15 @@
     "पश्चिमी विक्षोभ"
   ],
   "learned_pillars": {
-    "family": 1.8,
+    "college": 0.62,
+    "festivals_seasons": 0.6,
     "food": 0.6,
-    "viral_trend": 0.86,
     "tech_money": 0.6,
-    "college": 0.81,
-    "regional": 0.8,
+    "viral_trend": 0.87,
+    "bollywood_ott": 0.85,
     "office": 0.6,
-    "bollywood_ott": 0.84,
-    "festivals_seasons": 0.6
+    "family": 1.8,
+    "regional": 0.8
   },
   "learned_reel_factor": 0.6,
   "previous_day": {
