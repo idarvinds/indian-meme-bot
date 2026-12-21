@@ -4718,6 +4718,15 @@
       "saved": 0,
       "views": 1,
       "score": 0.0
+    },
+    "insights_72h": {
+      "reach": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 1,
+      "score": 0.0
     }
   },
   {
@@ -6148,6 +6157,15 @@
       "facebook": {
         "error": "Facebook photo failed (HTTP 403): {'message': '(#200) The permission(s) publish_actions are not available. It has been deprecated. If you want to provide a way for your app users to share content to Facebook, we encourage you to use our Sharing products instead.', 'type': 'OAuthException', 'code': 2"
       }
+    },
+    "insights_24h": {
+      "reach": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 1,
+      "score": 0.0
     }
   },
   {
