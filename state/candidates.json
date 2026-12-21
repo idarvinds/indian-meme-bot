@@ -7281,5 +7281,47 @@
     "media_path": "generated/meme_20261221_14.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261221_14.jpg",
     "telegram_message_id": 333
+  },
+  {
+    "id": "meme_20261221_15",
+    "date": "2026-12-21",
+    "created_at": "2026-12-21T16:21:22+00:00",
+    "kind": "image",
+    "pillar": "viral_trend",
+    "urgent": true,
+    "timely": true,
+    "topic": "Delhi NCR cold weather and rain alert",
+    "caption": "Winter mornings are personal fights with the blanket. Tag a lazy friend!\n\n#delhincr #winter #mausam #relatable",
+    "panel_text": [
+      "Office wale jab subah kambal se nikalne ka try karte hain"
+    ],
+    "hashtags": [
+      "#delhincr",
+      "#winter",
+      "#mausam",
+      "#relatable"
+    ],
+    "template": {
+      "id": "imt-28799",
+      "name": "Salman Khan Laughing",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/salman-khan-laughing.jpg",
+      "added": "2023-02-28",
+      "source": "indianmemetemplates.com, added 2023-02-28"
+    },
+    "source": {
+      "title": "दिल्ली-NCR में बढ़ेगी ठंड! कोहरे और बारिश का अलर्ट, जानें अगले 5 दिन का मौसम",
+      "link": "https://www.aajtak.in/india/news/story/delhi-ncr-weather-fog-light-rain-forecast-imd-alert-mausam-ntc-vdot-rptc-2727662-2026-12-21",
+      "feed": "google_trends",
+      "trend": "कल का मौसम",
+      "traffic": 200000
+    },
+    "source_url": "https://www.aajtak.in/india/news/story/delhi-ncr-weather-fog-light-rain-forecast-imd-alert-mausam-ntc-vdot-rptc-2727662-2026-12-21",
+    "why_relevant": "Everyone in North India is searching for kal ka mausam due to sudden cold wave and fog alerts.\nGoogle trend: कल का मौसम (200,000+ searches)\nHeadline: दिल्ली-NCR में बढ़ेगी ठंड! कोहरे और बारिश का अलर्ट, जानें अगले 5 दिन का मौसम\nTemplate: Salman Khan Laughing\nSource: https://www.aajtak.in/india/news/story/delhi-ncr-weather-fog-light-rain-forecast-imd-alert-mausam-ntc-vdot-rptc-2727662-2026-12-21",
+    "status": "pending",
+    "media_path": "generated/meme_20261221_15.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261221_15.jpg",
+    "telegram_message_id": 336
   }
 ]
