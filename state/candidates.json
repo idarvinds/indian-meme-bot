@@ -7191,5 +7191,77 @@
     "media_path": "generated/meme_20261221_12.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261221_12.jpg",
     "telegram_message_id": 327
+  },
+  {
+    "id": "meme_20261221_13",
+    "date": "2026-12-21",
+    "created_at": "2026-12-21T15:59:00+00:00",
+    "kind": "image",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "Engineering students pulling an all-nighter before exam",
+    "caption": "Engineering life mein confidence aur backup dono fake hote hain! Tag that one friend.\n\n#collegelife #engineering #exams #hostel",
+    "panel_text": [
+      "Syllabus dekh kar raat ko dost ka plan banna ki poori kitaab subah ek ghante mein ratt lenge"
+    ],
+    "hashtags": [
+      "#collegelife",
+      "#engineering",
+      "#exams",
+      "#hostel"
+    ],
+    "template": {
+      "id": "imt-35474",
+      "name": "Mast Plan Hai",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/mast-plan-hai.jpg",
+      "added": "2024-08-22",
+      "source": "indianmemetemplates.com, added 2024-08-22"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable evergreen student struggle during exam season\nEvergreen joke\nTemplate: Mast Plan Hai",
+    "status": "pending",
+    "media_path": "generated/meme_20261221_13.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261221_13.jpg",
+    "telegram_message_id": 332
+  },
+  {
+    "id": "meme_20261221_14",
+    "date": "2026-12-21",
+    "created_at": "2026-12-21T16:00:06+00:00",
+    "kind": "image",
+    "pillar": "food",
+    "urgent": false,
+    "timely": false,
+    "topic": "M mummy ko bol raha hai ki chai aur thoda meetha chahiye",
+    "caption": "Mummy ka ek thappad sabse bada reality check hai bhai log!\n\n#mummypapa #desifood #chailovers #relatable",
+    "panel_text": [
+      "Jab aap mummy se bolo ki shaam ki chai ke sath thoda kuch tasty bhi chahiye"
+    ],
+    "hashtags": [
+      "#mummypapa",
+      "#desifood",
+      "#chailovers",
+      "#relatable"
+    ],
+    "template": {
+      "id": "imt-29363",
+      "name": "Bhag ja yaha se yaha kuch nahi milega",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Bhag-ja-yaha-se-yaha-kuch-nahi-milega.jpg",
+      "added": "2023-03-25",
+      "source": "indianmemetemplates.com, added 2023-03-25"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the universal desi household habit of demanding extra snacks with evening chai from mothers.\nEvergreen joke\nTemplate: Bhag ja yaha se yaha kuch nahi milega",
+    "status": "pending",
+    "media_path": "generated/meme_20261221_14.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261221_14.jpg",
+    "telegram_message_id": 333
   }
 ]

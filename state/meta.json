@@ -1,16 +1,18 @@
 {
   "day": {
     "date": "2026-12-21",
-    "generated": 12,
-    "errors": 0,
+    "generated": 14,
+    "errors": 1,
     "breaking": 0,
     "slots_done": [
       "13:00",
-      "19:30"
+      "19:30",
+      "21:30"
     ],
     "batch_done": true,
     "notices": [
-      "queue_low"
+      "queue_low",
+      "empty_21:30"
     ]
   },
   "seen_updates": [
@@ -64,7 +66,8 @@
     711578832,
     711578833,
     711578834,
-    711578835
+    711578835,
+    711578836
   ],
   "breaking_checked_at": "2026-12-21T15:20:34+00:00",
   "breaking_terms": [
