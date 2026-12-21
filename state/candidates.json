@@ -6980,10 +6980,11 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relatable evergreen college struggle of filling answer booklets during final exams using pure emotional storytelling.\nEvergreen joke\nTemplate: Dance What",
-    "status": "pending",
+    "status": "approved",
     "media_path": "generated/meme_20261221_8.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261221_8.mp4",
-    "telegram_message_id": 320
+    "telegram_message_id": 320,
+    "approved_at": "2026-12-21T05:50:28+00:00"
   },
   {
     "id": "meme_20261221_9",
