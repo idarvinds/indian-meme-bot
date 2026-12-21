@@ -6681,5 +6681,236 @@
     "media_path": "generated/meme_20261220_16.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261220_16.mp4",
     "telegram_message_id": 308
+  },
+  {
+    "id": "meme_20261221_1",
+    "date": "2026-12-21",
+    "created_at": "2026-12-21T02:30:37+00:00",
+    "kind": "image",
+    "pillar": "tech_money",
+    "urgent": false,
+    "timely": true,
+    "topic": "Gold rate drop in market",
+    "caption": "Pata nahi kiske liye rate kam hota hai, hum toh bas dekhte reh jaate hain! 📉😂\n\n#goldrate #middleclass #desi #funny",
+    "panel_text": [
+      "Jab mummy ko batao ki gold ka price thoda sa kam ho gaya hai"
+    ],
+    "hashtags": [
+      "#goldrate",
+      "#middleclass",
+      "#desi",
+      "#funny"
+    ],
+    "template": {
+      "id": "imt-29403",
+      "name": "Ye toh jyada hi kaala ho gaya",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Ye-toh-jyada-hi-kaala-ho-gaya.webp",
+      "added": "2023-03-29",
+      "source": "indianmemetemplates.com, added 2023-03-29"
+    },
+    "source": {
+      "title": "ಕಳೆದ 10 ದಿನದಲ್ಲಿ ₹3700 ಇಳಿದ ಚಿನ್ನ; ಬೆಂಗಳೂರಲ್ಲಿ ಡಿ.20ರ ಭಾನುವಾರ ಗೋಲ್ಡ್‌ ರೇಟ್‌ ಎಷ್ಟಿದೆ ಚೆಕ್‌ ಮಾಡಿ",
+      "link": "https://kannada.economictimes.com/markets/gold-silver-rate/gold-prices-fall-up-to-rs-3700-in-10-days-check-latest-rates-in-bengaluru-on-dec-20-sunday/articleshow/136890658.cms",
+      "feed": "google_trends",
+      "trend": "ಚಿನ್ನ",
+      "traffic": 2000
+    },
+    "source_url": "https://kannada.economictimes.com/markets/gold-silver-rate/gold-prices-fall-up-to-rs-3700-in-10-days-check-latest-rates-in-bengaluru-on-dec-20-sunday/articleshow/136890658.cms",
+    "why_relevant": "Gold price drops have high local searches and directly connect to middle-class family discussions and mom reactions.\nGoogle trend: ಚಿನ್ನ (2,000+ searches)\nHeadline: ಕಳೆದ 10 ದಿನದಲ್ಲಿ ₹3700 ಇಳಿದ ಚಿನ್ನ; ಬೆಂಗಳೂರಲ್ಲಿ ಡಿ.20ರ ಭಾನುವಾರ ಗೋಲ್ಡ್‌ ರೇಟ್‌ ಎಷ್ಟಿದೆ ಚೆಕ್‌ ಮಾಡಿ\nTemplate: Ye toh jyada hi kaala ho gaya\nSource: https://kannada.economictimes.com/markets/gold-silver-rate/gold-prices-fall-up-to-rs-3700-in-10-days-check-latest-rates-in-bengaluru-on-dec-20-sunday/articleshow/136890658.cms",
+    "status": "pending",
+    "media_path": "generated/meme_20261221_1.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261221_1.jpg",
+    "telegram_message_id": 311
+  },
+  {
+    "id": "meme_20261221_2",
+    "date": "2026-12-21",
+    "created_at": "2026-12-21T02:30:41+00:00",
+    "kind": "image",
+    "pillar": "festivals_seasons",
+    "urgent": false,
+    "timely": false,
+    "topic": "Winter morning waking up for office or college",
+    "caption": "Roz subah yehi struggle hai. Tag that friend jo subah uth nahi pata!\n\n#winter #relatable #mumbai #morning",
+    "panel_text": [
+      "Winter ki subah razai se nikal kar office ke liye chalna"
+    ],
+    "hashtags": [
+      "#winter",
+      "#relatable",
+      "#mumbai",
+      "#morning"
+    ],
+    "template": {
+      "id": "imt-41881",
+      "name": "Wide Putin Walking",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/wide-putin-walking.webp",
+      "added": "2025-05-16",
+      "source": "indianmemetemplates.com, added 2025-05-16"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Winter morning struggles are a universal desi experience during the cold season.\nEvergreen joke\nTemplate: Wide Putin Walking",
+    "status": "pending",
+    "media_path": "generated/meme_20261221_2.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261221_2.jpg",
+    "telegram_message_id": 312
+  },
+  {
+    "id": "meme_20261221_3",
+    "date": "2026-12-21",
+    "created_at": "2026-12-21T02:30:45+00:00",
+    "kind": "image",
+    "pillar": "viral_trend",
+    "urgent": false,
+    "timely": true,
+    "topic": "School holiday announcement for kids",
+    "caption": "Bachpan ki khushi hi alag thi yaar! Tag your school gang right now.\n\n#schoollife #bachpan #holidays #nostalgia",
+    "panel_text": [
+      "Me finding out school is closed tomorrow because of sudden weather or festival"
+    ],
+    "hashtags": [
+      "#schoollife",
+      "#bachpan",
+      "#holidays",
+      "#nostalgia"
+    ],
+    "template": {
+      "id": "imt-42271",
+      "name": "Thik Kaha Hai",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Thik-kaha-hai.webp",
+      "added": "2025-05-24",
+      "source": "indianmemetemplates.com, added 2025-05-24"
+    },
+    "source": {
+      "title": "कल स्कूल में छुट्टी है! हरियाणा में कल रहेगा अवकाश; शिक्षा मंत्री महिपाल ढांडा ने किया एलान",
+      "link": "https://www.jagran.com/haryana/kurukshetra-haryana-schools-closed-dec-21-for-geeta-mahotsav-40475603.html",
+      "feed": "google_trends",
+      "trend": "छुट्टी",
+      "traffic": 100
+    },
+    "source_url": "https://www.jagran.com/haryana/kurukshetra-haryana-schools-closed-dec-21-for-geeta-mahotsav-40475603.html",
+    "why_relevant": "School holidays due to festivals and winter weather are heavily searched and universally celebrated by students across India.\nGoogle trend: छुट्टी (100+ searches)\nHeadline: कल स्कूल में छुट्टी है! हरियाणा में कल रहेगा अवकाश; शिक्षा मंत्री महिपाल ढांडा ने किया एलान\nTemplate: Thik Kaha Hai\nSource: https://www.jagran.com/haryana/kurukshetra-haryana-schools-closed-dec-21-for-geeta-mahotsav-40475603.html",
+    "status": "pending",
+    "media_path": "generated/meme_20261221_3.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261221_3.jpg",
+    "telegram_message_id": 313
+  },
+  {
+    "id": "meme_20261221_4",
+    "date": "2026-12-21",
+    "created_at": "2026-12-21T02:30:49+00:00",
+    "kind": "image",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "College viva external asking unexpected questions",
+    "caption": "Internal examiner ko dekh ke confidence aa hi jata hai bhai! Tag that friend who speaks fluent nonsense in viva.\n\n#collegelife #viva #engineering #students",
+    "panel_text": [
+      "When external asks a basic question and you answer like a genius"
+    ],
+    "hashtags": [
+      "#collegelife",
+      "#viva",
+      "#engineering",
+      "#students"
+    ],
+    "template": {
+      "id": "imt-29113",
+      "name": "Bade harami ho beta",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/bade-harami-ho-beta.jpg",
+      "added": "2023-03-07",
+      "source": "indianmemetemplates.com, added 2023-03-07"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable student experience during practical exams and vivas where externals ask out-of-syllabus questions.\nEvergreen joke\nTemplate: Bade harami ho beta",
+    "status": "pending",
+    "media_path": "generated/meme_20261221_4.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261221_4.jpg",
+    "telegram_message_id": 314
+  },
+  {
+    "id": "meme_20261221_5",
+    "date": "2026-12-21",
+    "created_at": "2026-12-21T02:31:12+00:00",
+    "kind": "reel",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": true,
+    "topic": "Ramayana Box Office Collection Day 46: Ranbir's Film Sees 46% Jump In Earnings Despite OTT Release",
+    "caption": "Theatre experience ka craze alag hi level hai bhai!\n\n#bollywood #movies #boxoffice #family",
+    "panel_text": [
+      "Jab OTT par movie aane ke baad bhi papa theatre mein ticket book karaye"
+    ],
+    "hashtags": [
+      "#bollywood",
+      "#movies",
+      "#boxoffice",
+      "#family"
+    ],
+    "template": {
+      "id": "giphy-s2qXK8wAvkHTO",
+      "name": "Happy Birthday Yes",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media4.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/s2qXK8wAvkHTO/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": {
+      "title": "Ramayana Box Office Collection Day 46: Ranbir's Film Sees 46% Jump In Earnings Despite OTT Release - NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNW8wNXR0SmNjR0FSNGR4dktfdkNhWTRCZDZDN294cGlqUUNQQ3BGZVl6ajdFcV9KQTVBNWJDSkl6SGVXSjdLS0FJc0RaM3hWWk5KbUpSRzhHXzVVeWRwTUFzWGM3YlRFdlZ2YlFobUhDazBLVXh5ZVF4SWVJWVJGdGtSUjM1QUtHcDliZFZyMkFhaVN1SFBpREtmeGtUZDVRQ2NwbFFNLUsxdWJWR3lVN0QtRnhQUS1SS0Q0Z3lETWlzY3ZUSUtabjc2ZTZILVBSdG1EVGFsRU9aWHRHVGc?oc=5",
+      "feed": "entertainment_news"
+    },
+    "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNW8wNXR0SmNjR0FSNGR4dktfdkNhWTRCZDZDN294cGlqUUNQQ3BGZVl6ajdFcV9KQTVBNWJDSkl6SGVXSjdLS0FJc0RaM3hWWk5KbUpSRzhHXzVVeWRwTUFzWGM3YlRFdlZ2YlFobUhDazBLVXh5ZVF4SWVJWVJGdGtSUjM1QUtHcDliZFZyMkFhaVN1SFBpREtmeGtUZDVRQ2NwbFFNLUsxdWJWR3lVN0QtRnhQUS1SS0Q0Z3lETWlzY3ZUSUtabjc2ZTZILVBSdG1EVGFsRU9aWHRHVGc?oc=5",
+    "why_relevant": "The viral box office jump of a massive Bollywood epic despite hitting OTT platforms connects deeply with cinema fans.\nHeadline: Ramayana Box Office Collection Day 46: Ranbir's Film Sees 46% Jump In Earnings Despite OTT Release - NDTV Profit\nTemplate: Happy Birthday Yes\nSource: https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNW8wNXR0SmNjR0FSNGR4dktfdkNhWTRCZDZDN294cGlqUUNQQ3BGZVl6ajdFcV9KQTVBNWJDSkl6SGVXSjdLS0FJc0RaM3hWWk5KbUpSRzhHXzVVeWRwTUFzWGM3YlRFdlZ2YlFobUhDazBLVXh5ZVF4SWVJWVJGdGtSUjM1QUtHcDliZFZyMkFhaVN1SFBpREtmeGtUZDVRQ2NwbFFNLUsxdWJWR3lVN0QtRnhQUS1SS0Q0Z3lETWlzY3ZUSUtabjc2ZTZILVBSdG1EVGFsRU9aWHRHVGc?oc=5",
+    "status": "pending",
+    "media_path": "generated/meme_20261221_5.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261221_5.mp4",
+    "telegram_message_id": 315
+  },
+  {
+    "id": "meme_20261221_6",
+    "date": "2026-12-21",
+    "created_at": "2026-12-21T02:31:17+00:00",
+    "kind": "image",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "Avoiding relatives during shaadi functions",
+    "caption": "Ninja technique to survive every desi family function without getting interrogated.\n\n#shaadiseason #relatives #desi #family",
+    "panel_text": [
+      "Me hiding behind the caterer uncle so didiji does not ask about my future plans"
+    ],
+    "hashtags": [
+      "#shaadiseason",
+      "#relatives",
+      "#desi",
+      "#family"
+    ],
+    "template": {
+      "id": "imt-47171",
+      "name": "Puneet Superstar watching phone",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Puneet-Superstar-watching-phone.webp",
+      "added": "2025-10-28",
+      "source": "indianmemetemplates.com, added 2025-10-28"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable desi family wedding dynamics where everyone tries to dodge awkward rishta questions from distant relatives.\nEvergreen joke\nTemplate: Puneet Superstar watching phone",
+    "status": "pending",
+    "media_path": "generated/meme_20261221_6.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261221_6.jpg",
+    "telegram_message_id": 316
   }
 ]
