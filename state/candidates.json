@@ -5962,6 +5962,15 @@
       "facebook": {
         "error": "Facebook photo failed (HTTP 403): {'message': '(#200) The permission(s) publish_actions are not available. It has been deprecated. If you want to provide a way for your app users to share content to Facebook, we encourage you to use our Sharing products instead.', 'type': 'OAuthException', 'code': 2"
       }
+    },
+    "insights_24h": {
+      "reach": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 2,
+      "score": 0.0
     }
   },
   {
@@ -6980,11 +6989,19 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relatable evergreen college struggle of filling answer booklets during final exams using pure emotional storytelling.\nEvergreen joke\nTemplate: Dance What",
-    "status": "approved",
+    "status": "posted",
     "media_path": "generated/meme_20261221_8.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261221_8.mp4",
     "telegram_message_id": 320,
-    "approved_at": "2026-12-21T05:50:28+00:00"
+    "approved_at": "2026-12-21T05:50:28+00:00",
+    "posted_at": "2026-12-21T07:31:22+00:00",
+    "ig_media_id": "18118032005176501",
+    "post_now": false,
+    "crossposts": {
+      "facebook": {
+        "error": "Facebook reel start failed (HTTP 403): {'message': '(#200) Subject does not have permission to post videos on this target', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'AyFIO3rbIRbqUknMSrxH2IC'}"
+      }
+    }
   },
   {
     "id": "meme_20261221_9",

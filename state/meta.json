@@ -4,7 +4,9 @@
     "generated": 9,
     "errors": 0,
     "breaking": 0,
-    "slots_done": [],
+    "slots_done": [
+      "13:00"
+    ],
     "batch_done": true,
     "notices": []
   },
@@ -67,15 +69,15 @@
     "पश्चिमी विक्षोभ"
   ],
   "learned_pillars": {
-    "college": 0.62,
-    "festivals_seasons": 0.6,
-    "food": 0.6,
-    "tech_money": 0.6,
-    "viral_trend": 0.87,
-    "bollywood_ott": 0.85,
-    "office": 0.6,
     "family": 1.8,
-    "regional": 0.8
+    "regional": 0.8,
+    "bollywood_ott": 0.86,
+    "food": 0.6,
+    "college": 0.63,
+    "festivals_seasons": 0.6,
+    "tech_money": 0.6,
+    "office": 0.6,
+    "viral_trend": 0.87
   },
   "learned_reel_factor": 0.6,
   "previous_day": {
