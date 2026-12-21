@@ -6833,10 +6833,11 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relatable student experience during practical exams and vivas where externals ask out-of-syllabus questions.\nEvergreen joke\nTemplate: Bade harami ho beta",
-    "status": "pending",
+    "status": "approved",
     "media_path": "generated/meme_20261221_4.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261221_4.jpg",
-    "telegram_message_id": 314
+    "telegram_message_id": 314,
+    "approved_at": "2026-12-21T05:49:09+00:00"
   },
   {
     "id": "meme_20261221_5",
@@ -6912,5 +6913,112 @@
     "media_path": "generated/meme_20261221_6.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261221_6.jpg",
     "telegram_message_id": 316
+  },
+  {
+    "id": "meme_20261221_7",
+    "date": "2026-12-21",
+    "created_at": "2026-12-21T05:49:17+00:00",
+    "kind": "image",
+    "pillar": "food",
+    "urgent": false,
+    "timely": false,
+    "topic": "Ordering food online vs cooking at home",
+    "caption": "Mummy ka khana is ultimate emotion bhai! Tag a friend who wastes money on food apps.\n\n#relatable #foodie #desi #mummykhana",
+    "panel_text": [
+      "When you order expensive food online but mummy serves dal roti"
+    ],
+    "hashtags": [
+      "#relatable",
+      "#foodie",
+      "#desi",
+      "#mummykhana"
+    ],
+    "template": {
+      "id": "imt-42620",
+      "name": "Kya Baat Hai Sir",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Kya-baat-hai-sir.webp",
+      "added": "2025-06-07",
+      "source": "indianmemetemplates.com, added 2025-06-07"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable universal desi experience regarding food delivery apps and home-cooked meals.\nEvergreen joke\nTemplate: Kya Baat Hai Sir",
+    "status": "pending",
+    "media_path": "generated/meme_20261221_7.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261221_7.jpg",
+    "telegram_message_id": 319
+  },
+  {
+    "id": "meme_20261221_8",
+    "date": "2026-12-21",
+    "created_at": "2026-12-21T05:49:24+00:00",
+    "kind": "reel",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "Engineering students writing random stuff in exam sheets to fill pages",
+    "caption": "External examiner ki aakhon me aansu toh aane chahiye bhai! 😭📚\n\n#engineering #collegelife #exams #hostel",
+    "panel_text": [
+      "Me writing essay on 'How poverty taught me physics' in the semester exam to fill four pages"
+    ],
+    "hashtags": [
+      "#engineering",
+      "#collegelife",
+      "#exams",
+      "#hostel"
+    ],
+    "template": {
+      "id": "giphy-xqBpxjk7CXLtm",
+      "name": "Dance What",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media0.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/xqBpxjk7CXLtm/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable evergreen college struggle of filling answer booklets during final exams using pure emotional storytelling.\nEvergreen joke\nTemplate: Dance What",
+    "status": "pending",
+    "media_path": "generated/meme_20261221_8.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261221_8.mp4",
+    "telegram_message_id": 320
+  },
+  {
+    "id": "meme_20261221_9",
+    "date": "2026-12-21",
+    "created_at": "2026-12-21T05:49:29+00:00",
+    "kind": "image",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "Desi parents comparing their child's marks with Sharma ji ka beta",
+    "caption": "Sharma ji ka beta living rent free in every desi household. Tag that friend whose parents do this daily!\n\n#relatable #desimemes #indianparents #memes",
+    "panel_text": [
+      "Me explaining my hard work to papa after getting average marks"
+    ],
+    "hashtags": [
+      "#relatable",
+      "#desimemes",
+      "#indianparents",
+      "#memes"
+    ],
+    "template": {
+      "id": "imt-42074",
+      "name": "I hate your taste in music",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/i-hate-your-taste-in-music.webp",
+      "added": "2025-05-19",
+      "source": "indianmemetemplates.com, added 2025-05-19"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Evergreen relatable family trope about parental comparison that every Indian student and adult finds funny.\nEvergreen joke\nTemplate: I hate your taste in music",
+    "status": "pending",
+    "media_path": "generated/meme_20261221_9.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261221_9.jpg",
+    "telegram_message_id": 321
   }
 ]
