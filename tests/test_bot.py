@@ -298,13 +298,20 @@ class EngineTests(unittest.TestCase):
         posted = []
         for i in range(8):
             pillar = 'cricket' if i % 2 else 'office'
-            score = 50 if pillar == 'cricket' else 10
-            posted.append(candidate('meme_x_' + str(i + 1), 'posted', pillar=pillar, posted_at=store.iso(), insights_72h={'score': score}))
+            likes = 10 if pillar == 'cricket' else 2
+            posted.append(candidate('meme_x_' + str(i + 1), 'posted', pillar=pillar, posted_at=store.iso(), insights_72h={'score': 1, 'reach': 100, 'likes': likes}))
         self.st.candidates = posted
         self.engine.learn()
         learned = self.st.meta['learned_pillars']
         self.assertGreater(learned['cricket'], 1.0)
         self.assertLess(learned['office'], 1.0)
+
+    def test_learning_ignores_posts_almost_nobody_saw(self):
+        posted = [candidate('meme_x_' + str(i + 1), 'posted', pillar='family' if i == 0 else 'office', posted_at=store.iso(),
+                            insights_72h={'score': 1000, 'reach': 1, 'likes': 1} if i == 0 else {'score': 1, 'reach': 120, 'likes': 2}) for i in range(6)]
+        self.st.candidates = posted
+        self.engine.learn()
+        self.assertNotIn('family', self.st.meta['learned_pillars'])
 
     def test_batch_mixes_pillars_and_kinds(self):
         self.st.candidates = []

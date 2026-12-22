@@ -36,6 +36,14 @@ class OAuthTests(unittest.TestCase):
 
 
 class FacebookTests(unittest.TestCase):
+    def setUp(self):
+        cp._PAGE_TOKENS.clear()
+        self.p = mock.patch.object(cp, 'page_token', side_effect=lambda page=None, token=None: token)
+        self.p.start()
+
+    def tearDown(self):
+        self.p.stop()
+
     def test_photo_posts_url_and_caption(self):
         with mock.patch.dict(os.environ, FB_ENV), mock.patch.object(cp.requests, 'post', return_value=Resp({'id': 'p1', 'post_id': '123_9'})) as post:
             self.assertEqual(cp.facebook_publish({'kind': 'image', 'caption': 'hi'}, 'https://x/i.jpg'), '123_9')
@@ -107,3 +115,23 @@ class IsolationTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class PageTokenTests(unittest.TestCase):
+    def setUp(self):
+        cp._PAGE_TOKENS.clear()
+
+    def test_user_token_is_exchanged_for_the_page_token(self):
+        def get(url, params=None, timeout=None):
+            if url.endswith('/me'):
+                return Resp({'id': '555'})
+            return Resp({'access_token': 'PAGETOKEN', 'id': '123'})
+        with mock.patch.object(cp.requests, 'get', side_effect=get) as call:
+            self.assertEqual(cp.page_token('123', 'usertoken'), 'PAGETOKEN')
+            self.assertEqual(cp.page_token('123', 'usertoken'), 'PAGETOKEN')
+        self.assertEqual(call.call_count, 2)  # cached
+        self.assertNotIn('PAGETOKEN', cp._redact('oops PAGETOKEN'))
+
+    def test_page_token_is_kept(self):
+        with mock.patch.object(cp.requests, 'get', return_value=Resp({'id': '123'})):
+            self.assertEqual(cp.page_token('123', 'pagetoken'), 'pagetoken')

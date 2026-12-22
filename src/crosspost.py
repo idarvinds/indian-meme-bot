@@ -40,10 +40,33 @@ def x_enabled():
     return env('X_PUBLISH_ENABLED').lower() == 'true' and all(env(k) for k in keys)
 
 
+_PAGE_TOKENS = {}
+
+
+def page_token(page=None, token=None):
+    """The Page's own access token. FACEBOOK_PAGE_ACCESS_TOKEN may hold the admin's (user) token instead,
+    which can't post to the Page ("publish_actions deprecated" / "no permission to post videos");
+    in that case exchange it for the Page token, which inherits its never-expiring lifetime."""
+    page, token = page or env('FACEBOOK_PAGE_ID'), token or env('FACEBOOK_PAGE_ACCESS_TOKEN')
+    key = (page, token)
+    if key not in _PAGE_TOKENS:
+        resolved = token
+        try:
+            me = requests.get(f'{FB_GRAPH}/me', params={'fields': 'id', 'access_token': token}, timeout=30).json()
+            if str(me.get('id', '')) and str(me.get('id')) != str(page):
+                data = requests.get(f'{FB_GRAPH}/{page}', params={'fields': 'access_token', 'access_token': token}, timeout=30).json()
+                resolved = data.get('access_token') or token
+        except (requests.RequestException, ValueError):
+            pass
+        _PAGE_TOKENS[key] = resolved
+    return _PAGE_TOKENS[key]
+
+
 def _redact(text):
-    for name in ('FACEBOOK_PAGE_ACCESS_TOKEN', 'X_API_SECRET', 'X_ACCESS_TOKEN', 'X_ACCESS_TOKEN_SECRET', 'X_API_KEY'):
-        if env(name):
-            text = text.replace(env(name), '[REDACTED]')
+    secrets_ = [env(n) for n in ('FACEBOOK_PAGE_ACCESS_TOKEN', 'X_API_SECRET', 'X_ACCESS_TOKEN', 'X_ACCESS_TOKEN_SECRET', 'X_API_KEY')]
+    secrets_ += list(_PAGE_TOKENS.values())
+    for secret in filter(None, secrets_):
+        text = text.replace(secret, '[REDACTED]')
     return text
 
 
@@ -61,7 +84,8 @@ def _check(response, what):
 # ---------------------------------------------------------------- Facebook
 
 def facebook_publish(candidate, media_url, sleep=time.sleep):
-    page, token = env('FACEBOOK_PAGE_ID'), env('FACEBOOK_PAGE_ACCESS_TOKEN')
+    page = env('FACEBOOK_PAGE_ID')
+    token = page_token(page, env('FACEBOOK_PAGE_ACCESS_TOKEN'))
     caption = candidate['caption']
     if candidate.get('kind') != 'reel':
         result = _check(requests.post(f'{FB_GRAPH}/{page}/photos', data={'url': media_url, 'message': caption, 'published': 'true', 'access_token': token}, timeout=60), 'Facebook photo')

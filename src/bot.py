@@ -28,6 +28,7 @@ from src.instagram_publisher import available as ig_available, engagement_score,
 from src.store import PILLARS, Store, hours_since, iso, now_ist, parse_iso, settings, today, utc_now
 
 EXPLORE_EVERY = 6
+MIN_LEARN_REACH = 20
 MAX_ERRORS_PER_DAY = 8
 SLOT_GRACE_HOURS = 3
 PRUNE_AFTER_DAYS = 14
@@ -471,23 +472,29 @@ class Engine:
             self.learn()
 
     def learn(self):
-        """Nudge pillar and reel/image weights toward what this audience shares and saves."""
+        """Nudge pillar weights toward what this audience shares and saves.
+
+        Scores are pooled (total weighted interactions / total reach) and posts that reached fewer
+        than MIN_LEARN_REACH accounts are ignored: one like on a post seen by one person is not a signal."""
         cutoff = utc_now() - timedelta(days=30)
         rows = []
         for c in self.st.candidates:
             stats = c.get('insights_72h') if 'score' in (c.get('insights_72h') or {}) else c.get('insights_24h')
-            if c.get('status') == 'posted' and stats and 'score' in stats and (parse_iso(c.get('posted_at')) or cutoff) >= cutoff:
-                rows.append((c.get('pillar'), c.get('kind'), stats['score']))
+            if c.get('status') == 'posted' and stats and 'score' in stats and (parse_iso(c.get('posted_at')) or cutoff) >= cutoff \
+                    and int(stats.get('reach', 0)) >= MIN_LEARN_REACH:
+                points = stats.get('shares', 0) * 4 + stats.get('saved', 0) * 3 + stats.get('comments', 0) * 2 + stats.get('likes', 0)
+                rows.append((c.get('pillar'), c.get('kind'), points, int(stats['reach'])))
         if len(rows) < 4:
+            self.st.meta['learned_pillars'] = {}
             return
-        overall = sum(r[2] for r in rows) / len(rows) or 1.0
+        overall = (sum(r[2] for r in rows) / sum(r[3] for r in rows)) or 1e-9
 
-        def factor(values):
-            ratio = (sum(values) / len(values)) / overall
-            return round(max(0.6, min(1.8, 1 + (ratio - 1) * min(1.0, len(values) / 5))), 2)
-        self.st.meta['learned_pillars'] = {p: factor([r[2] for r in rows if r[0] == p]) for p in {r[0] for r in rows}}
-        reel_scores = [r[2] for r in rows if r[1] == 'reel']
-        self.st.meta['learned_reel_factor'] = factor(reel_scores) if len(reel_scores) >= 2 else 1.0
+        def factor(group):
+            rate = sum(r[2] for r in group) / max(sum(r[3] for r in group), 1)
+            return round(max(0.6, min(1.8, 1 + (rate / overall - 1) * min(1.0, len(group) / 5))), 2)
+        self.st.meta['learned_pillars'] = {p: factor([r for r in rows if r[0] == p]) for p in {r[0] for r in rows}}
+        reels = [r for r in rows if r[1] == 'reel']
+        self.st.meta['learned_reel_factor'] = factor(reels) if len(reels) >= 2 else 1.0
 
     def check_breaking(self):
         day, now = self.st.day(), now_ist()
