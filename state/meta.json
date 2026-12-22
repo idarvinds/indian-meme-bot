@@ -6,13 +6,15 @@
     "breaking": 1,
     "slots_done": [
       "13:00",
-      "19:30"
+      "19:30",
+      "21:30"
     ],
     "batch_done": true,
     "notices": [
       "empty_13:00",
       "cap",
-      "queue_low"
+      "queue_low",
+      "empty_21:30"
     ]
   },
   "seen_updates": [
