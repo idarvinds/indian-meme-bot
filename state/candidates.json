@@ -7892,5 +7892,119 @@
     "media_path": "generated/meme_20261222_14.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_14.mp4",
     "telegram_message_id": 359
+  },
+  {
+    "id": "meme_20261222_15",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T09:38:34+00:00",
+    "kind": "image",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "Desi relatives comparing marks and career choices at family functions",
+    "caption": "Pata nahi kab ye log dusro ke bacho ki life me interest lena band karenge. Send this to that cousin who relates!\n\n#relatives #desimemes #familyfunctions #indianparents",
+    "panel_text": [
+      "Jab rishtedaar bole 'beta aage ka kya plan hai' shaadi me"
+    ],
+    "hashtags": [
+      "#relatives",
+      "#desimemes",
+      "#familyfunctions",
+      "#indianparents"
+    ],
+    "template": {
+      "id": "imt-41775",
+      "name": "Mathura Das isse pehle tujhe gaddar karar du",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Mathura-Das-isse-pehle-tujhe-gaddar-karar-du.webp",
+      "added": "2025-05-13",
+      "source": "indianmemetemplates.com, added 2025-05-13"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Evergreen family dynamic where distant relatives judge career choices and exam scores during weddings and get-togethers.\nEvergreen joke\nTemplate: Mathura Das isse pehle tujhe gaddar karar du",
+    "status": "pending",
+    "media_path": "generated/meme_20261222_15.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_15.jpg",
+    "telegram_message_id": 362
+  },
+  {
+    "id": "meme_20261222_16",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T09:38:37+00:00",
+    "kind": "image",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "Engineering students writing random filler content in final year exam sheets just to increase page count",
+    "caption": "Examiner ki bhi aankh bhar aayegi copy check karte waqt! Tag that dost who fills sheets with pure emotions.\n\n#engineering #collegelife #exams #relatable #studentlife",
+    "panel_text": [
+      "Me writing random emotional stories on my physics answer sheet just to fill pages"
+    ],
+    "hashtags": [
+      "#engineering",
+      "#collegelife",
+      "#exams",
+      "#relatable",
+      "#studentlife"
+    ],
+    "template": {
+      "id": "imt-30193",
+      "name": "Ye buddha mere beech mein bahut bolta hai",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/ye-buddha-mere-beech-mein-bahut-bolta-hai.jpg",
+      "added": "2023-06-09",
+      "source": "indianmemetemplates.com, added 2023-06-09"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Evergreen relatable student struggle during semester exams when nobody knows the actual syllabus.\nEvergreen joke\nTemplate: Ye buddha mere beech mein bahut bolta hai",
+    "status": "pending",
+    "media_path": "generated/meme_20261222_16.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_16.jpg",
+    "telegram_message_id": 363
+  },
+  {
+    "id": "meme_20261222_17",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T09:38:43+00:00",
+    "kind": "reel",
+    "pillar": "viral_trend",
+    "urgent": false,
+    "timely": true,
+    "topic": "Bengaluru metro pink line trials",
+    "caption": "Patience level: Waiting for metro tunnel trials to finish so we can finally escape Silk Board traffic.\n\n#nammametro #bengalurutraffic #relatable #dailystruggle",
+    "panel_text": [
+      "Me looking at metro underground trial updates hoping my office route gets traffic free soon"
+    ],
+    "hashtags": [
+      "#nammametro",
+      "#bengalurutraffic",
+      "#relatable",
+      "#dailystruggle"
+    ],
+    "template": {
+      "id": "giphy-v0YXAFR7tx8vW5f5BZ",
+      "name": "Alia Bhatt Talent",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media1.giphy.com/media/v1.Y2lkPTk4NTFiMGRkYWluY3NnMTgza3RhaWRsenhxZDgwOHp6aTBlejloemRnZW1wb25jZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/v0YXAFR7tx8vW5f5BZ/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": {
+      "title": "Bengaluru metro begins train trials on Pink Line’s southbound tunnel between Pottery Town and Dairy Circle",
+      "link": "https://www.thehindu.com/news/national/karnataka/bengaluru-metro-begins-train-trials-on-pink-lines-southbound-tunnel-between-pottery-town-and-dairy-circle/article71838052.ece",
+      "feed": "google_trends",
+      "trend": "pink line",
+      "traffic": 200
+    },
+    "source_url": "https://www.thehindu.com/news/national/karnataka/bengaluru-metro-begins-train-trials-on-pink-lines-southbound-tunnel-between-pottery-town-and-dairy-circle/article71838052.ece",
+    "why_relevant": "Bengaluru metro pink line underground trials are capturing local attention and everyday commuter curiosity.\nGoogle trend: pink line (200+ searches)\nHeadline: Bengaluru metro begins train trials on Pink Line’s southbound tunnel between Pottery Town and Dairy Circle\nTemplate: Alia Bhatt Talent\nSource: https://www.thehindu.com/news/national/karnataka/bengaluru-metro-begins-train-trials-on-pink-lines-southbound-tunnel-between-pottery-town-and-dairy-circle/article71838052.ece",
+    "status": "pending",
+    "media_path": "generated/meme_20261222_17.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_17.mp4",
+    "telegram_message_id": 364
   }
 ]
