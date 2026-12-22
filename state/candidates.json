@@ -8006,5 +8006,115 @@
     "media_path": "generated/meme_20261222_17.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_17.mp4",
     "telegram_message_id": 364
+  },
+  {
+    "id": "meme_20261222_18",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T10:04:02+00:00",
+    "kind": "image",
+    "pillar": "regional",
+    "urgent": false,
+    "timely": false,
+    "topic": "metro city rents",
+    "caption": "Bungalow nahi, dabba room ke liye poori salary deni padti hai bhai! Tag a friend living in Mumbai.\n\n#mumbairents #relatable #desimemes #flatmates",
+    "panel_text": [
+      "Jab landlord bole ki security deposit me kidney bhi chalegi"
+    ],
+    "hashtags": [
+      "#mumbairents",
+      "#relatable",
+      "#desimemes",
+      "#flatmates"
+    ],
+    "template": {
+      "id": "imt-44027",
+      "name": "Aapka per ghante ka rate kitna hai",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Aapka-per-ghante-ka-rate-kitna-hai.webp",
+      "added": "2025-08-31",
+      "source": "indianmemetemplates.com, added 2025-08-31"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the universal struggle of paying sky-high rent in metro cities like Mumbai and Bengaluru.\nEvergreen joke\nTemplate: Aapka per ghante ka rate kitna hai",
+    "status": "pending",
+    "angle": "metro city rents",
+    "media_path": "generated/meme_20261222_18.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_18.jpg",
+    "telegram_message_id": 367
+  },
+  {
+    "id": "meme_20261222_19",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T10:04:06+00:00",
+    "kind": "image",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "College canteen budget management and splitting bills",
+    "caption": "Bhai ek cup chai aur paanch straw lana bas. Tag your broke college gang!\n\n#collegelife #canteen #brokecollegestudents #memes",
+    "panel_text": [
+      "Jab doston ke saath college canteen mein bill dene ki baari aaye aur sabke paas sirf coin bache ho"
+    ],
+    "hashtags": [
+      "#collegelife",
+      "#canteen",
+      "#brokecollegestudents",
+      "#memes"
+    ],
+    "template": {
+      "id": "imt-35629",
+      "name": "Ek akela kitno pe bhari pad raha hai",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/ek-akela-sab-pe-bhari.webp",
+      "added": "2024-08-25",
+      "source": "indianmemetemplates.com, added 2024-08-25"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to everyday student struggles of surviving on pocket money and splitting a single plate of samosa and tea in the college canteen.\nEvergreen joke\nTemplate: Ek akela kitno pe bhari pad raha hai",
+    "status": "pending",
+    "angle": "canteen and budget life",
+    "media_path": "generated/meme_20261222_19.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_19.jpg",
+    "telegram_message_id": 368
+  },
+  {
+    "id": "meme_20261222_20",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T10:04:28+00:00",
+    "kind": "reel",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "Desi relatives inspecting food plates at a wedding reception",
+    "caption": "Shaadi me khana kam khane par bhi relatives ka judgment milna guaranteed hai!\n\n#shaadiseason #desiwedding #relatives #indianmemes",
+    "panel_text": [
+      "Sharma uncle judging your plate with three different kinds of paneer"
+    ],
+    "hashtags": [
+      "#shaadiseason",
+      "#desiwedding",
+      "#relatives",
+      "#indianmemes"
+    ],
+    "template": {
+      "id": "giphy-OYmgiUbEGankWOSTk3",
+      "name": "Blushing Love Is War",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media3.giphy.com/media/v1.Y2lkPTk4NTFiMGRkYWluY3NnMTgza3RhaWRsenhxZDgwOHp6aTBlejloemRnZW1wb25jZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/OYmgiUbEGankWOSTk3/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatives judging wedding catering portions and choices is an evergreen universal Indian family experience.\nEvergreen joke\nTemplate: Blushing Love Is War",
+    "status": "pending",
+    "angle": "relatives at weddings",
+    "media_path": "generated/meme_20261222_20.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_20.mp4",
+    "telegram_message_id": 369
   }
 ]
