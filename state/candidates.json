@@ -7323,5 +7323,237 @@
     "media_path": "generated/meme_20261221_15.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261221_15.jpg",
     "telegram_message_id": 336
+  },
+  {
+    "id": "meme_20261222_1",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T02:30:42+00:00",
+    "kind": "image",
+    "pillar": "tech_money",
+    "urgent": false,
+    "timely": true,
+    "topic": "HDFC Bank Q3 Financial Results",
+    "caption": "Long-term investors right now. Relatable for every desi investor!\n\n#stockmarket #hdfcbank #investing #desi",
+    "panel_text": [
+      "Jab portfolio check kiya aur HDFC Bank ka share firse red mein dikha"
+    ],
+    "hashtags": [
+      "#stockmarket",
+      "#hdfcbank",
+      "#investing",
+      "#desi"
+    ],
+    "template": {
+      "id": "imt-42363",
+      "name": "Akshay Kumar Funny Crying",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Akshay-Kumar-funny-crying.webp",
+      "added": "2025-05-26",
+      "source": "indianmemetemplates.com, added 2025-05-26"
+    },
+    "source": {
+      "title": "HDFC Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More",
+      "link": "https://www.ndtvprofit.com/markets/hdfc-bank-q3-results-date-dividend-news-earnings-call-share-price-history-and-more-12494455",
+      "feed": "google_trends",
+      "trend": "hdfc bank q3 financial results",
+      "traffic": 100
+    },
+    "source_url": "https://www.ndtvprofit.com/markets/hdfc-bank-q3-results-date-dividend-news-earnings-call-share-price-history-and-more-12494455",
+    "why_relevant": "HDFC Bank earnings and quarterly updates are huge financial news in India, impacting retail investors and stock market enthusiasts.\nGoogle trend: hdfc bank q3 financial results (100+ searches)\nHeadline: HDFC Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More\nTemplate: Akshay Kumar Funny Crying\nSource: https://www.ndtvprofit.com/markets/hdfc-bank-q3-results-date-dividend-news-earnings-call-share-price-history-and-more-12494455",
+    "status": "pending",
+    "media_path": "generated/meme_20261222_1.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_1.jpg",
+    "telegram_message_id": 338
+  },
+  {
+    "id": "meme_20261222_2",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T02:30:54+00:00",
+    "kind": "reel",
+    "pillar": "regional",
+    "urgent": false,
+    "timely": false,
+    "topic": "Trying to impress someone by speaking fluent Hindi in South India vs local struggles",
+    "caption": "When you try to act cool but end up communicating via pure emotions and hand signals. Tag a friend who does this!\n\n#relatable #southindia #memes #desihumor #funny",
+    "panel_text": [
+      "Me ordering filter coffee in Bangalore with my broken Hindi and hand gestures"
+    ],
+    "hashtags": [
+      "#relatable",
+      "#southindia",
+      "#memes",
+      "#desihumor",
+      "#funny"
+    ],
+    "template": {
+      "id": "giphy-Iojh85Qf7IrHYzbmYs",
+      "name": "Smiling Woman Eating",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media4.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/Iojh85Qf7IrHYzbmYs/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Captures the wholesome everyday struggle of North Indians trying to manage in southern states without knowing the local language.\nEvergreen joke\nTemplate: Smiling Woman Eating",
+    "status": "pending",
+    "media_path": "generated/meme_20261222_2.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_2.mp4",
+    "telegram_message_id": 339
+  },
+  {
+    "id": "meme_20261222_3",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T02:31:01+00:00",
+    "kind": "image",
+    "pillar": "viral_trend",
+    "urgent": false,
+    "timely": true,
+    "topic": "Meghalaya couple ditches wedding car for decorated JCB",
+    "caption": "Jab shaadi bhi karni ho aur construction site ka kaam bhi sambhalna ho. Tag your friends!\n\n#memes #shaadi #jcb #funny #trending",
+    "panel_text": [
+      "Jab dulha apni dreamy entry ke liye car ki jagah JCB le aaye"
+    ],
+    "hashtags": [
+      "#memes",
+      "#shaadi",
+      "#jcb",
+      "#funny",
+      "#trending"
+    ],
+    "template": {
+      "id": "imt-44020",
+      "name": "Lautenge wapas apne usi andaaz mein",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Lautenge-wapas-apne-usi-andaaz-mein.webp",
+      "added": "2025-08-31",
+      "source": "indianmemetemplates.com, added 2025-08-31"
+    },
+    "source": {
+      "title": "Meghalaya couple ditches wedding car for decorated JCB, video goes viral - The Tribune",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTEw0cmkzYTVqcWI5VFZDWkw3dEE0dEtXbTk1TzJVZUxmb2s4MUs5VUhxeDNWQmlnUTFGWVdNUFRsTG1fdHp6dDAtTm9RcjZzamc4ejFDalkxd3p3QjRLQXJDOTVsTUZVME5pTmRpcVRJbGxwWGlGWDZuU2JYSUs4LXhWbjlxbTMtOF9IaWJkZUZCZTlMelpCUEVXYjdqWjlqc1NmVlMzZVFxZDRmRWJtc0tsNTBuUdIBugFBVV95cUxPU0NrWDl2RTItTFMtUXBZc1IwLTdHd2hUX3VMNnladlJwZlpYNXktbnpheXQtWF9UUm9xUTVoQWU3OUpOLU5JX1BZb3ZWeGdhSEJrUVFLNDNUVHJHbXVQZXI1SVFCMno4ampyTFRDdC1GZmJ5ZURkbmdaby1XcklEbGhNcVBoVGMtemM2M1hSamNpRS1EWk5pRDVZUmtxbnRrRE54ZVJaX05JUUU4V296ZGhTWFBLZzN6X1E?oc=5",
+      "feed": "viral_news"
+    },
+    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTEw0cmkzYTVqcWI5VFZDWkw3dEE0dEtXbTk1TzJVZUxmb2s4MUs5VUhxeDNWQmlnUTFGWVdNUFRsTG1fdHp6dDAtTm9RcjZzamc4ejFDalkxd3p3QjRLQXJDOTVsTUZVME5pTmRpcVRJbGxwWGlGWDZuU2JYSUs4LXhWbjlxbTMtOF9IaWJkZUZCZTlMelpCUEVXYjdqWjlqc1NmVlMzZVFxZDRmRWJtc0tsNTBuUdIBugFBVV95cUxPU0NrWDl2RTItTFMtUXBZc1IwLTdHd2hUX3VMNnladlJwZlpYNXktbnpheXQtWF9UUm9xUTVoQWU3OUpOLU5JX1BZb3ZWeGdhSEJrUVFLNDNUVHJHbXVQZXI1SVFCMno4ampyTFRDdC1GZmJ5ZURkbmdaby1XcklEbGhNcVBoVGMtemM2M1hSamNpRS1EWk5pRDVZUmtxbnRrRE54ZVJaX05JUUU4V296ZGhTWFBLZzN6X1E?oc=5",
+    "why_relevant": "The viral news of a couple using a decorated JCB instead of a wedding car has taken over Indian internet feeds, sparking massive relatable meme potential.\nHeadline: Meghalaya couple ditches wedding car for decorated JCB, video goes viral - The Tribune\nTemplate: Lautenge wapas apne usi andaaz mein\nSource: https://news.google.com/rss/articles/CBMitgFBVV95cUxQTEw0cmkzYTVqcWI5VFZDWkw3dEE0dEtXbTk1TzJVZUxmb2s4MUs5VUhxeDNWQmlnUTFGWVdNUFRsTG1fdHp6dDAtTm9RcjZzamc4ejFDalkxd3p3QjRLQXJDOTVsTUZVME5pTmRpcVRJbGxwWGlGWDZuU2JYSUs4LXhWbjlxbTMtOF9IaWJkZUZCZTlMelpCUEVXYjdqWjlqc1NmVlMzZVFxZDRmRWJtc0tsNTBuUdIBugFBVV95cUxPU0NrWDl2RTItTFMtUXBZc1IwLTdHd2hUX3VMNnladlJwZlpYNXktbnpheXQtWF9UUm9xUTVoQWU3OUpOLU5JX1BZb3ZWeGdhSEJrUVFLNDNUVHJHbXVQZXI1SVFCMno4ampyTFRDdC1GZmJ5ZURkbmdaby1XcklEbGhNcVBoVGMtemM2M1hSamNpRS1EWk5pRDVZUmtxbnRrRE54ZVJaX05JUUU4V296ZGhTWFBLZzN6X1E?oc=5",
+    "status": "pending",
+    "media_path": "generated/meme_20261222_3.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_3.jpg",
+    "telegram_message_id": 340
+  },
+  {
+    "id": "meme_20261222_4",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T02:31:12+00:00",
+    "kind": "image",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "Desi family relative asking about marriage plans at every family gathering",
+    "caption": "Every single time function me jao aur door ke rishtedar yehi poochte hain!\n\n#desi #family #shaadi #relatives #meme",
+    "panel_text": [
+      "Attending a family shaadi to enjoy free ka khana",
+      "Relatives asking 'beta ab tumhari baari kab hai'"
+    ],
+    "hashtags": [
+      "#desi",
+      "#family",
+      "#shaadi",
+      "#relatives",
+      "#meme"
+    ],
+    "template": {
+      "id": "178591752",
+      "name": "Tuxedo Winnie The Pooh",
+      "group": "global",
+      "panels": 2,
+      "image_url": "https://i.imgflip.com/2ybua0.png",
+      "source": "Imgflip popularity feed"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable across all desi households during wedding season and family functions\nEvergreen joke\nTemplate: Tuxedo Winnie The Pooh",
+    "status": "pending",
+    "media_path": "generated/meme_20261222_4.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_4.jpg",
+    "telegram_message_id": 341
+  },
+  {
+    "id": "meme_20261222_5",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T02:31:34+00:00",
+    "kind": "image",
+    "pillar": "office",
+    "urgent": false,
+    "timely": false,
+    "topic": "Office appraisal and manager salary hike discussion",
+    "caption": "HR said company performance is great, but budget is on annual leave.\n\n#corporatelife #officememes #appraisal #relatable",
+    "panel_text": [
+      "Me asking my manager for a hike after working overtime all year"
+    ],
+    "hashtags": [
+      "#corporatelife",
+      "#officememes",
+      "#appraisal",
+      "#relatable"
+    ],
+    "template": {
+      "id": "imt-42033",
+      "name": "Tarikh Par Tarikh Milti Rahi Hai Lekin Insaaf Nahi Mila My Lord",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Tarikh-Par-Tarikh-Milti-Rahi-Hai-Lekin-Insaaf-Nahi-Mila-My-Lord.webp",
+      "added": "2025-05-18",
+      "source": "indianmemetemplates.com, added 2025-05-18"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the universal corporate experience of asking the manager for a decent salary hike during annual appraisals only to get excuses.\nEvergreen joke\nTemplate: Tarikh Par Tarikh Milti Rahi Hai Lekin Insaaf Nahi Mila My Lord",
+    "status": "pending",
+    "media_path": "generated/meme_20261222_5.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_5.jpg",
+    "telegram_message_id": 342
+  },
+  {
+    "id": "meme_20261222_6",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T02:31:58+00:00",
+    "kind": "image",
+    "pillar": "cricket",
+    "urgent": false,
+    "timely": true,
+    "topic": "India vs Sri Lanka T20 series",
+    "caption": "Heart rate goes brrr every single time! Tag a nervy cricket fan.\n\n#cricket #indvsl #memes #bleedblue",
+    "panel_text": [
+      "Jab aapko lage match aaram se jeet jayenge aur last over mein collapse ho jaye"
+    ],
+    "hashtags": [
+      "#cricket",
+      "#indvsl",
+      "#memes",
+      "#bleedblue"
+    ],
+    "template": {
+      "id": "imt-29004",
+      "name": "Puneet Superstar Chai Mein  Malai",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/puneet-superstar-malai-wali-chai.jpg",
+      "added": "2023-03-03",
+      "source": "indianmemetemplates.com, added 2023-03-03"
+    },
+    "source": {
+      "title": "India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeHB3RkpDM3U5S3JLc2w2NmxhX3ZYcmRGWW5vdzM5Yi1TS1VRdFVLSnAwdlZxYWR0UGs5TlJqa0xJMHRhaHlUcnUxbFVMM0EzMUJ0dzlSNElya21RZ2xsNEppWEdTdWdTampGVlhRblB1TVhCYWM1aUN6RFNiTDdtb2QwV1pzUXFOQ2dmdU16c0xiTXJRVVM1UTMwbkxucWN0eHZlbEV5a2VMUEU0TS02VVZR0gG3AUFVX3lxTE9mR1JBYWx1Qlo4ZGtlTjlsdzJWSTJacnpIM1U2VE5ZSDNsWU5IdTc2akN0QURPRTg5Z1R0OU1aY0VucHhHUV9adVNrZnRuQmRiVnZyTnp2Ui1NZ2RKN2xHM3QtVzM2c1Q5VXFKLU1XVUlBSjZuS2ZmemF1N0d6YzFUZmd2YWNVT1RxOWxCZmJIemNWcjEtM3hia2pDY0pRRGhsaTdFSVljRkIxSXdjcXF0NkE2VTgzQQ?oc=5",
+      "feed": "cricket_news"
+    },
+    "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeHB3RkpDM3U5S3JLc2w2NmxhX3ZYcmRGWW5vdzM5Yi1TS1VRdFVLSnAwdlZxYWR0UGs5TlJqa0xJMHRhaHlUcnUxbFVMM0EzMUJ0dzlSNElya21RZ2xsNEppWEdTdWdTampGVlhRblB1TVhCYWM1aUN6RFNiTDdtb2QwV1pzUXFOQ2dmdU16c0xiTXJRVVM1UTMwbkxucWN0eHZlbEV5a2VMUEU0TS02VVZR0gG3AUFVX3lxTE9mR1JBYWx1Qlo4ZGtlTjlsdzJWSTJacnpIM1U2VE5ZSDNsWU5IdTc2akN0QURPRTg5Z1R0OU1aY0VucHhHUV9adVNrZnRuQmRiVnZyTnp2Ui1NZ2RKN2xHM3QtVzM2c1Q5VXFKLU1XVUlBSjZuS2ZmemF1N0d6YzFUZmd2YWNVT1RxOWxCZmJIemNWcjEtM3hia2pDY0pRRGhsaTdFSVljRkIxSXdjcXF0NkE2VTgzQQ?oc=5",
+    "why_relevant": "High fan engagement around India vs Sri Lanka T20 series fixture on cricket schedules.\nHeadline: India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming - Al Jazeera\nTemplate: Puneet Superstar Chai Mein  Malai\nSource: https://news.google.com/rss/articles/CBMisgFBVV95cUxNeHB3RkpDM3U5S3JLc2w2NmxhX3ZYcmRGWW5vdzM5Yi1TS1VRdFVLSnAwdlZxYWR0UGs5TlJqa0xJMHRhaHlUcnUxbFVMM0EzMUJ0dzlSNElya21RZ2xsNEppWEdTdWdTampGVlhRblB1TVhCYWM1aUN6RFNiTDdtb2QwV1pzUXFOQ2dmdU16c0xiTXJRVVM1UTMwbkxucWN0eHZlbEV5a2VMUEU0TS02VVZR0gG3AUFVX3lxTE9mR1JBYWx1Qlo4ZGtlTjlsdzJWSTJacnpIM1U2VE5ZSDNsWU5IdTc2akN0QURPRTg5Z1R0OU1aY0VucHhHUV9adVNrZnRuQmRiVnZyTnp2Ui1NZ2RKN2xHM3QtVzM2c1Q5VXFKLU1XVUlBSjZuS2ZmemF1N0d6YzFUZmd2YWNVT1RxOWxCZmJIemNWcjEtM3hia2pDY0pRRGhsaTdFSVljRkIxSXdjcXF0NkE2VTgzQQ?oc=5",
+    "status": "pending",
+    "media_path": "generated/meme_20261222_6.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_6.jpg",
+    "telegram_message_id": 343
   }
 ]
