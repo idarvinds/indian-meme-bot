@@ -8228,5 +8228,43 @@
     "media_path": "generated/meme_20261222_23.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_23.jpg",
     "telegram_message_id": 374
+  },
+  {
+    "id": "meme_20261222_24",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T10:40:59+00:00",
+    "kind": "image",
+    "pillar": "festivals_seasons",
+    "urgent": false,
+    "timely": false,
+    "topic": "festival shopping budget negotiation with parents",
+    "caption": "Har saal ka drama hai bhai, budget approve karana UPSC clear karne se bhi zyada mushkil hai! Tag that friend who always begs for extra pocket money.\n\n#festival #shopping #relatable #desi #humor",
+    "panel_text": [
+      "Jab aap festival shopping ke liye budget maangne jaate ho"
+    ],
+    "hashtags": [
+      "#festival",
+      "#shopping",
+      "#relatable",
+      "#desi",
+      "#humor"
+    ],
+    "template": {
+      "id": "imt-42525",
+      "name": "Emotional support kangaroo",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Emotional-support-kangaroo.webp",
+      "added": "2025-06-02",
+      "source": "indianmemetemplates.com, added 2025-06-02"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Festival shopping season is a universal desi experience where bargaining with parents for clothes is peak relatable comedy.\nEvergreen joke\nTemplate: Emotional support kangaroo",
+    "status": "pending",
+    "angle": "festival shopping",
+    "media_path": "generated/meme_20261222_24.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_24.jpg",
+    "telegram_message_id": 377
   }
 ]
