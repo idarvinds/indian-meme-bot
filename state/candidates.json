@@ -7690,5 +7690,125 @@
     "media_path": "generated/meme_20261222_9.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_9.mp4",
     "telegram_message_id": 348
+  },
+  {
+    "id": "meme_20261222_10",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T09:32:46+00:00",
+    "kind": "image",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": true,
+    "topic": "Harry Potter HBO series",
+    "caption": "Bachpan se wizard banne ka sapna sapna hi reh gaya yaar! Tag your Potterhead friends.\n\n#harrypotter #ott #relatable #nostalgia",
+    "panel_text": [
+      "Jab friends bole ki naye show me hum Potter banenge",
+      "Humari age dekh ke lagta hai hum Snape banenge"
+    ],
+    "hashtags": [
+      "#harrypotter",
+      "#ott",
+      "#relatable",
+      "#nostalgia"
+    ],
+    "template": {
+      "id": "249257686",
+      "name": "Bugs bunny communist",
+      "group": "global",
+      "panels": 2,
+      "image_url": "https://i.imgflip.com/44eggm.png",
+      "source": "Imgflip popularity feed"
+    },
+    "source": {
+      "title": "Who wants to dress like Harry Potter?",
+      "link": "https://www.ft.com/content/4e27ded9-79e1-42c2-b5fb-d3f68f6ab5be",
+      "feed": "google_trends",
+      "trend": "harry potter hbo series",
+      "traffic": 200
+    },
+    "source_url": "https://www.ft.com/content/4e27ded9-79e1-42c2-b5fb-d3f68f6ab5be",
+    "why_relevant": "The Harry Potter HBO series news is trending among fans who grew up watching the movies.\nGoogle trend: harry potter hbo series (200+ searches)\nHeadline: Who wants to dress like Harry Potter?\nTemplate: Bugs bunny communist\nSource: https://www.ft.com/content/4e27ded9-79e1-42c2-b5fb-d3f68f6ab5be",
+    "status": "pending",
+    "media_path": "generated/meme_20261222_10.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_10.jpg",
+    "telegram_message_id": 352
+  },
+  {
+    "id": "meme_20261222_11",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T09:33:51+00:00",
+    "kind": "image",
+    "pillar": "regional",
+    "urgent": false,
+    "timely": false,
+    "topic": "Trying to speak broken local language in South India and shopkeeper replying in fluent Hindi",
+    "caption": "Every single time in Chennai or Bengaluru, classic wholesome plot twist! Tag a friend who struggles with local languages.\n\n#relatable #chennaimemes #desi #funnymemes #southindia",
+    "panel_text": [
+      "Me trying to use the two Tamil words I memorised in Chennai",
+      "Anna replying in crystal clear Hindi better than my resume"
+    ],
+    "hashtags": [
+      "#relatable",
+      "#chennaimemes",
+      "#desi",
+      "#funnymemes",
+      "#southindia"
+    ],
+    "template": {
+      "id": "284929871",
+      "name": "They don't know",
+      "group": "global",
+      "panels": 2,
+      "image_url": "https://i.imgflip.com/4pn1an.png",
+      "source": "Imgflip popularity feed"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Captures the wholesome and affectionate North-South language exchange experience shared by travellers and newcomers across Indian cities.\nEvergreen joke\nTemplate: They don't know",
+    "status": "pending",
+    "media_path": "generated/meme_20261222_11.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_11.jpg",
+    "telegram_message_id": 353
+  },
+  {
+    "id": "meme_20261222_12",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T09:33:57+00:00",
+    "kind": "reel",
+    "pillar": "cricket",
+    "urgent": false,
+    "timely": true,
+    "topic": "Melbourne Renegades vs Sydney Sixers match scorecard",
+    "caption": "Jab match dekhne ke chakkar mein neend ka satyanash ho jaye\n\n#cricket #bbl #memes #desi",
+    "panel_text": [
+      "Checking live cricket scorecard at late night be like"
+    ],
+    "hashtags": [
+      "#cricket",
+      "#bbl",
+      "#memes",
+      "#desi"
+    ],
+    "template": {
+      "id": "giphy-lKus3q9xoizGnaKUkv",
+      "name": "Tired Good Morning",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media4.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/lKus3q9xoizGnaKUkv/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": {
+      "title": "REN:0/0 (0.0) | Live Cricket Score | SIX vs REN | bbl 2026/27 | Cricket Scoreboard",
+      "link": "https://sports.ndtv.com/cricket/six-vs-ren-scorecard-live-cricket-score-big-bash-league-2026-27-match-9-symr12222026272338",
+      "feed": "google_trends",
+      "trend": "melbourne renegades vs sydney sixers match scorecard",
+      "traffic": 1000
+    },
+    "source_url": "https://sports.ndtv.com/cricket/six-vs-ren-scorecard-live-cricket-score-big-bash-league-2026-27-match-9-symr12222026272338",
+    "why_relevant": "Big Bash League live cricket matches are trending with fans staying up late to check scoreboards.\nGoogle trend: melbourne renegades vs sydney sixers match scorecard (1,000+ searches)\nHeadline: REN:0/0 (0.0) | Live Cricket Score | SIX vs REN | bbl 2026/27 | Cricket Scoreboard\nTemplate: Tired Good Morning\nSource: https://sports.ndtv.com/cricket/six-vs-ren-scorecard-live-cricket-score-big-bash-league-2026-27-match-9-symr12222026272338",
+    "status": "pending",
+    "media_path": "generated/meme_20261222_12.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_12.mp4",
+    "telegram_message_id": 354
   }
 ]
