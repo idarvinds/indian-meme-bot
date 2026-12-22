@@ -677,6 +677,10 @@ def poll(offset, timeout):
 
 
 def run(task='run', update_json='', listen=0):
+    if task == 'audit':
+        from src import audit
+        audit.run()
+        return
     if not moderator_id().isdigit():
         raise RuntimeError('Add TELEGRAM_MODERATOR_USER_ID (your numeric personal Telegram user ID) to the repository secrets.')
     engine = Engine()

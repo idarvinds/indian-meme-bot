@@ -177,6 +177,14 @@ export default {
       const updates = (await Promise.all(keys.map((k) => env.INBOX.get(k, 'json')))).filter(Boolean);
       return Response.json({ keys, updates });
     }
+    if (url.pathname === '/audit' && request.method === 'POST') {
+      // Private profile analytics from the audit task (the GitHub repo is public); kept 7 days.
+      if (!(await inboxAuthorized(request, cfg))) return new Response('forbidden', { status: 403 });
+      const body = await request.text();
+      if (body.length > 2_000_000) return new Response('too large', { status: 413 });
+      await env.INBOX.put('audit', body, { expirationTtl: 7 * 86400 });
+      return Response.json({ stored: body.length });
+    }
     if (url.pathname === '/ack' && request.method === 'POST') {
       if (!(await inboxAuthorized(request, cfg))) return new Response('forbidden', { status: 403 });
       const { keys = [] } = await request.json();

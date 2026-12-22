@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: 'run (default) or batch (force the daily batch)'
+        description: 'run (default), batch (force the daily batch) or audit (profile analytics, stored privately)'
         required: false
         default: 'run'
       update:
