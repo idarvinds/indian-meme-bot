@@ -7810,5 +7810,87 @@
     "media_path": "generated/meme_20261222_12.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_12.mp4",
     "telegram_message_id": 354
+  },
+  {
+    "id": "meme_20261222_13",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T09:35:10+00:00",
+    "kind": "image",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": true,
+    "topic": "King advance booking and early morning shows",
+    "caption": "Jab dedication actor se zyada fan level ka ho! Tag your movie partner fast.\n\n#bollywood #shahrukhkhan #movietime #relatable",
+    "panel_text": [
+      "Jab aap subah paanch baje ka first show dekhne ke liye ticket book kar lete ho"
+    ],
+    "hashtags": [
+      "#bollywood",
+      "#shahrukhkhan",
+      "#movietime",
+      "#relatable"
+    ],
+    "template": {
+      "id": "imt-35842",
+      "name": "Level Sabke Niklenge",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/level-sabke-niklenge.webp",
+      "added": "2024-09-03",
+      "source": "indianmemetemplates.com, added 2024-09-03"
+    },
+    "source": {
+      "title": "'King' box office advance booking: Shah Rukh Khan's film gets first-ever 5:30 AM show at Gaiety Galaxy; d - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQbVd0czhrR1h4N25BNTBhU0hnakdjbElXd0p3TjV5UFpfZ2t0RTg5TmdHMm1MaUdkbVF3VEk5MU5ic3Fac2ZMR1hzQndPVEdpbnY4ZDFQS0VfRG44QkZGRGE5akl0czF0OERNbE14cmVpcURvX2tFbG9VZkhleEJKTjRselJ1amtqemEyZXdaVjg2RjBMaFpxeEtYTHpsZVN0SlJOb1hQd1huMk9PX3RoaHA4TTcyX0ZqVHZkZE1WUHI4VllxWDBTbm5sQVIwRFJuUmtfUXJzTFhnMG9KejlZYjFkNHIyYzl4QWRIUVc4TGptS21uUkJDaGg1M0J1TnVzMkdZWWhBSFVCUi1aYXhUMTZRZUt0S0tNN1E0cGVsZWxzRXRMam16dlR2ek5ka2hULXVPdFpYUmY3dGhXVVFkSTlzVUl0Z9IBywJBVV95cUxNU1p3ZjZXd1NPZUV3WjFkdHQ0Sk1Xa3Q4UlZnOTV1UFdDN1dWUGlJcHpjbUU0bEtNWDhJLTFtbFI4V1o4RE1ySWhxV281aFBpZjhvTkZPSTljVF83SFRob25DZC1kVHVWU0ZlUXVNZFZrcWt3VWhvU1ZTT2dWSEROUGtPSmxRNm9MM2J0UENmY2xLdGlFYUJKTmVFZ3dTaHRtdU0tb01ybzJtekF3ZVl6bnhOUFMwNWpQQ0xOOGFidTl3dElUaUdxNzVtUGtnRUp5VUxLZkpucEdWc0FIYTJIbUJuTHE1OGh6cGsyUW13ME5SSWdEaWZzTWd4RVNLQTVTbmhZOXlsLTQyLUFCci1JblZZNHNDWWxWWmRRcld1bmRiYW9oVE5iUXZYUWtVeGdaUVBmV052YlNTUDVMbUduSVVxaWkzYVRYaW9J?oc=5",
+      "feed": "entertainment_news"
+    },
+    "source_url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQbVd0czhrR1h4N25BNTBhU0hnakdjbElXd0p3TjV5UFpfZ2t0RTg5TmdHMm1MaUdkbVF3VEk5MU5ic3Fac2ZMR1hzQndPVEdpbnY4ZDFQS0VfRG44QkZGRGE5akl0czF0OERNbE14cmVpcURvX2tFbG9VZkhleEJKTjRselJ1amtqemEyZXdaVjg2RjBMaFpxeEtYTHpsZVN0SlJOb1hQd1huMk9PX3RoaHA4TTcyX0ZqVHZkZE1WUHI4VllxWDBTbm5sQVIwRFJuUmtfUXJzTFhnMG9KejlZYjFkNHIyYzl4QWRIUVc4TGptS21uUkJDaGg1M0J1TnVzMkdZWWhBSFVCUi1aYXhUMTZRZUt0S0tNN1E0cGVsZWxzRXRMam16dlR2ek5ka2hULXVPdFpYUmY3dGhXVVFkSTlzVUl0Z9IBywJBVV95cUxNU1p3ZjZXd1NPZUV3WjFkdHQ0Sk1Xa3Q4UlZnOTV1UFdDN1dWUGlJcHpjbUU0bEtNWDhJLTFtbFI4V1o4RE1ySWhxV281aFBpZjhvTkZPSTljVF83SFRob25DZC1kVHVWU0ZlUXVNZFZrcWt3VWhvU1ZTT2dWSEROUGtPSmxRNm9MM2J0UENmY2xLdGlFYUJKTmVFZ3dTaHRtdU0tb01ybzJtekF3ZVl6bnhOUFMwNWpQQ0xOOGFidTl3dElUaUdxNzVtUGtnRUp5VUxLZkpucEdWc0FIYTJIbUJuTHE1OGh6cGsyUW13ME5SSWdEaWZzTWd4RVNLQTVTbmhZOXlsLTQyLUFCci1JblZZNHNDWWxWWmRRcld1bmRiYW9oVE5iUXZYUWtVeGdaUVBmV052YlNTUDVMbUduSVVxaWkzYVRYaW9J?oc=5",
+    "why_relevant": "Shah Rukh Khan's upcoming movie King advance booking and early morning shows are currently trending heavily in entertainment news.\nHeadline: 'King' box office advance booking: Shah Rukh Khan's film gets first-ever 5:30 AM show at Gaiety Galaxy; d - The Times of India\nTemplate: Level Sabke Niklenge\nSource: https://news.google.com/rss/articles/CBMixgJBVV95cUxQbVd0czhrR1h4N25BNTBhU0hnakdjbElXd0p3TjV5UFpfZ2t0RTg5TmdHMm1MaUdkbVF3VEk5MU5ic3Fac2ZMR1hzQndPVEdpbnY4ZDFQS0VfRG44QkZGRGE5akl0czF0OERNbE14cmVpcURvX2tFbG9VZkhleEJKTjRselJ1amtqemEyZXdaVjg2RjBMaFpxeEtYTHpsZVN0SlJOb1hQd1huMk9PX3RoaHA4TTcyX0ZqVHZkZE1WUHI4VllxWDBTbm5sQVIwRFJuUmtfUXJzTFhnMG9KejlZYjFkNHIyYzl4QWRIUVc4TGptS21uUkJDaGg1M0J1TnVzMkdZWWhBSFVCUi1aYXhUMTZRZUt0S0tNN1E0cGVsZWxzRXRMam16dlR2ek5ka2hULXVPdFpYUmY3dGhXVVFkSTlzVUl0Z9IBywJBVV95cUxNU1p3ZjZXd1NPZUV3WjFkdHQ0Sk1Xa3Q4UlZnOTV1UFdDN1dWUGlJcHpjbUU0bEtNWDhJLTFtbFI4V1o4RE1ySWhxV281aFBpZjhvTkZPSTljVF83SFRob25DZC1kVHVWU0ZlUXVNZFZrcWt3VWhvU1ZTT2dWSEROUGtPSmxRNm9MM2J0UENmY2xLdGlFYUJKTmVFZ3dTaHRtdU0tb01ybzJtekF3ZVl6bnhOUFMwNWpQQ0xOOGFidTl3dElUaUdxNzVtUGtnRUp5VUxLZkpucEdWc0FIYTJIbUJuTHE1OGh6cGsyUW13ME5SSWdEaWZzTWd4RVNLQTVTbmhZOXlsLTQyLUFCci1JblZZNHNDWWxWWmRRcld1bmRiYW9oVE5iUXZYUWtVeGdaUVBmV052YlNTUDVMbUduSVVxaWkzYVRYaW9J?oc=5",
+    "status": "pending",
+    "media_path": "generated/meme_20261222_13.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_13.jpg",
+    "telegram_message_id": 358
+  },
+  {
+    "id": "meme_20261222_14",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T09:35:15+00:00",
+    "kind": "reel",
+    "pillar": "cricket",
+    "urgent": false,
+    "timely": true,
+    "topic": "Live Cricket Score | SIX vs REN | bbl",
+    "caption": "Jab neend nahi aaye aur score dekhna zaroori ho. Tag that friend who stays up all night for live matches!\n\n#cricket #nightowl #memes #relatable #desimemes",
+    "panel_text": [
+      "Me checking the midnight cricket score pretending I have urgent work"
+    ],
+    "hashtags": [
+      "#cricket",
+      "#nightowl",
+      "#memes",
+      "#relatable",
+      "#desimemes"
+    ],
+    "template": {
+      "id": "giphy-paXjnIZYvglz2",
+      "name": "Heart Love",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/paXjnIZYvglz2/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": {
+      "title": "REN:0/0 (0.0) | Live Cricket Score | SIX vs REN | bbl 2026/27 | Cricket Scoreboard",
+      "link": "https://sports.ndtv.com/cricket/six-vs-ren-scorecard-live-cricket-score-big-bash-league-2026-27-match-9-symr12222026272338",
+      "feed": "google_trends",
+      "trend": "melbourne renegades vs sydney sixers match scorecard",
+      "traffic": 1000
+    },
+    "source_url": "https://sports.ndtv.com/cricket/six-vs-ren-scorecard-live-cricket-score-big-bash-league-2026-27-match-9-symr12222026272338",
+    "why_relevant": "The BBL cricket match between Melbourne Renegades and Sydney Sixers is currently trending with high search volume among cricket fans.\nGoogle trend: melbourne renegades vs sydney sixers match scorecard (1,000+ searches)\nHeadline: REN:0/0 (0.0) | Live Cricket Score | SIX vs REN | bbl 2026/27 | Cricket Scoreboard\nTemplate: Heart Love\nSource: https://sports.ndtv.com/cricket/six-vs-ren-scorecard-live-cricket-score-big-bash-league-2026-27-match-9-symr12222026272338",
+    "status": "pending",
+    "media_path": "generated/meme_20261222_14.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_14.mp4",
+    "telegram_message_id": 359
   }
 ]
