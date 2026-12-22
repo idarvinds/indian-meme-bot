@@ -7555,5 +7555,113 @@
     "media_path": "generated/meme_20261222_6.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_6.jpg",
     "telegram_message_id": 343
+  },
+  {
+    "id": "meme_20261222_7",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T03:34:17+00:00",
+    "kind": "image",
+    "pillar": "food",
+    "urgent": false,
+    "timely": false,
+    "topic": "Ordering extra gravy from local dhaba and getting only water with onions",
+    "caption": "Every single time man, dil se bura lagta hai yaar. Tag that friend who always fights for extra gravy!\n\n#foodie #desi #relatable #humour #zomato",
+    "panel_text": [
+      "When you specifically request extra gravy for your paneer",
+      "Dhaba wale sending yellow water with three floating onions"
+    ],
+    "hashtags": [
+      "#foodie",
+      "#desi",
+      "#relatable",
+      "#humour",
+      "#zomato"
+    ],
+    "template": {
+      "id": "in-khopdi-tod",
+      "name": "Khopdi tod saale ka",
+      "group": "desi",
+      "panels": 2,
+      "image_url": "https://i.imgflip.com/3wky25.jpg",
+      "source": "Imgflip user template; review rights before publishing"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable universal desi food struggle when ordering online or at dhabas\nEvergreen joke\nTemplate: Khopdi tod saale ka",
+    "status": "pending",
+    "media_path": "generated/meme_20261222_7.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_7.jpg",
+    "telegram_message_id": 346
+  },
+  {
+    "id": "meme_20261222_8",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T03:34:37+00:00",
+    "kind": "image",
+    "pillar": "festivals_seasons",
+    "urgent": false,
+    "timely": false,
+    "topic": "Winter morning waking up for office or college",
+    "caption": "True story of every winter morning in India. Relatable lag raha hai toh group me bhejo!\n\n#winter #morning #relatable #memes",
+    "panel_text": [
+      "Jab subah subah kambal chodne ka man nahi karta aur mummy aake bolti hai uth ja"
+    ],
+    "hashtags": [
+      "#winter",
+      "#morning",
+      "#relatable",
+      "#memes"
+    ],
+    "template": {
+      "id": "imt-37700",
+      "name": "Juice Pila Do",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/juice-pila-do.webp",
+      "added": "2024-11-24",
+      "source": "indianmemetemplates.com, added 2024-11-24"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Winter season morning struggle is an evergreen desi problem for students and office-goers alike.\nEvergreen joke\nTemplate: Juice Pila Do",
+    "status": "pending",
+    "media_path": "generated/meme_20261222_8.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_8.jpg",
+    "telegram_message_id": 347
+  },
+  {
+    "id": "meme_20261222_9",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T03:34:42+00:00",
+    "kind": "reel",
+    "pillar": "office",
+    "urgent": false,
+    "timely": false,
+    "topic": "Monday morning office status and pretending to work",
+    "caption": "Monday ko ye acting karne ka alag hi stress hai bhai! Tag your corporate buddy.\n\n#corporate #officelife #mondayblues #relatable",
+    "panel_text": [
+      "Me acting super busy on Excel when boss walks past my desk"
+    ],
+    "hashtags": [
+      "#corporate",
+      "#officelife",
+      "#mondayblues",
+      "#relatable"
+    ],
+    "template": {
+      "id": "giphy-EzbFsqWk4ertpGmnnl",
+      "name": "Save Me Singing",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media3.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/EzbFsqWk4ertpGmnnl/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Evergreen relatable struggle of every corporate employee surviving Monday blues and endless status calls.\nEvergreen joke\nTemplate: Save Me Singing",
+    "status": "pending",
+    "media_path": "generated/meme_20261222_9.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_9.mp4",
+    "telegram_message_id": 348
   }
 ]
