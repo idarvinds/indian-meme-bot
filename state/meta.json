@@ -3,7 +3,7 @@
     "date": "2026-12-22",
     "generated": 24,
     "errors": 1,
-    "breaking": 0,
+    "breaking": 1,
     "slots_done": [
       "13:00"
     ],
@@ -75,12 +75,13 @@
     711578843,
     711578844
   ],
-  "breaking_checked_at": "2026-12-22T11:00:39+00:00",
+  "breaking_checked_at": "2026-12-22T12:00:51+00:00",
   "breaking_terms": [
     "south africa vs bangladesh",
     "india women's national cricket team vs south africa women's national cricket team",
     "पश्चिमी विक्षोभ",
-    "कल का मौसम"
+    "कल का मौसम",
+    "शीत लहर"
   ],
   "learned_pillars": {
     "tech_money": 0.6,
