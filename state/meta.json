@@ -75,15 +75,15 @@
     "कल का मौसम"
   ],
   "learned_pillars": {
-    "office": 0.6,
-    "viral_trend": 0.8,
     "tech_money": 0.6,
-    "family": 1.8,
-    "food": 0.6,
-    "bollywood_ott": 0.88,
-    "festivals_seasons": 0.6,
+    "college": 0.75,
     "regional": 0.8,
-    "college": 0.64
+    "food": 0.6,
+    "festivals_seasons": 0.6,
+    "family": 1.8,
+    "viral_trend": 0.8,
+    "bollywood_ott": 0.87,
+    "office": 0.6
   },
   "learned_reel_factor": 0.6,
   "previous_day": {
