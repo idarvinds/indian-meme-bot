@@ -20,18 +20,19 @@ from datetime import timedelta
 import requests
 
 from src import generate_meme as generator
-from src import gifs, library, reels
+from src import gifs, library, reels, topics
 from src.crosspost import crosspost
 from src import telegram as tg
 from src.config import PUBLIC_BASE_URL, ROOT, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
 from src.instagram_publisher import available as ig_available, engagement_score, insights as ig_insights, publish as ig_publish
 from src.store import PILLARS, Store, hours_since, iso, now_ist, parse_iso, settings, today, utc_now
 
+EXPLORE_EVERY = 6
 MAX_ERRORS_PER_DAY = 8
 SLOT_GRACE_HOURS = 3
 PRUNE_AFTER_DAYS = 14
 HELP = ('Commands:\n/more [n] - make n more memes now (default 3)\n/queue - approved memes waiting to post\n/status - today, queue, what works best\n'
-        '/batch - run the daily batch again\n/refresh - update templates and GIFs to the latest trending now\n/retry <id> - re-queue a meme whose publishing failed\n/pause - stop generating and posting\n/resume - start again')
+        '/batch - run the daily batch again\n/refresh - update templates and GIFs to the latest trending now\n/topics - topics covered this week\n/ban, /boost, /unban <topic> - steer topics\n/retry <id> - re-queue a meme whose publishing failed\n/pause - stop generating and posting\n/resume - start again')
 
 
 REDEPLOY_ON_ATTEMPTS = (1, 3, 6, 10, 15)
@@ -189,6 +190,10 @@ class Engine:
         elif command == '/refresh':
             say('Refreshing templates and GIFs to what is trending now…')
             self.monthly_refresh(force=True)
+        elif command == '/topics':
+            say(self.topics_report())
+        elif command in ('/ban', '/boost', '/unban') and len(words) > 1:
+            say(self.change_topic_pref(command, ' '.join(words[1:])))
         elif command == '/retry' and len(words) > 1:
             c = self.st.get(words[1])
             if c and c.get('status') == 'publish_failed':
@@ -213,7 +218,7 @@ class Engine:
         elif kind == 'post_now':
             self.publish(c)
 
-    def generate(self, pillar, kind='image', exclude=(), templates=None, sources=None, avoid_captions=(), urgent=False):
+    def generate(self, pillar, kind='image', exclude=(), templates=None, sources=None, avoid_captions=(), urgent=False, angle=None):
         day = self.st.day()
         if day['generated'] >= int(self.cfg['max_candidates_per_day']):
             if 'cap' not in day['notices']:
@@ -225,10 +230,13 @@ class Engine:
         desc, feeds, evergreen = PILLARS.get(pillar, PILLARS['viral_trend'])
         try:
             recent = self.st.recent_context()
+            if angle is None and sources is None and not urgent:
+                prefs = self.topic_prefs()
+                angle = topics.choose_angle(pillar, recent['angles'], library.load().get('angles', []), prefs['banned_angles'], self.rng, today=today())
             if kind == 'reel' and templates is None:
                 templates = gifs.search(pillar, avoid=recent['template_ids'], rng=self.rng, library_gifs=library.load().get('gifs', [])) or None
             idea = generator.ask_gemini(self.signals(), self.st.rejected_today(), recent, pillar=(pillar, desc, feeds, evergreen), kind=kind,
-                                        exclude=exclude, templates=templates, sources=sources, avoid_captions=[a for a in avoid_captions if a])
+                                        exclude=exclude, templates=templates, sources=sources, avoid_captions=[a for a in avoid_captions if a], angle=angle)
             candidate_id = self.st.next_id()
             path = ROOT / 'generated' / (candidate_id + ('.mp4' if kind == 'reel' else '.jpg'))
             width = height = None
@@ -241,7 +249,7 @@ class Engine:
                 'id': candidate_id, 'date': today(), 'created_at': iso(), 'kind': kind, 'pillar': pillar, 'urgent': urgent,
                 'timely': idea.get('timely', True), 'topic': idea['topic'], 'caption': caption, 'panel_text': idea['panel_text'],
                 'hashtags': idea.get('hashtags', []), 'template': slim_template(idea['template']), 'source': idea.get('source'),
-                'source_url': idea.get('source_url', ''), 'why_relevant': idea.get('why_relevant', ''), 'status': 'pending',
+                'source_url': idea.get('source_url', ''), 'why_relevant': idea.get('why_relevant', ''), 'status': 'pending', 'angle': angle,
                 'media_path': path.relative_to(ROOT).as_posix(), 'public_url': PUBLIC_BASE_URL + '/generated/' + path.name,
             }
             candidate['telegram_message_id'] = tg.send_candidate(candidate, path, width, height)
@@ -257,11 +265,37 @@ class Engine:
         print('Candidate sent:', candidate_id, kind, pillar, '|', candidate['template'].get('name'))
         return candidate
 
-    def choose_pillars(self, n):
-        learned = self.st.meta.get('learned_pillars', {})
+    def topic_prefs(self):
+        prefs = self.st.meta.setdefault('topic_prefs', {})
+        prefs.setdefault('banned', [])
+        prefs.setdefault('boosted', [])
+        prefs.setdefault('banned_angles', [])
+        return prefs
+
+    def pillar_weights(self):
+        """Settings x learned performance x your /boost, kept within 0.5x-2x so no topic takes over or dies out."""
+        learned, prefs = self.st.meta.get('learned_pillars', {}), self.topic_prefs()
         recent = [c.get('pillar') for c in self.st.candidates if (hours_since(c.get('created_at')) or 1e9) < 72]
-        weights = {p: self.cfg['pillars'].get(p, 1.0) * learned.get(p, 1.0) / (1 + recent.count(p)) for p in PILLARS}
+        weights = {}
+        for p in PILLARS:
+            if p in prefs['banned']:
+                continue
+            factor = learned.get(p, 1.0) * (1.5 if p in prefs['boosted'] else 1.0)
+            weights[p] = self.cfg['pillars'].get(p, 1.0) * min(2.0, max(0.5, factor)) / (1 + recent.count(p))
+        return weights or {p: 1.0 for p in PILLARS}
+
+    def least_used_pillar(self, weights):
+        last = {p: '' for p in weights}
+        for c in self.st.candidates:
+            if c.get('pillar') in last:
+                last[c['pillar']] = max(last[c['pillar']], c.get('created_at', ''))
+        return min(last, key=lambda p: (last[p], self.rng.random()))
+
+    def choose_pillars(self, n):
+        weights = self.pillar_weights()
         chosen = []
+        if n >= EXPLORE_EVERY:  # about 1 meme in 6 goes to the topic used least recently
+            chosen.append(self.least_used_pillar(weights))
         while len(chosen) < n:
             pool = {p: w for p, w in weights.items() if p not in chosen} or weights
             keyed = sorted(pool, key=lambda p: self.rng.random() ** (1.0 / max(pool[p], 0.01)), reverse=True)
@@ -338,16 +372,28 @@ class Engine:
         return True
 
     def pick_next(self):
+        """Next approved meme: urgent first; otherwise a topic not posted today and different from the
+        last post, preferring the topic posted longest ago, then alternating reels and images."""
         queue = self.st.queue()
         if not queue:
             return None
-        posted = [c for c in self.st.candidates if c.get('status') == 'posted']
-        last_kind = max(posted, key=lambda c: c.get('posted_at', ''))['kind'] if posted else None
-        if not queue[0].get('urgent'):
-            for c in queue[:3]:  # alternate reels and images when possible
-                if c.get('kind') != last_kind:
-                    return c
-        return queue[0]
+        if queue[0].get('urgent'):
+            return queue[0]
+        posted = sorted((c for c in self.st.candidates if c.get('status') == 'posted'), key=lambda c: c.get('posted_at', ''))
+        last = posted[-1] if posted else {}
+        posted_today = {c.get('pillar') for c in posted if (c.get('posted_at') or '')[:10] == today()}
+        last_posted = {}
+        for c in posted:
+            last_posted[c.get('pillar')] = c.get('posted_at', '')
+
+        def rank(item):
+            index, c = item
+            return (c.get('pillar') in posted_today,
+                    c.get('pillar') == last.get('pillar'),
+                    last_posted.get(c.get('pillar'), ''),
+                    c.get('kind') == last.get('kind'),
+                    index)
+        return min(enumerate(queue), key=rank)[1]
 
     def publish_due_slot(self):
         if not publishing_enabled():
@@ -488,12 +534,72 @@ class Engine:
         self.prune_media()
         self.st.save()
 
+    def write_monthly_angles(self, now, trend_terms):
+        """About 15 fresh joke angles for the coming month from the Indian calendar and current trends."""
+        target = (now.replace(day=1) + timedelta(days=32)).replace(day=1) if now.day > 20 else now
+        month = target.strftime('%Y-%m')
+        hooks = topics.CALENDAR.get(target.month, [])
+        try:
+            payload = generator.ask_json(topics.monthly_prompt(target.strftime('%B %Y'), hooks, trend_terms))
+            angles = topics.clean_monthly(payload, month)
+        except Exception as error:
+            print('Monthly angles from Gemini failed:', type(error).__name__, str(error)[:200])
+            angles = []
+        return angles or topics.calendar_fallback(target.month, month)
+
+    def change_topic_pref(self, command, name):
+        prefs, key = self.topic_prefs(), name.strip().lower().replace(' ', '_').replace('&', '').replace('/', '_')
+        pillar = next((p for p in PILLARS if p == key or p.startswith(key)), None)
+        known_angles = {a.lower(): a for p in PILLARS for a, _ in topics.angles_for(p, library.load().get('angles', []))}
+        angle = known_angles.get(name.strip().lower())
+        if not pillar and not angle:
+            return 'Unknown topic. Topics: ' + ', '.join(PILLARS) + '. You can also /ban an exact angle shown in /topics.'
+        label = pillar or angle
+        if command == '/unban':
+            for field in ('banned', 'boosted', 'banned_angles'):
+                if label in prefs[field]:
+                    prefs[field].remove(label)
+            return '↩️ ' + label + ' is back to normal.'
+        if command == '/ban':
+            field = 'banned' if pillar else 'banned_angles'
+            if label not in prefs[field]:
+                prefs[field].append(label)
+            if pillar and pillar in prefs['boosted']:
+                prefs['boosted'].remove(pillar)
+            return '🚫 No more memes on ' + label + ' until you send /unban ' + label + '.'
+        if not pillar:
+            return 'Only whole topics can be boosted: ' + ', '.join(PILLARS)
+        if pillar not in prefs['boosted']:
+            prefs['boosted'].append(pillar)
+        if pillar in prefs['banned']:
+            prefs['banned'].remove(pillar)
+        return '🚀 ' + pillar + ' will come up more often (/unban ' + pillar + ' to reset).'
+
+    def topics_report(self):
+        week = (now_ist() - timedelta(days=7)).strftime('%Y-%m-%d')
+        posted = [c for c in self.st.candidates if c.get('status') == 'posted' and (c.get('posted_at') or '') >= week]
+        made = [c for c in self.st.candidates if c.get('date', '') >= week]
+        count = lambda items: ', '.join(p + ' ' + str(n) for p, n in sorted(((p, sum(1 for c in items if c.get('pillar') == p)) for p in PILLARS), key=lambda x: -x[1]) if n) or 'none'
+        recent = self.st.recent_context()
+        monthly = library.load().get('angles', [])
+        prefs = self.topic_prefs()
+        lines = ['🗂 Topics, last 7 days', 'Posted: ' + count(posted), 'Made: ' + count(made),
+                 'Angles on cooldown (' + str(topics.ANGLE_COOLDOWN_DAYS) + ' days): ' + str(len(recent['angles']))]
+        if monthly:
+            lines.append('This month\'s fresh angles: ' + '; '.join(m['angle'] + ' (' + m['pillar'] + ')' for m in monthly))
+        if prefs['banned'] or prefs['banned_angles']:
+            lines.append('Banned: ' + ', '.join(prefs['banned'] + prefs['banned_angles']))
+        if prefs['boosted']:
+            lines.append('Boosted: ' + ', '.join(prefs['boosted']))
+        lines.append('Change with /ban <topic or angle>, /boost <topic>, /unban <topic>.')
+        return '\n'.join(lines)
+
     def monthly_refresh(self, force=False):
         """Last day of the month: swap in this month's trending templates and GIFs."""
         if not force and not library.due(now_ist(), library.load(), gifs.enabled()):
             return None
         terms = [t['term'] for t in self.signals().get('google_trends', [])[:6]]
-        result = library.refresh(now_ist(), terms)
+        result = library.refresh(now_ist(), terms, angle_writer=self.write_monthly_angles)
         tg.notify(library.summary(result))
         return result
 

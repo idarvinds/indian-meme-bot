@@ -46,7 +46,7 @@ def build(templates, gifs, previous, now):
     return {'refreshed': month, 'refreshed_at': now.isoformat(timespec='minutes'), 'templates': templates, 'gifs': gifs}
 
 
-def refresh(now, trend_terms=()):
+def refresh(now, trend_terms=(), angle_writer=None):
     from src import gifs as gif_source
     from src import visual_memes
     previous = load()
@@ -55,6 +55,7 @@ def refresh(now, trend_terms=()):
         templates = [dict(t) for t in previous.get('templates', [])]
     library = build([dict(t) for t in templates], gif_source.collect_trending(trend_terms), previous, now)
     library['gif_key'] = gif_source.enabled()
+    library['angles'] = (angle_writer(now, trend_terms) if angle_writer else []) or previous.get('angles', [])
     save_json(LIBRARY_FILE, library)
     visual_memes.reset_cache()
     return library
@@ -70,4 +71,8 @@ def summary(library):
         lines.append('New templates: ' + ', '.join(t['name'] for t in new_t[:8]))
     if not gifs:
         lines.append('No GIFs yet: add a free GIPHY_API_KEY secret to get GIF memes.')
+    angles = library.get('angles', [])
+    if angles:
+        lines.append('Fresh topic angles for ' + angles[0].get('month', 'this month') + ': ' + '; '.join(a['angle'] for a in angles)
+                     + '\nDon\'t want one? Send /ban followed by the angle.')
     return '\n'.join(lines)

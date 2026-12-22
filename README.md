@@ -113,3 +113,19 @@ python -m unittest discover -s tests
 - Instagram's API doesn't animate GIF files, so all GIF memes are rendered as MP4 Reels (1080×1920).
 - Templates and clips are film/TV/viral stills and clips collected by third parties. Neither source grants reuse rights, and Instagram can flag copyrighted clips and audio. Review what you approve.
 - Political, religious and vulgar templates are filtered out (`BLOCKED_TEMPLATE_WORDS` in `src/visual_memes.py`), and Gemini is told to avoid those topics.
+
+
+## Topic variety
+
+Every meme belongs to one of 10 topics and is written around a specific **angle** (about 70 evergreen
+angles such as "notice period and job switching" or "rishta aunties", see `src/topics.py`).
+
+- An angle used once is not used again for 21 days.
+- Each month-end refresh adds ~15 fresh angles for the coming month from the Indian calendar and that
+  month's trends (Gemini; falls back to the calendar list). They are listed in the refresh message.
+- A meme whose subject nearly repeats one from the last 14 days goes back to Gemini for a different one.
+- Each morning batch gives one slot to the topic used least recently; performance learning is kept
+  between 0.5x and 2x so no topic takes over or disappears.
+- Posting picks, from the approved queue, a topic not posted yet that day and different from the
+  last post, preferring the topic posted longest ago (breaking-news memes still go first).
+- Telegram: `/topics` shows the week's mix; `/ban <topic or angle>`, `/boost <topic>`, `/unban <topic>`.

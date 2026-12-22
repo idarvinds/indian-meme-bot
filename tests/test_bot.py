@@ -7,6 +7,7 @@ from pathlib import Path
 from unittest import mock
 
 from src import bot, store
+from src.store import PILLARS
 from src import telegram as tg
 
 CFG = dict(store.DEFAULT_SETTINGS, pillars={p: 1.0 for p in store.PILLARS}, post_slots_ist=['13:00', '19:30', '21:30'])
@@ -195,6 +196,75 @@ class EngineTests(unittest.TestCase):
             self.st.meta['previous_day']['slots_done'].remove('21:30')
             self.engine.publish_due_slot()
         pub.assert_not_called()  # 21:30 + 3h has passed
+
+    def test_posting_queue_mixes_topics(self):
+        now = store.iso()
+        self.st.candidates = [
+            candidate('meme_x_1', 'posted', pillar='cricket', posted_at=now),
+            candidate('meme_x_2', 'posted', pillar='family', posted_at=store.iso(store.utc_now() - timedelta(days=3))),
+            candidate('meme_x_3', 'approved', pillar='cricket', approved_at='1'),
+            candidate('meme_x_4', 'approved', pillar='family', approved_at='2'),
+            candidate('meme_x_5', 'approved', pillar='food', approved_at='3'),
+        ]
+        self.assertEqual(self.engine.pick_next()['id'], 'meme_x_5')  # never posted food beats family (3 days ago) and cricket (just posted)
+        self.st.get('meme_x_5')['status'] = 'rejected'
+        self.assertEqual(self.engine.pick_next()['id'], 'meme_x_4')
+        self.st.get('meme_x_4')['status'] = 'rejected'
+        self.assertEqual(self.engine.pick_next()['id'], 'meme_x_3')  # only cricket left: still posts
+        self.st.get('meme_x_3')['urgent'] = True
+        self.assertEqual(self.engine.pick_next()['id'], 'meme_x_3')
+
+    def test_batch_reserves_a_slot_for_the_least_used_topic_and_respects_bans(self):
+        self.st.candidates = [candidate('meme_x_' + str(i), pillar=p) for i, p in enumerate(PILLARS) if p != 'regional']
+        self.engine.topic_prefs()['banned'].append('cricket')
+        for _ in range(20):
+            chosen = self.engine.choose_pillars(6)
+            self.assertEqual(chosen[0], 'regional')
+            self.assertNotIn('cricket', chosen)
+            self.assertEqual(len(set(chosen)), 6)
+
+    def test_learned_weights_are_kept_between_half_and_double(self):
+        self.st.meta['learned_pillars'] = {'family': 5.0, 'food': 0.1}
+        self.engine.topic_prefs()['boosted'].append('family')
+        w = self.engine.pillar_weights()
+        self.assertAlmostEqual(w['family'], CFG['pillars']['family'] * 2.0)
+        self.assertAlmostEqual(w['food'], CFG['pillars']['food'] * 0.5)
+
+    def test_topic_commands(self):
+        said = []
+        with mock.patch.object(bot.tg, 'notify', side_effect=lambda text, chat=None: said.append(text)):
+            self.engine.handle_message({'from': {'id': 42}, 'chat': {'id': 42}, 'text': '/ban food'})
+            self.engine.handle_message({'from': {'id': 42}, 'chat': {'id': 42}, 'text': '/boost office'})
+            self.engine.handle_message({'from': {'id': 42}, 'chat': {'id': 42}, 'text': '/ban wedding buffets'})
+            self.engine.handle_message({'from': {'id': 42}, 'chat': {'id': 42}, 'text': '/topics'})
+            self.engine.handle_message({'from': {'id': 42}, 'chat': {'id': 42}, 'text': '/unban food'})
+            self.engine.handle_message({'from': {'id': 42}, 'chat': {'id': 42}, 'text': '/ban politics'})
+        prefs = self.engine.topic_prefs()
+        self.assertEqual(prefs['banned'], [])
+        self.assertEqual(prefs['boosted'], ['office'])
+        self.assertEqual(prefs['banned_angles'], ['wedding buffets'])
+        self.assertIn('Topics, last 7 days', said[3])
+        self.assertIn('Unknown topic', said[-1])
+
+    def test_monthly_angles_fall_back_to_the_calendar(self):
+        now = store.now_ist().replace(month=12, day=31)
+        with mock.patch.object(bot.generator, 'ask_json', side_effect=RuntimeError('quota')):
+            angles = self.engine.write_monthly_angles(now, ['x'])
+        self.assertTrue(angles)
+        self.assertTrue(all(a['month'] == str(now.year + 1) + '-01' for a in angles))
+        with mock.patch.object(bot.generator, 'ask_json', return_value={'angles': [{'pillar': 'office', 'angle': 'Budget day at work'}]}):
+            self.assertEqual(self.engine.write_monthly_angles(now.replace(day=5), [])[0]['month'], now.strftime('%Y-%m'))
+
+    def test_generate_writes_around_a_fresh_angle_and_records_it(self):
+        idea = {'topic': 'Notice period', 'caption': 'cap', 'panel_text': ['a'], 'hashtags': [], 'template': {'id': 't', 'name': 'T', 'panels': 1}, 'timely': False}
+        self.st.candidates = [candidate('meme_x_1', pillar='office', angle=bot.topics.ANGLES['office'][0])]
+        with mock.patch.object(bot.generator, 'ask_gemini', return_value=idea) as ask, mock.patch.object(bot.generator, 'render_meme'), \
+                mock.patch.object(bot.tg, 'send_candidate', return_value=500), mock.patch.object(bot.library, 'load', return_value={}), \
+                mock.patch.object(self.engine, 'signals', return_value={}):
+            c = self.engine.generate('office')
+        angle = ask.call_args.kwargs['angle']
+        self.assertIn(angle, bot.topics.ANGLES['office'][1:])
+        self.assertEqual(c['angle'], angle)
 
     def test_stale_memes_expire(self):
         self.st.candidates = [candidate('meme_x_1', hours_old=40), candidate('meme_x_2', 'approved', hours_old=50), candidate('meme_x_3', 'approved', hours_old=50, timely=False)]

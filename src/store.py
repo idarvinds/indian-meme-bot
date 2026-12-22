@@ -143,8 +143,17 @@ class Store:
             if template_id and c.get('date', '') >= template_cutoff:
                 last_used.pop(template_id, None)
                 last_used[template_id] = c['date']
+        from src.topics import ANGLE_COOLDOWN_DAYS, SIMILAR_DAYS, subject
+        angle_cutoff = (now_ist() - timedelta(days=ANGLE_COOLDOWN_DAYS)).strftime('%Y-%m-%d')
+        similar_cutoff = (now_ist() - timedelta(days=SIMILAR_DAYS)).strftime('%Y-%m-%d')
+        angles = {}
+        for c in recent:
+            if c.get('angle') and c.get('date', '') >= angle_cutoff:
+                angles[c['angle']] = max(angles.get(c['angle'], ''), c['date'])
         return {
             'template_ids': list(last_used),
+            'angles': angles,
+            'recent_subjects': [subject(c) for c in recent if c.get('date', '') >= similar_cutoff and c.get('topic')][-60:],
             'topics': [c['topic'] for c in reversed(recent) if c.get('date', '') >= cutoff and c.get('topic')][:15],
         }
 

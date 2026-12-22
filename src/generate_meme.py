@@ -83,5 +83,18 @@ def ask_gemini(signals, rejected, recent=None, **options):
     return concept(signals, rejected, request, recent=recent, **options)
 
 
+def ask_json(prompt):
+    """One JSON answer from the configured free Gemini model (used for monthly topic planning)."""
+    if not GEMINI_API_KEY:
+        raise RuntimeError('Missing GEMINI_API_KEY secret')
+    model = os.getenv('GEMINI_MODEL', '').strip().removeprefix('models/')
+    payload = api_request('POST', 'models/' + model + ':generateContent', json={
+        'contents': [{'parts': [{'text': prompt}]}],
+        'generationConfig': {'temperature': 0.9, 'responseMimeType': 'application/json'},
+    })
+    parts = (payload.get('candidates') or [{}])[0].get('content', {}).get('parts', [])
+    return json.loads(''.join(p.get('text', '') for p in parts if not p.get('thought')))
+
+
 def render_meme(idea, output_path, watermark_text=''):
     render(idea, output_path, watermark_text)
