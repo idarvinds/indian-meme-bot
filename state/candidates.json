@@ -8038,11 +8038,12 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relates to the universal struggle of paying sky-high rent in metro cities like Mumbai and Bengaluru.\nEvergreen joke\nTemplate: Aapka per ghante ka rate kitna hai",
-    "status": "pending",
+    "status": "approved",
     "angle": "metro city rents",
     "media_path": "generated/meme_20261222_18.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_18.jpg",
-    "telegram_message_id": 367
+    "telegram_message_id": 367,
+    "approved_at": "2026-12-22T10:31:07+00:00"
   },
   {
     "id": "meme_20261222_19",
