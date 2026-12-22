@@ -302,18 +302,26 @@ class Engine:
             chosen.append(keyed[0])
         return chosen
 
+    def gif_count(self, n):
+        """How many of the next n memes are GIF memes, so that over the last week GIFs make up gif_share
+        (60%) of everything made, even across small /more batches."""
+        share = min(1.0, max(0.0, float(self.cfg.get('gif_share', 0.6))))
+        week = (now_ist() - timedelta(days=7)).strftime('%Y-%m-%d')
+        recent = [c for c in self.st.candidates if c.get('date', '') >= week and not c.get('urgent')]
+        gifs_made = sum(1 for c in recent if c.get('kind') == 'reel')
+        return min(n, max(0, round((len(recent) + n) * share) - gifs_made))
+
     def batch(self, n=None, announce=True):
         queue = len(self.st.queue())
         if n is None:
             n = int(self.cfg['batch_size'])
             if queue >= int(self.cfg['posts_per_day']) * int(self.cfg['queue_target_days']):
                 n = max(2, n // 2)  # queue is healthy; save Gemini quota
-        reel_share = int(self.cfg['reels_per_batch']) / max(int(self.cfg['batch_size']), 1) * self.st.meta.get('learned_reel_factor', 1.0)
-        reels_n = min(n, round(n * reel_share))
+        reels_n = self.gif_count(n)
         kinds = ['reel'] * reels_n + ['image'] * (n - reels_n)
         self.rng.shuffle(kinds)
         if announce:
-            tg.notify('🌅 Today\'s batch: ' + str(n) + ' memes (' + str(reels_n) + ' reels) coming up. Queue has ' + str(queue) + ' approved.')
+            tg.notify('🌅 Today\'s batch: ' + str(n) + ' memes (' + str(reels_n) + ' GIF memes, ' + str(n - reels_n) + ' picture memes) coming up. Queue has ' + str(queue) + ' approved.')
         made = sum(1 for pillar, kind in zip(self.choose_pillars(n), kinds) if self.generate(pillar, kind))
         print('Batch made', made, 'of', n)
         return made

@@ -266,6 +266,18 @@ class EngineTests(unittest.TestCase):
         self.assertIn(angle, bot.topics.ANGLES['office'][1:])
         self.assertEqual(c['angle'], angle)
 
+    def test_gif_to_picture_ratio_is_sixty_forty(self):
+        self.st.candidates = []
+        self.assertEqual(self.engine.gif_count(6), 4)  # 3.6 rounds to 4 GIFs, 2 pictures
+        made = []
+        for n in (6, 3, 2, 1, 6, 3):
+            gifs_n = self.engine.gif_count(n)
+            for i in range(n):
+                self.st.candidates.append(candidate('meme_y_' + str(len(self.st.candidates)), kind='reel' if i < gifs_n else 'image'))
+            made.append(gifs_n)
+        share = sum(1 for c in self.st.candidates if c['kind'] == 'reel') / len(self.st.candidates)
+        self.assertAlmostEqual(share, 0.6, delta=0.05)
+
     def test_stale_memes_expire(self):
         self.st.candidates = [candidate('meme_x_1', hours_old=40), candidate('meme_x_2', 'approved', hours_old=50), candidate('meme_x_3', 'approved', hours_old=50, timely=False)]
         self.engine.expire()

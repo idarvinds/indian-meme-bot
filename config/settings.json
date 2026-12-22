@@ -1,10 +1,13 @@
 {
   "watermark": "@indianofficialmeme",
   "posts_per_day": 3,
-  "post_slots_ist": ["13:00", "19:30", "21:30"],
+  "post_slots_ist": [
+    "13:00",
+    "19:30",
+    "21:30"
+  ],
   "batch_hour_ist": 8,
   "batch_size": 6,
-  "reels_per_batch": 2,
   "queue_target_days": 2,
   "max_candidates_per_day": 24,
   "pending_expiry_hours": 30,
@@ -24,5 +27,6 @@
     "food": 0.8,
     "regional": 0.7,
     "festivals_seasons": 0.8
-  }
+  },
+  "gif_share": 0.6
 }

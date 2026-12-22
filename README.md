@@ -83,7 +83,7 @@ Edit `config/settings.json`:
 |---|---|---|
 | `watermark` | `""` | your @handle, drawn on every meme |
 | `post_slots_ist` | 13:00, 19:30, 21:30 | when queued memes go live |
-| `batch_hour_ist` / `batch_size` / `reels_per_batch` | 8 / 6 / 2 | morning batch |
+| `batch_hour_ist` / `batch_size` / `gif_share` | 8 / 6 / 0.6 | morning batch; share of GIF memes (60:40 GIF:picture over each week) |
 | `pillars` | weights | raise a pillar to see more of it |
 | `breaking_min_searches` | 100000 | threshold for ⚡ breaking memes |
 | `reel_seconds` | 7 | Reel length (short clips loop to fill it) |
