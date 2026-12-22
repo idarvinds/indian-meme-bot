@@ -301,7 +301,7 @@ class EngineTests(unittest.TestCase):
         with mock.patch.object(self.engine, 'generate', side_effect=lambda p, k: made.append((p, k)) or True):
             self.engine.batch(6, announce=False)
         self.assertEqual(len({p for p, _ in made}), 6)
-        self.assertEqual(sum(k == 'reel' for _, k in made), 2)
+        self.assertEqual(sum(k == 'reel' for _, k in made), 4)  # 60:40 GIF:picture
 
     def test_commands(self):
         msg = lambda text: {'update_id': hash(text) % 10000, 'message': {'from': {'id': 42}, 'chat': {'id': 42}, 'text': text}}
