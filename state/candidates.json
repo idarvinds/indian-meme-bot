@@ -8117,5 +8117,116 @@
     "media_path": "generated/meme_20261222_20.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_20.mp4",
     "telegram_message_id": 369
+  },
+  {
+    "id": "meme_20261222_21",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T10:32:10+00:00",
+    "kind": "reel",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": false,
+    "topic": "Bollywood directors announcing unnecessary sequels and remakes of classic cult movies",
+    "caption": "Bina maange sequel dene ki parampara pratishta anushasan. Yeh kiske fayde ke liye ban raha hai bhai?\n\n#Bollywood #Sequels #Meme #DesiHumor",
+    "panel_text": [
+      "Me watching Bollywood announce part of a classic movie"
+    ],
+    "hashtags": [
+      "#Bollywood",
+      "#Sequels",
+      "#Meme",
+      "#DesiHumor"
+    ],
+    "template": {
+      "id": "giphy-cCLWHH3fOA7Sw1HSFR",
+      "name": "Thank You So Much",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media3.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/cCLWHH3fOA7Sw1HSFR/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Hits right at the tired trope of Bollywood relying on lazy sequels and remakes nobody asked for.\nEvergreen joke\nTemplate: Thank You So Much",
+    "status": "pending",
+    "angle": "remakes and sequels nobody asked for",
+    "media_path": "generated/meme_20261222_21.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_21.mp4",
+    "telegram_message_id": 372
+  },
+  {
+    "id": "meme_20261222_22",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T10:32:30+00:00",
+    "kind": "image",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "Coaching institute test series result anxiety and family expectations",
+    "caption": "Aukat pata chalne ka rual hi alag hai. Tag that friend jo test ke baad answer key nahi match karta.\n\n#coaching #students #exams #relatable",
+    "panel_text": [
+      "Me opening the coaching test result PDF after getting negative marking in half the questions"
+    ],
+    "hashtags": [
+      "#coaching",
+      "#students",
+      "#exams",
+      "#relatable"
+    ],
+    "template": {
+      "id": "imt-37714",
+      "name": "Ashneer Grover in Shark Tank India vs Bigboss",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/ashneer-grover-in-shark-tank-vs-bigboss.webp",
+      "added": "2024-11-24",
+      "source": "indianmemetemplates.com, added 2024-11-24"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the universal student experience of waiting for entrance exam coaching mock test results while parents hover around.\nEvergreen joke\nTemplate: Ashneer Grover in Shark Tank India vs Bigboss",
+    "status": "pending",
+    "angle": "coaching and entrance exams",
+    "media_path": "generated/meme_20261222_22.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_22.jpg",
+    "telegram_message_id": 373
+  },
+  {
+    "id": "meme_20261222_23",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T10:32:54+00:00",
+    "kind": "image",
+    "pillar": "food",
+    "urgent": false,
+    "timely": false,
+    "topic": "mummy ka khana",
+    "caption": "Nothing matches the peace of mummy ka khana. Tag your hostelite friends right now!\n\n#mummykhana #hostellife #desi #relatable #foodie",
+    "panel_text": [
+      "When hostel mess food makes you miss mummy ke haath ka khana"
+    ],
+    "hashtags": [
+      "#mummykhana",
+      "#hostellife",
+      "#desi",
+      "#relatable",
+      "#foodie"
+    ],
+    "template": {
+      "id": "imt-42276",
+      "name": "Mr Bean Nostalgic",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Mr-Bean-Nostalgic.webp",
+      "added": "2025-05-24",
+      "source": "indianmemetemplates.com, added 2025-05-24"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable universal desi experience about hostel life and mummy ka khana emotional connection.\nEvergreen joke\nTemplate: Mr Bean Nostalgic",
+    "status": "pending",
+    "angle": "mummy ka khana",
+    "media_path": "generated/meme_20261222_23.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_23.jpg",
+    "telegram_message_id": 374
   }
 ]
