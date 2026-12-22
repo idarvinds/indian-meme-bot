@@ -303,9 +303,9 @@ class Engine:
         return chosen
 
     def gif_count(self, n):
-        """How many of the next n memes are GIF memes, so that over the last week GIFs make up gif_share
-        (60%) of everything made, even across small /more batches."""
-        share = min(1.0, max(0.0, float(self.cfg.get('gif_share', 0.6))))
+        """How many of the next n memes are video memes (Reels: captioned GIFs or animated templates), so that
+        over the last week videos make up video_share (70%) of everything made, even across small /more batches."""
+        share = min(1.0, max(0.0, float(self.cfg.get('video_share', self.cfg.get('gif_share', 0.7)))))
         week = (now_ist() - timedelta(days=7)).strftime('%Y-%m-%d')
         recent = [c for c in self.st.candidates if c.get('date', '') >= week and not c.get('urgent')]
         gifs_made = sum(1 for c in recent if c.get('kind') == 'reel')
@@ -321,7 +321,7 @@ class Engine:
         kinds = ['reel'] * reels_n + ['image'] * (n - reels_n)
         self.rng.shuffle(kinds)
         if announce:
-            tg.notify('🌅 Today\'s batch: ' + str(n) + ' memes (' + str(reels_n) + ' GIF memes, ' + str(n - reels_n) + ' picture memes) coming up. Queue has ' + str(queue) + ' approved.')
+            tg.notify('🌅 Today\'s batch: ' + str(n) + ' memes (' + str(reels_n) + ' video memes, ' + str(n - reels_n) + ' picture memes) coming up. Queue has ' + str(queue) + ' approved.')
         made = sum(1 for pillar, kind in zip(self.choose_pillars(n), kinds) if self.generate(pillar, kind))
         print('Batch made', made, 'of', n)
         return made
@@ -381,7 +381,8 @@ class Engine:
 
     def pick_next(self):
         """Next approved meme: urgent first; otherwise a topic not posted today and different from the
-        last post, preferring the topic posted longest ago, then alternating reels and images."""
+        last post; then whichever of video/picture keeps the last 10 posts near 70% videos; then the
+        topic posted longest ago."""
         queue = self.st.queue()
         if not queue:
             return None
@@ -393,13 +394,17 @@ class Engine:
         last_posted = {}
         for c in posted:
             last_posted[c.get('pillar')] = c.get('posted_at', '')
+        # keep the last 10 posts near video_share (70%) videos
+        last_ten = posted[-10:]
+        video_share = float(self.cfg.get('video_share', self.cfg.get('gif_share', 0.7)))
+        want = 'reel' if not last_ten or sum(c.get('kind') == 'reel' for c in last_ten) / len(last_ten) < video_share else 'image'
 
         def rank(item):
             index, c = item
             return (c.get('pillar') in posted_today,
                     c.get('pillar') == last.get('pillar'),
+                    c.get('kind') != want,
                     last_posted.get(c.get('pillar'), ''),
-                    c.get('kind') == last.get('kind'),
                     index)
         return min(enumerate(queue), key=rank)[1]
 

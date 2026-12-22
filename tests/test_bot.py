@@ -266,9 +266,9 @@ class EngineTests(unittest.TestCase):
         self.assertIn(angle, bot.topics.ANGLES['office'][1:])
         self.assertEqual(c['angle'], angle)
 
-    def test_gif_to_picture_ratio_is_sixty_forty(self):
+    def test_video_to_picture_ratio_is_seventy_thirty(self):
         self.st.candidates = []
-        self.assertEqual(self.engine.gif_count(6), 4)  # 3.6 rounds to 4 GIFs, 2 pictures
+        self.assertEqual(self.engine.gif_count(6), 4)  # 4.2 rounds to 4 videos, 2 pictures
         made = []
         for n in (6, 3, 2, 1, 6, 3):
             gifs_n = self.engine.gif_count(n)
@@ -276,7 +276,18 @@ class EngineTests(unittest.TestCase):
                 self.st.candidates.append(candidate('meme_y_' + str(len(self.st.candidates)), kind='reel' if i < gifs_n else 'image'))
             made.append(gifs_n)
         share = sum(1 for c in self.st.candidates if c['kind'] == 'reel') / len(self.st.candidates)
-        self.assertAlmostEqual(share, 0.6, delta=0.05)
+        self.assertAlmostEqual(share, 0.7, delta=0.05)
+
+    def test_posting_keeps_seventy_percent_videos(self):
+        t = lambda d: store.iso(store.utc_now() - timedelta(days=d))
+        self.st.candidates = [candidate('meme_z_' + str(i), 'posted', kind='reel' if i < 6 else 'image', pillar='office', posted_at=t(5 + i)) for i in range(10)]
+        self.st.candidates += [candidate('meme_z_20', 'approved', kind='image', pillar='food', approved_at='1'),
+                               candidate('meme_z_21', 'approved', kind='reel', pillar='college', approved_at='2')]
+        self.assertEqual(self.engine.pick_next()['id'], 'meme_z_21')  # 6/10 videos < 70%: post the video
+        for i in range(3):
+            self.st.candidates[i]['kind'] = 'reel'
+        self.st.candidates[6]['kind'] = 'reel'
+        self.assertEqual(self.engine.pick_next()['id'], 'meme_z_20')  # 7/10 already videos: picture
 
     def test_stale_memes_expire(self):
         self.st.candidates = [candidate('meme_x_1', hours_old=40), candidate('meme_x_2', 'approved', hours_old=50), candidate('meme_x_3', 'approved', hours_old=50, timely=False)]
@@ -301,7 +312,7 @@ class EngineTests(unittest.TestCase):
         with mock.patch.object(self.engine, 'generate', side_effect=lambda p, k: made.append((p, k)) or True):
             self.engine.batch(6, announce=False)
         self.assertEqual(len({p for p, _ in made}), 6)
-        self.assertEqual(sum(k == 'reel' for _, k in made), 4)  # 60:40 GIF:picture
+        self.assertEqual(sum(k == 'reel' for _, k in made), 4)  # 70:30 video:picture (4.2 rounds to 4)
 
     def test_commands(self):
         msg = lambda text: {'update_id': hash(text) % 10000, 'message': {'from': {'id': 42}, 'chat': {'id': 42}, 'text': text}}

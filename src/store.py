@@ -16,7 +16,7 @@ LEGACY_FILES = ('state.json', 'history.json', 'rejected_topics.json', 'telegram_
 
 DEFAULT_SETTINGS = {
     'watermark': '', 'posts_per_day': 3, 'post_slots_ist': ['13:00', '19:30', '21:30'], 'batch_hour_ist': 8,
-    'batch_size': 6, 'gif_share': 0.6, 'queue_target_days': 2, 'max_candidates_per_day': 24,
+    'batch_size': 6, 'video_share': 0.7, 'queue_target_days': 2, 'max_candidates_per_day': 24,
     'pending_expiry_hours': 30, 'timely_expiry_hours': 36, 'breaking_min_searches': 100000,
     'max_breaking_per_day': 2, 'reel_seconds': 7, 'reel_keep_audio': True, 'pillars': {},
 }
