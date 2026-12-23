@@ -6,7 +6,8 @@
     "breaking": 0,
     "slots_done": [
       "13:00",
-      "19:30"
+      "19:30",
+      "21:30"
     ],
     "batch_done": true,
     "notices": [
@@ -93,11 +94,11 @@
     "शीत लहर"
   ],
   "learned_pillars": {
+    "college": 1.45,
+    "viral_trend": 0.96,
+    "food": 0.73,
     "festivals_seasons": 0.6,
     "tech_money": 0.93,
-    "college": 1.45,
-    "food": 0.73,
-    "viral_trend": 0.96,
     "bollywood_ott": 1.28
   },
   "learned_reel_factor": 1.0,

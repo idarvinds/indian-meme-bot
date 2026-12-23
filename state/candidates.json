@@ -6211,6 +6211,15 @@
       "saved": 0,
       "views": 1,
       "score": 0.0
+    },
+    "insights_72h": {
+      "reach": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 1,
+      "score": 0.0
     }
   },
   {
@@ -8395,12 +8404,20 @@
     "source": null,
     "source_url": "",
     "why_relevant": "It targets the chaotic drama of Indian reality shows and OTT celebrity culture, perfectly fitting the reality show drama angle.\nEvergreen joke\nTemplate: Antim Vighnaharta by Salman Khan Films",
-    "status": "approved",
+    "status": "posted",
     "angle": "reality show drama",
     "media_path": "generated/meme_20261223_2.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261223_2.mp4",
     "telegram_message_id": 383,
-    "approved_at": "2026-12-23T05:49:31+00:00"
+    "approved_at": "2026-12-23T05:49:31+00:00",
+    "posted_at": "2026-12-23T16:01:25+00:00",
+    "ig_media_id": "18082673966443043",
+    "post_now": false,
+    "crossposts": {
+      "facebook": {
+        "id": "2222926661640929"
+      }
+    }
   },
   {
     "id": "meme_20261223_3",
