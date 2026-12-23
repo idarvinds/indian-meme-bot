@@ -8808,7 +8808,7 @@
     "created_at": "2026-12-23T10:25:06+00:00",
     "kind": "reel",
     "pillar": "college",
-    "urgent": false,
+    "urgent": true,
     "timely": false,
     "topic": "Group project contribution where one person does all the work",
     "caption": "Pura project akela karke bhi presentation me last me khade hone ka dukh alag hai\n\n#collegelife #groupproject #engineering #collegememes",
@@ -8832,11 +8832,20 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relatable evergreen college struggle regarding group assignments and free riders.\nEvergreen joke\nTemplate: Monkey Metal",
-    "status": "pending",
+    "status": "posted",
     "angle": "group projects and assignments",
     "media_path": "generated/meme_20261223_14.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261223_14.mp4",
-    "telegram_message_id": 401
+    "telegram_message_id": 401,
+    "approved_at": "2026-12-23T12:13:05+00:00",
+    "post_now": false,
+    "posted_at": "2026-12-23T12:13:44+00:00",
+    "ig_media_id": "18106804754387416",
+    "crossposts": {
+      "facebook": {
+        "id": "2603531956782461"
+      }
+    }
   },
   {
     "id": "meme_20261223_15",
