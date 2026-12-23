@@ -1,18 +1,12 @@
 {
   "day": {
-    "date": "2026-12-23",
-    "generated": 15,
+    "date": "2026-12-24",
+    "generated": 0,
     "errors": 0,
     "breaking": 0,
-    "slots_done": [
-      "13:00",
-      "19:30",
-      "21:30"
-    ],
-    "batch_done": true,
-    "notices": [
-      "queue_low"
-    ]
+    "slots_done": [],
+    "batch_done": false,
+    "notices": []
   },
   "seen_updates": [
     711578785,
@@ -104,10 +98,10 @@
   },
   "learned_reel_factor": 1.0,
   "previous_day": {
-    "date": "2026-12-22",
-    "generated": 24,
-    "errors": 1,
-    "breaking": 1,
+    "date": "2026-12-23",
+    "generated": 15,
+    "errors": 0,
+    "breaking": 0,
     "slots_done": [
       "13:00",
       "19:30",
@@ -115,10 +109,7 @@
     ],
     "batch_done": true,
     "notices": [
-      "empty_13:00",
-      "cap",
-      "queue_low",
-      "empty_21:30"
+      "queue_low"
     ]
   },
   "topic_prefs": {
