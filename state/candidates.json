@@ -6034,6 +6034,15 @@
       "saved": 0,
       "views": 2,
       "score": 0.0
+    },
+    "insights_72h": {
+      "reach": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 2,
+      "score": 0.0
     }
   },
   {
@@ -8522,11 +8531,19 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Winter season is at its peak across India, making the morning battle with cozy blankets completely relatable for everyone from students to office-goers.\nEvergreen joke\nTemplate: Barri Love",
-    "status": "approved",
+    "status": "posted",
     "angle": "winter mornings and blankets",
     "media_path": "generated/meme_20261223_6.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261223_6.mp4",
     "telegram_message_id": 387,
-    "approved_at": "2026-12-23T05:51:25+00:00"
+    "approved_at": "2026-12-23T05:51:25+00:00",
+    "posted_at": "2026-12-23T07:31:10+00:00",
+    "ig_media_id": "18080695589589962",
+    "post_now": false,
+    "crossposts": {
+      "facebook": {
+        "id": "2107464776514374"
+      }
+    }
   }
 ]
