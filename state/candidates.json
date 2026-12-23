@@ -8545,5 +8545,114 @@
         "id": "2107464776514374"
       }
     }
+  },
+  {
+    "id": "meme_20261223_7",
+    "date": "2026-12-23",
+    "created_at": "2026-12-23T08:56:17+00:00",
+    "kind": "reel",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": false,
+    "topic": "binge-watching an entire web series in one night and regretting it the next morning at work",
+    "caption": "Context: Started a new web series just to check the vibe. Now debating my life choices in the morning standup.\n\n#bollyott #bingewatch #officelife #relatable #memes",
+    "panel_text": [
+      "Me telling myself 'bas ek aur episode' at am before a meeting"
+    ],
+    "hashtags": [
+      "#bollyott",
+      "#bingewatch",
+      "#officelife",
+      "#relatable",
+      "#memes"
+    ],
+    "template": {
+      "id": "giphy-IilHnejjOOrcpHVhyl",
+      "name": "Antim Vighnaharta by Salman Khan Films",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media4.giphy.com/media/v1.Y2lkPTk4NTFiMGRkcjZxYXpwc2g4a29jOXA5dmI5OHpiaGM1bWJveWlyMmdnajd3eW14aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/IilHnejjOOrcpHVhyl/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the universal desi struggle of starting an OTT thriller at midnight with just one more episode in mind and suffering the next day.\nEvergreen joke\nTemplate: Antim Vighnaharta by Salman Khan Films",
+    "status": "pending",
+    "angle": "binge-watching a series in one night",
+    "media_path": "generated/meme_20261223_7.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261223_7.mp4",
+    "telegram_message_id": 390
+  },
+  {
+    "id": "meme_20261223_8",
+    "date": "2026-12-23",
+    "created_at": "2026-12-23T08:56:25+00:00",
+    "kind": "reel",
+    "pillar": "cricket",
+    "urgent": false,
+    "timely": false,
+    "topic": "That one friend in the cricket WhatsApp group who gives the worst match predictions but acts like an expert",
+    "caption": "Pichle match me bhi expert ji ne yahi bola tha bhai. 😭\n\n#cricket #memes #ipl #funny",
+    "panel_text": [
+      "When your group chat expert predicts a big century and he gets out on duck"
+    ],
+    "hashtags": [
+      "#cricket",
+      "#memes",
+      "#ipl",
+      "#funny"
+    ],
+    "template": {
+      "id": "giphy-RfrKi9XerWkhL3PkEh",
+      "name": "Baby Fish",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media0.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/RfrKi9XerWkhL3PkEh/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Captures the classic group-chat cricket expert trope during a match discussion\nEvergreen joke\nTemplate: Baby Fish",
+    "status": "pending",
+    "angle": "fan reactions and group-chat predictions",
+    "media_path": "generated/meme_20261223_8.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261223_8.mp4",
+    "telegram_message_id": 391
+  },
+  {
+    "id": "meme_20261223_9",
+    "date": "2026-12-23",
+    "created_at": "2026-12-23T08:56:52+00:00",
+    "kind": "reel",
+    "pillar": "tech_money",
+    "urgent": false,
+    "timely": false,
+    "topic": "Stock market and crypto gurus explaining their loss after telling everyone to buy the dip",
+    "caption": "Technical analysis expert when market actually goes down instead of giving a multibagger breakout\n\n#stockmarket #crypto #trading #investing",
+    "panel_text": [
+      "When the self-proclaimed crypto guru loses life savings after asking followers to buy the dip"
+    ],
+    "hashtags": [
+      "#stockmarket",
+      "#crypto",
+      "#trading",
+      "#investing"
+    ],
+    "template": {
+      "id": "giphy-5rpszhzfApYvLqDp64",
+      "name": "Procrastinating Grand Theft Auto",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/5rpszhzfApYvLqDp64/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the universal experience of finfluencers and crypto gurus giving heavy financial advice online and then disappearing when the market crashes.\nEvergreen joke\nTemplate: Procrastinating Grand Theft Auto",
+    "status": "pending",
+    "angle": "stock market and crypto gurus",
+    "media_path": "generated/meme_20261223_9.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261223_9.mp4",
+    "telegram_message_id": 392
   }
 ]
