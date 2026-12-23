@@ -8332,7 +8332,7 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Festival shopping season is a universal desi experience where bargaining with parents for clothes is peak relatable comedy.\nEvergreen joke\nTemplate: Emotional support kangaroo",
-    "status": "pending",
+    "status": "expired",
     "angle": "festival shopping",
     "media_path": "generated/meme_20261222_24.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261222_24.jpg",
@@ -8742,7 +8742,7 @@
     "created_at": "2026-12-23T09:09:03+00:00",
     "kind": "reel",
     "pillar": "office",
-    "urgent": false,
+    "urgent": true,
     "timely": false,
     "topic": "meetings that could be an email",
     "caption": "Pura week ka energy sirf ek mail ke badle ek ghante ki meeting mein waste ho jata hai!\n\n#officememes #corporatelife #meetingdiaries #relatable",
@@ -8766,11 +8766,20 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Every corporate employee relates to long meetings that waste time and could easily be a simple email.\nEvergreen joke\nTemplate: Jab Harry Met Sejal Bollywood",
-    "status": "pending",
+    "status": "posted",
     "angle": "meetings that could be an email",
     "media_path": "generated/meme_20261223_11.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261223_11.mp4",
-    "telegram_message_id": 396
+    "telegram_message_id": 396,
+    "approved_at": "2026-12-23T16:50:05+00:00",
+    "post_now": false,
+    "posted_at": "2026-12-23T16:50:51+00:00",
+    "ig_media_id": "17915120874572345",
+    "crossposts": {
+      "facebook": {
+        "id": "1221382833792679"
+      }
+    }
   },
   {
     "id": "meme_20261223_12",
