@@ -8940,5 +8940,229 @@
     "media_path": "generated/meme_20261223_15.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261223_15.mp4",
     "telegram_message_id": 402
+  },
+  {
+    "id": "meme_20261224_1",
+    "date": "2026-12-24",
+    "created_at": "2026-12-24T02:30:39+00:00",
+    "kind": "reel",
+    "pillar": "regional",
+    "urgent": false,
+    "timely": true,
+    "topic": "delhi winter fog visibility struggle",
+    "caption": "Bhai neighbor ka ghar kya, pura mohalla hi gayab hai aaj! 🥶\n\n#delhincr #delhiwinter #fog #relatable #desi",
+    "panel_text": [
+      "Me trying to spot Sharma ji across the street in Delhi fog"
+    ],
+    "hashtags": [
+      "#delhincr",
+      "#delhiwinter",
+      "#fog",
+      "#relatable",
+      "#desi"
+    ],
+    "template": {
+      "id": "giphy-9CsVOdHJGpbhpKc7Zm",
+      "name": "Sakina by Zee Studios",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media1.giphy.com/media/v1.Y2lkPTk4NTFiMGRkcjZxYXpwc2g4a29jOXA5dmI5OHpiaGM1bWJveWlyMmdnajd3eW14aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/9CsVOdHJGpbhpKc7Zm/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": {
+      "title": "Delhi On Fog Red Alert. Hill States May See Snowfall On Christmas Eve",
+      "link": "https://www.ndtv.com/india-news/weather-forecast-december-24-dense-fog-alert-in-delhi-ncr-rain-and-snowfall-likely-in-north-india-12505319",
+      "feed": "google_trends",
+      "trend": "delhi-ncr fog alert december 24",
+      "traffic": 5000
+    },
+    "source_url": "https://www.ndtv.com/india-news/weather-forecast-december-24-dense-fog-alert-in-delhi-ncr-rain-and-snowfall-likely-in-north-india-12505319",
+    "why_relevant": "Captures the classic Delhi winter fog experience where you cannot even see your own neighbor standing right in front of you.\nGoogle trend: delhi-ncr fog alert december 24 (5,000+ searches)\nHeadline: Delhi On Fog Red Alert. Hill States May See Snowfall On Christmas Eve\nTemplate: Sakina by Zee Studios\nSource: https://www.ndtv.com/india-news/weather-forecast-december-24-dense-fog-alert-in-delhi-ncr-rain-and-snowfall-likely-in-north-india-12505319",
+    "status": "pending",
+    "angle": "Delhi winter and fog",
+    "media_path": "generated/meme_20261224_1.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261224_1.mp4",
+    "telegram_message_id": 405
+  },
+  {
+    "id": "meme_20261224_2",
+    "date": "2026-12-24",
+    "created_at": "2026-12-24T02:31:05+00:00",
+    "kind": "reel",
+    "pillar": "festivals_seasons",
+    "urgent": false,
+    "timely": false,
+    "topic": "Dad turning off AC when room is already freezing",
+    "caption": "Bijli ka bill bachane ke chakkar mein jaan nikal dete hain papa.\n\n#relatable #desi #summer #indianmemes",
+    "panel_text": [
+      "Me sleeping peacefully in degrees AC, and dad quietly coming in to switch it off"
+    ],
+    "hashtags": [
+      "#relatable",
+      "#desi",
+      "#summer",
+      "#indianmemes"
+    ],
+    "template": {
+      "id": "giphy-eKhG3GHHokAWQ1DUiv",
+      "name": "Merry Christmas by Tom Windeknecht",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/eKhG3GHHokAWQ1DUiv/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the eternal desi household struggle of AC temperature battles during summer months.\nEvergreen joke\nTemplate: Merry Christmas by Tom Windeknecht",
+    "status": "pending",
+    "angle": "summer heat and AC",
+    "media_path": "generated/meme_20261224_2.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261224_2.mp4",
+    "telegram_message_id": 406
+  },
+  {
+    "id": "meme_20261224_3",
+    "date": "2026-12-24",
+    "created_at": "2026-12-24T02:31:12+00:00",
+    "kind": "reel",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "Fighting with younger sibling over TV remote while parents are busy",
+    "caption": "True test of survival is not crying when your younger sibling steals the remote and acts innocent.\n\n#siblingfight #desimemes #relatable #familythings",
+    "panel_text": [
+      "When you fight with your sibling for TV remote and mummy walks in"
+    ],
+    "hashtags": [
+      "#siblingfight",
+      "#desimemes",
+      "#relatable",
+      "#familythings"
+    ],
+    "template": {
+      "id": "giphy-26NxIZgrOrpMttIKBJ",
+      "name": "Love Not War Charity by Sky",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media3.giphy.com/media/v1.Y2lkPTk4NTFiMGRkYWluY3NnMTgza3RhaWRsenhxZDgwOHp6aTBlejloemRnZW1wb25jZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/26NxIZgrOrpMttIKBJ/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable sibling rivalry during quiet hours at home is a timeless Desi household experience.\nEvergreen joke\nTemplate: Love Not War Charity by Sky",
+    "status": "pending",
+    "angle": "siblings fighting",
+    "media_path": "generated/meme_20261224_3.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261224_3.mp4",
+    "telegram_message_id": 407
+  },
+  {
+    "id": "meme_20261224_4",
+    "date": "2026-12-24",
+    "created_at": "2026-12-24T02:31:19+00:00",
+    "kind": "reel",
+    "pillar": "office",
+    "urgent": false,
+    "timely": false,
+    "topic": "Monday blues vs Friday mood in corporate office life",
+    "caption": "Monday ko office desk pe zinda laash ban ke baithna padta hai, asli energy toh Friday shaam ko hi aati hai!\n\n#office #mondayblues #corporate #relatable #weekend",
+    "panel_text": [
+      "Me surviving Monday morning meeting after a sleep deprived weekend"
+    ],
+    "hashtags": [
+      "#office",
+      "#mondayblues",
+      "#corporate",
+      "#relatable",
+      "#weekend"
+    ],
+    "template": {
+      "id": "giphy-uaallGP1iGEo4bKLwX",
+      "name": "Cat Party",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media0.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/uaallGP1iGEo4bKLwX/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Captures the universally relatable struggle of surviving Monday blues while dreaming about the Friday weekend vibe.\nEvergreen joke\nTemplate: Cat Party",
+    "status": "pending",
+    "angle": "Monday blues and Friday mood",
+    "media_path": "generated/meme_20261224_4.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261224_4.mp4",
+    "telegram_message_id": 408
+  },
+  {
+    "id": "meme_20261224_5",
+    "date": "2026-12-24",
+    "created_at": "2026-12-24T02:31:26+00:00",
+    "kind": "reel",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "hostel room mess food survival tactics",
+    "caption": "Mom asking on call if mess food is good while eating plain rice with pickle.\n\n#hostellife #collegelife #engineeringdiaries #relatable",
+    "panel_text": [
+      "Me trying to digest hostel dal knowing dinner is still hours away"
+    ],
+    "hashtags": [
+      "#hostellife",
+      "#collegelife",
+      "#engineeringdiaries",
+      "#relatable"
+    ],
+    "template": {
+      "id": "giphy-BMxOZhVsESRIxnZIqB",
+      "name": "Twerk Shrek",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media3.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/BMxOZhVsESRIxnZIqB/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Hostel mess food struggles are an evergreen universal reality for every student living away from home.\nEvergreen joke\nTemplate: Twerk Shrek",
+    "status": "pending",
+    "angle": "hostel and PG life",
+    "media_path": "generated/meme_20261224_5.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261224_5.mp4",
+    "telegram_message_id": 409
+  },
+  {
+    "id": "meme_20261224_6",
+    "date": "2026-12-24",
+    "created_at": "2026-12-24T02:31:31+00:00",
+    "kind": "reel",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": false,
+    "topic": "old bollywood movie logic where sound effects play when someone slaps",
+    "caption": "Bina kisi contact ke direct weather change hojata tha bhai! 💀\n\n#bollywood #oldisgold #memes #desi",
+    "panel_text": [
+      "When hero gets slapped in old Bollywood movies with thunder sound"
+    ],
+    "hashtags": [
+      "#bollywood",
+      "#oldisgold",
+      "#memes",
+      "#desi"
+    ],
+    "template": {
+      "id": "giphy-3o6YgmHrr9R5CoAca4",
+      "name": "Star Wars Han by 100% Soft",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media4.giphy.com/media/v1.Y2lkPTk4NTFiMGRkYWluY3NnMTgza3RhaWRsenhxZDgwOHp6aTBlejloemRnZW1wb25jZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3o6YgmHrr9R5CoAca4/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Fits the bollywood_ott pillar focusing on quintessential old Bollywood tropes and physics-defying cinematic logic.\nEvergreen joke\nTemplate: Star Wars Han by 100% Soft",
+    "status": "pending",
+    "angle": "old Bollywood logic",
+    "media_path": "generated/meme_20261224_6.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261224_6.mp4",
+    "telegram_message_id": 410
   }
 ]
