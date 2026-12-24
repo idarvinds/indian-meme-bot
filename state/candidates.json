@@ -7135,6 +7135,15 @@
       "saved": 0,
       "views": 245,
       "score": 78.12
+    },
+    "insights_72h": {
+      "reach": 192,
+      "likes": 3,
+      "comments": 0,
+      "shares": 3,
+      "saved": 0,
+      "views": 245,
+      "score": 78.12
     }
   },
   {
@@ -8588,6 +8597,15 @@
       "facebook": {
         "id": "2107464776514374"
       }
+    },
+    "insights_24h": {
+      "reach": 108,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 124,
+      "score": 0.0
     }
   },
   {
@@ -8621,12 +8639,20 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relates to the universal desi struggle of starting an OTT thriller at midnight with just one more episode in mind and suffering the next day.\nEvergreen joke\nTemplate: Antim Vighnaharta by Salman Khan Films",
-    "status": "approved",
+    "status": "posted",
     "angle": "binge-watching a series in one night",
     "media_path": "generated/meme_20261223_7.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261223_7.mp4",
     "telegram_message_id": 390,
-    "approved_at": "2026-12-23T09:07:30+00:00"
+    "approved_at": "2026-12-23T09:07:30+00:00",
+    "posted_at": "2026-12-24T07:31:11+00:00",
+    "ig_media_id": "17976413598231011",
+    "post_now": false,
+    "crossposts": {
+      "facebook": {
+        "id": "3131731047168033"
+      }
+    }
   },
   {
     "id": "meme_20261223_8",
