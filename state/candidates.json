@@ -8982,7 +8982,7 @@
     "created_at": "2026-12-24T02:30:39+00:00",
     "kind": "reel",
     "pillar": "regional",
-    "urgent": false,
+    "urgent": true,
     "timely": true,
     "topic": "delhi winter fog visibility struggle",
     "caption": "Bhai neighbor ka ghar kya, pura mohalla hi gayab hai aaj! 🥶\n\n#delhincr #delhiwinter #fog #relatable #desi",
@@ -9013,11 +9013,20 @@
     },
     "source_url": "https://www.ndtv.com/india-news/weather-forecast-december-24-dense-fog-alert-in-delhi-ncr-rain-and-snowfall-likely-in-north-india-12505319",
     "why_relevant": "Captures the classic Delhi winter fog experience where you cannot even see your own neighbor standing right in front of you.\nGoogle trend: delhi-ncr fog alert december 24 (5,000+ searches)\nHeadline: Delhi On Fog Red Alert. Hill States May See Snowfall On Christmas Eve\nTemplate: Sakina by Zee Studios\nSource: https://www.ndtv.com/india-news/weather-forecast-december-24-dense-fog-alert-in-delhi-ncr-rain-and-snowfall-likely-in-north-india-12505319",
-    "status": "pending",
+    "status": "posted",
     "angle": "Delhi winter and fog",
     "media_path": "generated/meme_20261224_1.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261224_1.mp4",
-    "telegram_message_id": 405
+    "telegram_message_id": 405,
+    "approved_at": "2026-12-24T09:33:26+00:00",
+    "post_now": false,
+    "posted_at": "2026-12-24T09:34:10+00:00",
+    "ig_media_id": "17978106852189242",
+    "crossposts": {
+      "facebook": {
+        "id": "1149849544512866"
+      }
+    }
   },
   {
     "id": "meme_20261224_2",
