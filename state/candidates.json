@@ -9352,5 +9352,114 @@
     "media_path": "generated/meme_20261224_9.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261224_9.mp4",
     "telegram_message_id": 415
+  },
+  {
+    "id": "meme_20261224_10",
+    "date": "2026-12-24",
+    "created_at": "2026-12-24T15:19:08+00:00",
+    "kind": "reel",
+    "pillar": "cricket",
+    "urgent": false,
+    "timely": false,
+    "topic": "fantasy league heartbreak",
+    "caption": "Fantasy league team banate hi dukh shuru ho jata hai bhai! 🥲\n\n#cricket #fantasycricket #ipl #memes",
+    "panel_text": [
+      "Jab aapne jis player ko captain banaya woh pehli ball par out ho jaye"
+    ],
+    "hashtags": [
+      "#cricket",
+      "#fantasycricket",
+      "#ipl",
+      "#memes"
+    ],
+    "template": {
+      "id": "giphy-s7vBOkNPpYwgg",
+      "name": "War Crimes Psychedelia",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media1.giphy.com/media/v1.Y2lkPTk4NTFiMGRkYWluY3NnMTgza3RhaWRsenhxZDgwOHp6aTBlejloemRnZW1wb25jZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/s7vBOkNPpYwgg/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Captures the universal pain of fantasy cricket players whose chosen captain gets out on a duck.\nEvergreen joke\nTemplate: War Crimes Psychedelia",
+    "status": "pending",
+    "angle": "fantasy league heartbreak",
+    "media_path": "generated/meme_20261224_10.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261224_10.mp4",
+    "telegram_message_id": 419
+  },
+  {
+    "id": "meme_20261224_11",
+    "date": "2026-12-24",
+    "created_at": "2026-12-24T15:19:17+00:00",
+    "kind": "reel",
+    "pillar": "regional",
+    "urgent": false,
+    "timely": false,
+    "topic": "hometown visits and family expectations",
+    "caption": "Pura khandan line mein hai ki beta akele milne kab aayega. Send help!\n\n#relatable #desi #family #hometown",
+    "panel_text": [
+      "When you visit your hometown for two days and every distant relative expects a personal meeting"
+    ],
+    "hashtags": [
+      "#relatable",
+      "#desi",
+      "#family",
+      "#hometown"
+    ],
+    "template": {
+      "id": "giphy-IuvnGQingyyekUCqFH",
+      "name": "Ai Makeup",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/IuvnGQingyyekUCqFH/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the universal desi experience of returning to your hometown and getting overwhelmed by sudden relative visits and endless food.\nEvergreen joke\nTemplate: Ai Makeup",
+    "status": "pending",
+    "angle": "hometown visits",
+    "media_path": "generated/meme_20261224_11.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261224_11.mp4",
+    "telegram_message_id": 420
+  },
+  {
+    "id": "meme_20261224_12",
+    "date": "2026-12-24",
+    "created_at": "2026-12-24T15:19:25+00:00",
+    "kind": "reel",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "family whatsapp group good morning forwards",
+    "caption": "POV: You woke up to unread messages and pure positivity in the family chat.\n\n#family #whatsapp #desi #relatable #morning",
+    "panel_text": [
+      "Dad sending a blurry flower good morning forward at dawn in the family group"
+    ],
+    "hashtags": [
+      "#family",
+      "#whatsapp",
+      "#desi",
+      "#relatable",
+      "#morning"
+    ],
+    "template": {
+      "id": "giphy-7OShV4HHI0P8Lo5Lj0",
+      "name": "Happy Birthday by JERRR Box",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media0.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/7OShV4HHI0P8Lo5Lj0/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Evergreen desi family whatsapp group behavior where good morning messages are sent daily at dawn.\nEvergreen joke\nTemplate: Happy Birthday by JERRR Box",
+    "status": "pending",
+    "angle": "the family WhatsApp group",
+    "media_path": "generated/meme_20261224_12.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261224_12.mp4",
+    "telegram_message_id": 421
   }
 ]
