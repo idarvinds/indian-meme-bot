@@ -6,7 +6,8 @@
     "breaking": 0,
     "slots_done": [
       "13:00",
-      "19:30"
+      "19:30",
+      "21:30"
     ],
     "batch_done": true,
     "notices": [
@@ -101,11 +102,11 @@
   ],
   "learned_pillars": {
     "bollywood_ott": 1.32,
-    "tech_money": 0.83,
     "college": 1.74,
-    "food": 0.61,
     "festivals_seasons": 0.6,
-    "viral_trend": 0.99
+    "viral_trend": 0.99,
+    "food": 0.61,
+    "tech_money": 0.83
   },
   "learned_reel_factor": 1.0,
   "previous_day": {
