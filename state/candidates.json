@@ -9131,11 +9131,12 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Captures the universally relatable struggle of surviving Monday blues while dreaming about the Friday weekend vibe.\nEvergreen joke\nTemplate: Cat Party",
-    "status": "pending",
+    "status": "approved",
     "angle": "Monday blues and Friday mood",
     "media_path": "generated/meme_20261224_4.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261224_4.mp4",
-    "telegram_message_id": 408
+    "telegram_message_id": 408,
+    "approved_at": "2026-12-24T09:35:23+00:00"
   },
   {
     "id": "meme_20261224_5",
@@ -9208,5 +9209,113 @@
     "media_path": "generated/meme_20261224_6.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261224_6.mp4",
     "telegram_message_id": 410
+  },
+  {
+    "id": "meme_20261224_7",
+    "date": "2026-12-24",
+    "created_at": "2026-12-24T09:35:50+00:00",
+    "kind": "reel",
+    "pillar": "cricket",
+    "urgent": false,
+    "timely": false,
+    "topic": "expert cricket commentators overreacting to a normal dot ball in the match",
+    "caption": "Bhai breath toh lele, ball bas defensive block thi! 💀\n\n#cricket #memes #commentary #matchday",
+    "panel_text": [
+      "When commentator acts like a simple dot ball is world war"
+    ],
+    "hashtags": [
+      "#cricket",
+      "#memes",
+      "#commentary",
+      "#matchday"
+    ],
+    "template": {
+      "id": "giphy-dubv5FFQu8854e4IwJ",
+      "name": "World Cup Sport by RightNow",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkdnJpNW9ubzFxNWE3Nzd5dmU4MHNpazh3aDhodzAwMXY2M2plcjV5eSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/dubv5FFQu8854e4IwJ/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Captures the everyday fan experience of listening to overly dramatic cricket commentary during a routine match\nEvergreen joke\nTemplate: World Cup Sport by RightNow",
+    "status": "pending",
+    "angle": "commentary and post-match analysis",
+    "media_path": "generated/meme_20261224_7.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261224_7.mp4",
+    "telegram_message_id": 413
+  },
+  {
+    "id": "meme_20261224_8",
+    "date": "2026-12-24",
+    "created_at": "2026-12-24T09:36:35+00:00",
+    "kind": "reel",
+    "pillar": "festivals_seasons",
+    "urgent": false,
+    "timely": false,
+    "topic": "exam season syllabus completion panic night before exam",
+    "caption": "Pura saal chill karke exam se ek raat pehle enlightenment aane ka dukh hi alag hai\n\n#examseason #studentlife #relatable #engineeringdiaries",
+    "panel_text": [
+      "Me trying to finish the entire syllabus at night before exam"
+    ],
+    "hashtags": [
+      "#examseason",
+      "#studentlife",
+      "#relatable",
+      "#engineeringdiaries"
+    ],
+    "template": {
+      "id": "giphy-WmkqburJqXziM",
+      "name": "Merry Christmas Dance",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media4.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/WmkqburJqXziM/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Exam season is a universal student reality in India causing midnight panic and syllabus completion struggles.\nEvergreen joke\nTemplate: Merry Christmas Dance",
+    "status": "pending",
+    "angle": "exam season",
+    "media_path": "generated/meme_20261224_8.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261224_8.mp4",
+    "telegram_message_id": 414
+  },
+  {
+    "id": "meme_20261224_9",
+    "date": "2026-12-24",
+    "created_at": "2026-12-24T09:36:46+00:00",
+    "kind": "reel",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": false,
+    "topic": "OTT subscription password sharing with relatives",
+    "caption": "Jab rishtedaar bole 'beta bas ek movie hi toh dekhni hai' 😭\n\n#ott #bollywood #relatives #memes",
+    "panel_text": [
+      "Me explaining to my cousin why I cannot share my OTT password for the new movie release"
+    ],
+    "hashtags": [
+      "#ott",
+      "#bollywood",
+      "#relatives",
+      "#memes"
+    ],
+    "template": {
+      "id": "giphy-Aqmg24AGaqGVItOEer",
+      "name": "Salam Emam",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media0.giphy.com/media/v1.Y2lkPTk4NTFiMGRkcjZxYXpwc2g4a29jOXA5dmI5OHpiaGM1bWJveWlyMmdnajd3eW14aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Aqmg24AGaqGVItOEer/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the universal desi struggle of relatives asking for OTT passwords for new movie releases.\nEvergreen joke\nTemplate: Salam Emam",
+    "status": "pending",
+    "angle": "OTT subscriptions and password sharing",
+    "media_path": "generated/meme_20261224_9.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261224_9.mp4",
+    "telegram_message_id": 415
   }
 ]
