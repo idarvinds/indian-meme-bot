@@ -89,12 +89,12 @@
     "शीत लहर"
   ],
   "learned_pillars": {
-    "college": 1.45,
-    "viral_trend": 0.96,
-    "food": 0.73,
+    "tech_money": 0.95,
+    "college": 1.5,
     "festivals_seasons": 0.6,
-    "tech_money": 0.93,
-    "bollywood_ott": 1.28
+    "food": 0.6,
+    "bollywood_ott": 1.3,
+    "viral_trend": 0.97
   },
   "learned_reel_factor": 1.0,
   "previous_day": {
