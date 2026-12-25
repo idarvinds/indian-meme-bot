@@ -9989,5 +9989,113 @@
     "media_path": "generated/meme_20261225_12.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261225_12.mp4",
     "telegram_message_id": 441
+  },
+  {
+    "id": "meme_20261225_13",
+    "date": "2026-12-25",
+    "created_at": "2026-12-25T15:23:55+00:00",
+    "kind": "reel",
+    "pillar": "office",
+    "urgent": false,
+    "timely": false,
+    "topic": "manager calls after work hours",
+    "caption": "Weekend mood destroyed in one incoming call\n\n#corporatelife #officememes #relatable #weekendvibes",
+    "panel_text": [
+      "Me seeing my manager calling at nine pm on a Friday night"
+    ],
+    "hashtags": [
+      "#corporatelife",
+      "#officememes",
+      "#relatable",
+      "#weekendvibes"
+    ],
+    "template": {
+      "id": "giphy-6fgWqGZfgY7EYgjEEc",
+      "name": "Sad Sanjay Mishra by Luv Films",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media1.giphy.com/media/v1.Y2lkPTk4NTFiMGRkZTRha3A3bWl1ZzFtNzc3MHUxcmM5c2I0YWVyNDM3cWh3MjQ1eDZqaCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/6fgWqGZfgY7EYgjEEc/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable corporate struggle where managers call after shift hours ruining personal time.\nEvergreen joke\nTemplate: Sad Sanjay Mishra by Luv Films",
+    "status": "pending",
+    "angle": "manager calls after work hours",
+    "media_path": "generated/meme_20261225_13.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261225_13.mp4",
+    "telegram_message_id": 444
+  },
+  {
+    "id": "meme_20261225_14",
+    "date": "2026-12-25",
+    "created_at": "2026-12-25T15:24:23+00:00",
+    "kind": "reel",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "coaching institute mock test marks depression",
+    "caption": "Physics wallah ko ab humse personal dushmani ho gayi hai.\n\n#coachinglife #students #exampanic #engineeringsongs",
+    "panel_text": [
+      "When negative marking in the coaching mock test takes your score into the minus zone."
+    ],
+    "hashtags": [
+      "#coachinglife",
+      "#students",
+      "#exampanic",
+      "#engineeringsongs"
+    ],
+    "template": {
+      "id": "giphy-3o6MbqegoiIp2Y64i4",
+      "name": "Season 4 Test by The Simpsons",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media4.giphy.com/media/v1.Y2lkPTk4NTFiMGRkbGFvZ2x5NnVjanFvMzZjOHlxeWF1ZnY5Z2h3ZTVhcjVha3ViMnpndyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3o6MbqegoiIp2Y64i4/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates directly to coaching and entrance exams, capturing the universal student panic when negative marks arrive in mock tests.\nEvergreen joke\nTemplate: Season 4 Test by The Simpsons",
+    "status": "pending",
+    "angle": "coaching and entrance exams",
+    "media_path": "generated/meme_20261225_14.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261225_14.mp4",
+    "telegram_message_id": 445
+  },
+  {
+    "id": "meme_20261225_15",
+    "date": "2026-12-25",
+    "created_at": "2026-12-25T15:24:48+00:00",
+    "kind": "reel",
+    "pillar": "food",
+    "urgent": false,
+    "timely": false,
+    "topic": "wedding buffets",
+    "caption": "Bade log shadi me shamil hone jate hain, hum sirf starter mission ke liye. Tag your bhukkad friend!\n\n#weddingbuffet #desiwedding #foodie #relatable",
+    "panel_text": [
+      "Me walking past relatives to reach the starter counter before paneer tikka gets over"
+    ],
+    "hashtags": [
+      "#weddingbuffet",
+      "#desiwedding",
+      "#foodie",
+      "#relatable"
+    ],
+    "template": {
+      "id": "giphy-5T0kyezV83pqrZOMPf",
+      "name": "Asian Food India by #Foodloversunite",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkb25zaTVsdmV3bDUzNmFubWtzazNwMm1rMG1sMmI0enZ6dmZ2MDdibSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/5T0kyezV83pqrZOMPf/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Wedding buffets are an eternal relatable obsession for every desi, focusing on the mission to find the starter counter.\nEvergreen joke\nTemplate: Asian Food India by #Foodloversunite",
+    "status": "pending",
+    "angle": "wedding buffets",
+    "media_path": "generated/meme_20261225_15.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261225_15.mp4",
+    "telegram_message_id": 446
   }
 ]
