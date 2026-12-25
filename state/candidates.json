@@ -9657,11 +9657,12 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relatable corporate interview scenario where HR tries to lowball salary expectations.\nEvergreen joke\nTemplate: War Love by Dangerous Liaisons",
-    "status": "pending",
+    "status": "approved",
     "angle": "interview and HR rounds",
     "media_path": "generated/meme_20261225_5.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261225_5.mp4",
-    "telegram_message_id": 429
+    "telegram_message_id": 429,
+    "approved_at": "2026-12-25T06:49:27+00:00"
   },
   {
     "id": "meme_20261225_6",
@@ -9693,10 +9694,11 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Captures the hilarious universal desi chaos of family members trying to copy complex item song choreography during sangeet practice.\nEvergreen joke\nTemplate: Shah Rukh Khan Love by ISHQ",
-    "status": "pending",
+    "status": "approved",
     "angle": "item songs and wedding dance practice",
     "media_path": "generated/meme_20261225_6.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261225_6.mp4",
-    "telegram_message_id": 430
+    "telegram_message_id": 430,
+    "approved_at": "2026-12-25T06:49:26+00:00"
   }
 ]
