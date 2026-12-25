@@ -1,18 +1,12 @@
 {
   "day": {
-    "date": "2026-12-25",
-    "generated": 15,
+    "date": "2026-12-26",
+    "generated": 0,
     "errors": 0,
     "breaking": 0,
-    "slots_done": [
-      "13:00",
-      "19:30",
-      "21:30"
-    ],
-    "batch_done": true,
-    "notices": [
-      "queue_low"
-    ]
+    "slots_done": [],
+    "batch_done": false,
+    "notices": []
   },
   "seen_updates": [
     711578785,
@@ -121,8 +115,8 @@
   },
   "learned_reel_factor": 1.0,
   "previous_day": {
-    "date": "2026-12-24",
-    "generated": 12,
+    "date": "2026-12-25",
+    "generated": 15,
     "errors": 0,
     "breaking": 0,
     "slots_done": [
