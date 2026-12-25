@@ -9517,6 +9517,15 @@
       "facebook": {
         "id": "1570074661623566"
       }
+    },
+    "insights_24h": {
+      "reach": 111,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 115,
+      "score": 0.0
     }
   },
   {
@@ -10020,14 +10029,21 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relatable corporate struggle where managers call after shift hours ruining personal time.\nEvergreen joke\nTemplate: Sad Sanjay Mishra by Luv Films",
-    "status": "approved",
+    "status": "posted",
     "angle": "manager calls after work hours",
     "media_path": "generated/meme_20261225_13.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261225_13.mp4",
     "telegram_message_id": 444,
     "approved_at": "2026-12-25T15:25:14+00:00",
-    "post_now": true,
-    "publish_attempts": 1
+    "post_now": false,
+    "publish_attempts": 1,
+    "posted_at": "2026-12-25T16:01:30+00:00",
+    "ig_media_id": "17947777506097542",
+    "crossposts": {
+      "facebook": {
+        "id": "1750520696649969"
+      }
+    }
   },
   {
     "id": "meme_20261225_14",
