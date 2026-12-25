@@ -5,7 +5,8 @@
     "errors": 0,
     "breaking": 0,
     "slots_done": [
-      "13:00"
+      "13:00",
+      "19:30"
     ],
     "batch_done": true,
     "notices": [
@@ -92,7 +93,7 @@
     711578861,
     711578862
   ],
-  "breaking_checked_at": "2026-12-25T13:00:40+00:00",
+  "breaking_checked_at": "2026-12-25T14:01:42+00:00",
   "breaking_terms": [
     "south africa vs bangladesh",
     "india women's national cricket team vs south africa women's national cricket team",
@@ -102,13 +103,13 @@
   ],
   "learned_pillars": {
     "bollywood_ott": 1.37,
-    "viral_trend": 1.02,
-    "festivals_seasons": 0.6,
-    "college": 1.8,
-    "tech_money": 0.87,
     "food": 0.63,
+    "college": 1.8,
     "office": 0.87,
-    "regional": 0.8
+    "regional": 0.8,
+    "tech_money": 0.87,
+    "viral_trend": 1.02,
+    "festivals_seasons": 0.6
   },
   "learned_reel_factor": 1.0,
   "previous_day": {
