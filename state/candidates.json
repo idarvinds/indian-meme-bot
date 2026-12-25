@@ -9759,7 +9759,7 @@
     "created_at": "2026-12-25T14:37:50+00:00",
     "kind": "reel",
     "pillar": "cricket",
-    "urgent": false,
+    "urgent": true,
     "timely": false,
     "topic": "Gully cricket tennis ball rules vs international cricket norms",
     "caption": "Pehli ball pe out hone wala rule international cricket me bhi hona chahiye tha yaar! 🏏😂\n\n#gullycricket #cricketlovers #desi #memes",
@@ -9783,11 +9783,20 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relates to the universal desi childhood and weekend cricket experience where gully rules completely contradict professional cricket rules.\nEvergreen joke\nTemplate: Happy London by Lord's Cricket Ground",
-    "status": "pending",
+    "status": "posted",
     "angle": "gully cricket vs the real thing",
     "media_path": "generated/meme_20261225_7.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261225_7.mp4",
-    "telegram_message_id": 434
+    "telegram_message_id": 434,
+    "approved_at": "2026-12-25T15:18:22+00:00",
+    "post_now": false,
+    "posted_at": "2026-12-25T15:19:53+00:00",
+    "ig_media_id": "18170947303495033",
+    "crossposts": {
+      "facebook": {
+        "id": "1534572005244867"
+      }
+    }
   },
   {
     "id": "meme_20261225_8",
@@ -9861,10 +9870,124 @@
     },
     "source_url": "https://www.aajkaal.in/business/stock-markets-banks-closed-due-to-christmas-stock-market-banks-mcx-will-be-closed-for-three-days-525340",
     "why_relevant": "Everyone is searching for year end holidays and long weekend break details\nGoogle trend: ছুটির দিন (200+ searches)\nHeadline: স্টক মার্কেট থেকে ব্যাঙ্ক, বড়দিন উপলক্ষে টানা কতদিন বন্ধ থাকবে? লম্বা ছুটির তালিকা প্রকাশ, দেখে নিন একনজরে\nTemplate: Merry Christmas Happy Holidays by funimagesvip\nSource: https://www.aajkaal.in/business/stock-markets-banks-closed-due-to-christmas-stock-market-banks-mcx-will-be-closed-for-three-days-525340",
-    "status": "pending",
+    "status": "approved",
     "angle": null,
     "media_path": "generated/meme_20261225_9.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261225_9.mp4",
-    "telegram_message_id": 436
+    "telegram_message_id": 436,
+    "approved_at": "2026-12-25T15:18:23+00:00"
+  },
+  {
+    "id": "meme_20261225_10",
+    "date": "2026-12-25",
+    "created_at": "2026-12-25T15:18:52+00:00",
+    "kind": "reel",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "exam night before syllabus completion panic",
+    "caption": "Pura semester chill karke raat ko enlightenment lene ka ghamand hai! Tag that one friend right now.\n\n#exam #collegelife #students #relatable #engineering",
+    "panel_text": [
+      "Me opening the textbook at night and realizing I know nothing"
+    ],
+    "hashtags": [
+      "#exam",
+      "#collegelife",
+      "#students",
+      "#relatable",
+      "#engineering"
+    ],
+    "template": {
+      "id": "giphy-s8HtKi61iZDy1qW6YX",
+      "name": "Exams Exam Season by AUF CCS",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media3.giphy.com/media/v1.Y2lkPTk4NTFiMGRkbGFvZ2x5NnVjanFvMzZjOHlxeWF1ZnY5Z2h3ZTVhcjVha3ViMnpndyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/s8HtKi61iZDy1qW6YX/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable panic of studying the entire syllabus one night before the exam\nEvergreen joke\nTemplate: Exams Exam Season by AUF CCS",
+    "status": "pending",
+    "angle": "exam night before",
+    "media_path": "generated/meme_20261225_10.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261225_10.mp4",
+    "telegram_message_id": 439
+  },
+  {
+    "id": "meme_20261225_11",
+    "date": "2026-12-25",
+    "created_at": "2026-12-25T15:19:03+00:00",
+    "kind": "reel",
+    "pillar": "viral_trend",
+    "urgent": false,
+    "timely": true,
+    "topic": "Assam CM Himanta Biswa Sarma on smartphone addiction and reducing screen time",
+    "caption": "Next second screen time warning pops up and reality hits hard.\n\n#screentime #relatable #phoneaddiction #memes",
+    "panel_text": [
+      "Me vowing to reduce screen time after seeing politician news"
+    ],
+    "hashtags": [
+      "#screentime",
+      "#relatable",
+      "#phoneaddiction",
+      "#memes"
+    ],
+    "template": {
+      "id": "giphy-f0Q8RcbN3e48NT6XAK",
+      "name": "Wifi Beta",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media3.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMGcwMm53MWRhNXJzb2hmNHZkMjFkdXNqazFpYmNpbGFkZmpmd2FncSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/f0Q8RcbN3e48NT6XAK/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": {
+      "title": "Assam CM Himanta Biswa Sarma reacts to Harsh Goenka’s post on smartphone addiction, says he’ll cut his own screentime | Trending - Hindustan Times",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPek9od3M4T3hwMTBjWkxGOGx1X1Q3MVJrX2x0SHZrVzlxRXo2eTB0RHZHUEpicEVUcm5NZmp3SkVMTDIxa28yMFhud01NUXZEYVJtME11QVNKTDlmVzlxY2t3MFFEbHF2SXZCXzZYZFNEbzJVZzJ3STdMdUlnQjNTTGR1c2l0aGdSa0c5X2pNUTZkY0ZWRlplV2ViS1Zvai1sOFRjYTBuMUNRTG1xVWFnMjlET3pYMUFGOUhrc3ItM2twWTdRNGlUb1FUckFVMHR5dEh1Z244M2RCaEZSZVpLcjlnSnVJdE03cDdTazNvV0tuWlV6WDl6QWVSLVI2QnFWMGZURWY1TkdpVFBIcUHSAY4CQVVfeXFMT3pPaHdzOE94cDEwY1pMRjhsdV9UNzFSa19sdEh2a1c5cUV6NnkwdER2R1BKYnBFVHJuTWZqd0pFTEwyMWtvMjBYbndNTVF2RGFSbTBNdUFTSkw5Zlc5cWNrdzBRRGxxdkl2Ql82WGRTRG8yVWcyd0k3THVJZ0IzU0xkdXNpdGhnUmtHOV9qTVE2ZGNGVkZaZVdlYktWb2otbDhUY2EwbjFDUUxtcVVhZzI5RE96WDFBRjlIa3NyLTNrcFk3UTRpVG9RVHJBVTB0eXRIdWduODNkQmhGUmVaS3I5Z0p1SXRNN3A3U2szb1dLblpVelg5ekFlUi1SNkJxVjBmVEVmNU5HaVRQSHFB?oc=5",
+      "feed": "viral_news"
+    },
+    "source_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPek9od3M4T3hwMTBjWkxGOGx1X1Q3MVJrX2x0SHZrVzlxRXo2eTB0RHZHUEpicEVUcm5NZmp3SkVMTDIxa28yMFhud01NUXZEYVJtME11QVNKTDlmVzlxY2t3MFFEbHF2SXZCXzZYZFNEbzJVZzJ3STdMdUlnQjNTTGR1c2l0aGdSa0c5X2pNUTZkY0ZWRlplV2ViS1Zvai1sOFRjYTBuMUNRTG1xVWFnMjlET3pYMUFGOUhrc3ItM2twWTdRNGlUb1FUckFVMHR5dEh1Z244M2RCaEZSZVpLcjlnSnVJdE03cDdTazNvV0tuWlV6WDl6QWVSLVI2QnFWMGZURWY1TkdpVFBIcUHSAY4CQVVfeXFMT3pPaHdzOE94cDEwY1pMRjhsdV9UNzFSa19sdEh2a1c5cUV6NnkwdER2R1BKYnBFVHJuTWZqd0pFTEwyMWtvMjBYbndNTVF2RGFSbTBNdUFTSkw5Zlc5cWNrdzBRRGxxdkl2Ql82WGRTRG8yVWcyd0k3THVJZ0IzU0xkdXNpdGhnUmtHOV9qTVE2ZGNGVkZaZVdlYktWb2otbDhUY2EwbjFDUUxtcVVhZzI5RE96WDFBRjlIa3NyLTNrcFk3UTRpVG9RVHJBVTB0eXRIdWduODNkQmhGUmVaS3I5Z0p1SXRNN3A3U2szb1dLblpVelg5ekFlUi1SNkJxVjBmVEVmNU5HaVRQSHFB?oc=5",
+    "why_relevant": "High viral traction around public figures talking about smartphone addiction and cutting down daily screen time.\nHeadline: Assam CM Himanta Biswa Sarma reacts to Harsh Goenka’s post on smartphone addiction, says he’ll cut his own screentime | Trending - Hindustan Times\nTemplate: Wifi Beta\nSource: https://news.google.com/rss/articles/CBMijgJBVV95cUxPek9od3M4T3hwMTBjWkxGOGx1X1Q3MVJrX2x0SHZrVzlxRXo2eTB0RHZHUEpicEVUcm5NZmp3SkVMTDIxa28yMFhud01NUXZEYVJtME11QVNKTDlmVzlxY2t3MFFEbHF2SXZCXzZYZFNEbzJVZzJ3STdMdUlnQjNTTGR1c2l0aGdSa0c5X2pNUTZkY0ZWRlplV2ViS1Zvai1sOFRjYTBuMUNRTG1xVWFnMjlET3pYMUFGOUhrc3ItM2twWTdRNGlUb1FUckFVMHR5dEh1Z244M2RCaEZSZVpLcjlnSnVJdE03cDdTazNvV0tuWlV6WDl6QWVSLVI2QnFWMGZURWY1TkdpVFBIcUHSAY4CQVVfeXFMT3pPaHdzOE94cDEwY1pMRjhsdV9UNzFSa19sdEh2a1c5cUV6NnkwdER2R1BKYnBFVHJuTWZqd0pFTEwyMWtvMjBYbndNTVF2RGFSbTBNdUFTSkw5Zlc5cWNrdzBRRGxxdkl2Ql82WGRTRG8yVWcyd0k3THVJZ0IzU0xkdXNpdGhnUmtHOV9qTVE2ZGNGVkZaZVdlYktWb2otbDhUY2EwbjFDUUxtcVVhZzI5RE96WDFBRjlIa3NyLTNrcFk3UTRpVG9RVHJBVTB0eXRIdWduODNkQmhGUmVaS3I5Z0p1SXRNN3A3U2szb1dLblpVelg5ekFlUi1SNkJxVjBmVEVmNU5HaVRQSHFB?oc=5",
+    "status": "pending",
+    "angle": null,
+    "media_path": "generated/meme_20261225_11.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261225_11.mp4",
+    "telegram_message_id": 440
+  },
+  {
+    "id": "meme_20261225_12",
+    "date": "2026-12-25",
+    "created_at": "2026-12-25T15:19:10+00:00",
+    "kind": "reel",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "Desi in-laws visiting home unannounced",
+    "caption": "Pura ghar ek sec mein clean karna padta hai bhai! Tag that friend.\n\n#family #relatives #humour #desi",
+    "panel_text": [
+      "Jab sasur ji bina bataye achanak ghar aa jayein aur aapka room dekhein"
+    ],
+    "hashtags": [
+      "#family",
+      "#relatives",
+      "#humour",
+      "#desi"
+    ],
+    "template": {
+      "id": "giphy-yt3qfhUlvH9rClKoah",
+      "name": "Mahesh Babu Wow",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkazFmN3E2ZTlycTJzY3JnNmp5aDhoaW9qcWZzOXljdWxxbmRqbmt2ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/yt3qfhUlvH9rClKoah/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable Indian family situation involving in-laws and unexpected visits, highly engaging for the audience.\nEvergreen joke\nTemplate: Mahesh Babu Wow",
+    "status": "pending",
+    "angle": "in-laws",
+    "media_path": "generated/meme_20261225_12.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261225_12.mp4",
+    "telegram_message_id": 441
   }
 ]
