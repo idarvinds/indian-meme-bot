@@ -9996,7 +9996,7 @@
     "created_at": "2026-12-25T15:23:55+00:00",
     "kind": "reel",
     "pillar": "office",
-    "urgent": false,
+    "urgent": true,
     "timely": false,
     "topic": "manager calls after work hours",
     "caption": "Weekend mood destroyed in one incoming call\n\n#corporatelife #officememes #relatable #weekendvibes",
@@ -10020,11 +10020,14 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relatable corporate struggle where managers call after shift hours ruining personal time.\nEvergreen joke\nTemplate: Sad Sanjay Mishra by Luv Films",
-    "status": "pending",
+    "status": "approved",
     "angle": "manager calls after work hours",
     "media_path": "generated/meme_20261225_13.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261225_13.mp4",
-    "telegram_message_id": 444
+    "telegram_message_id": 444,
+    "approved_at": "2026-12-25T15:25:14+00:00",
+    "post_now": true,
+    "publish_attempts": 1
   },
   {
     "id": "meme_20261225_14",
