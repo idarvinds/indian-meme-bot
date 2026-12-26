@@ -103,15 +103,15 @@
     "शीत लहर"
   ],
   "learned_pillars": {
-    "family": 0.8,
     "viral_trend": 1.03,
-    "college": 1.8,
+    "office": 1.0,
+    "tech_money": 0.88,
     "festivals_seasons": 0.6,
     "bollywood_ott": 1.38,
-    "tech_money": 0.88,
-    "food": 0.63,
+    "family": 0.8,
     "regional": 0.8,
-    "office": 1.0
+    "college": 1.8,
+    "food": 0.63
   },
   "learned_reel_factor": 1.0,
   "previous_day": {
