@@ -8447,6 +8447,9 @@
     },
     "insights_24h": {
       "error": "Instagram insights failed (HTTP 400): Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+    },
+    "insights_72h": {
+      "error": "Instagram insights failed (HTTP 400): Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
     }
   },
   {
@@ -10114,6 +10117,15 @@
       "facebook": {
         "id": "1750520696649969"
       }
+    },
+    "insights_24h": {
+      "reach": 111,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 125,
+      "score": 9.01
     }
   },
   {
