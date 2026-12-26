@@ -10549,5 +10549,48 @@
     "media_path": "generated/meme_20261226_10.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261226_10.mp4",
     "telegram_message_id": 461
+  },
+  {
+    "id": "meme_20261226_11",
+    "date": "2026-12-26",
+    "created_at": "2026-12-26T15:40:38+00:00",
+    "kind": "image",
+    "pillar": "viral_trend",
+    "urgent": true,
+    "timely": true,
+    "topic": "Weather tomorrow search spike during unexpected rains",
+    "caption": "Plan banao mat bas weather check karo dosto.\n\n#weather #monsoon #trending #relatable",
+    "panel_text": [
+      "Checking weather tomorrow when trip is planned"
+    ],
+    "hashtags": [
+      "#weather",
+      "#monsoon",
+      "#trending",
+      "#relatable"
+    ],
+    "template": {
+      "id": "imt-28710",
+      "name": "Donny Savage In A White Suit",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/donny-savage-in-a-white-suit.jpg",
+      "added": "2023-02-26",
+      "source": "indianmemetemplates.com, added 2023-02-26"
+    },
+    "source": {
+      "title": "Vaishno Devi Yatra temporarily suspended due to inclement weather",
+      "link": "https://government.economictimes.indiatimes.com/news/governance/vaishno-devi-yatra-temporarily-suspended-due-to-inclement-weather/137054717",
+      "feed": "google_trends",
+      "trend": "weather tomorrow",
+      "traffic": 200000
+    },
+    "source_url": "https://government.economictimes.indiatimes.com/news/governance/vaishno-devi-yatra-temporarily-suspended-due-to-inclement-weather/137054717",
+    "why_relevant": "Google trends show massive searches for weather tomorrow as people prep for unexpected weather changes.\nGoogle trend: weather tomorrow (200,000+ searches)\nHeadline: Vaishno Devi Yatra temporarily suspended due to inclement weather\nTemplate: Donny Savage In A White Suit\nSource: https://government.economictimes.indiatimes.com/news/governance/vaishno-devi-yatra-temporarily-suspended-due-to-inclement-weather/137054717",
+    "status": "pending",
+    "angle": null,
+    "media_path": "generated/meme_20261226_11.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261226_11.jpg",
+    "telegram_message_id": 462
   }
 ]
