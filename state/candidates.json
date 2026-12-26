@@ -10604,5 +10604,48 @@
     "media_path": "generated/meme_20261226_11.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261226_11.jpg",
     "telegram_message_id": 462
+  },
+  {
+    "id": "meme_20261226_12",
+    "date": "2026-12-26",
+    "created_at": "2026-12-26T16:50:53+00:00",
+    "kind": "image",
+    "pillar": "viral_trend",
+    "urgent": true,
+    "timely": true,
+    "topic": "South Africa vs India T20I series excitement and match night planning",
+    "caption": "Aise doston ke sath match dekhna hi padta hai bhai. Tag your cricket buddy now.\n\n#indvsa #cricketfever #desi #matchday",
+    "panel_text": [
+      "Jab dost bole match ke din sabhi snacks ka bill tum hi doge"
+    ],
+    "hashtags": [
+      "#indvsa",
+      "#cricketfever",
+      "#desi",
+      "#matchday"
+    ],
+    "template": {
+      "id": "imt-42003",
+      "name": "Gareeb ki majburi nahi samajhte ye log",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Gareeb-ki-majburi-nahi-samajhte-ye-log.webp",
+      "added": "2025-05-18",
+      "source": "indianmemetemplates.com, added 2025-05-18"
+    },
+    "source": {
+      "title": "South Africa lose duo to injury on eve of India T20I series",
+      "link": "https://www.icc-cricket.com/news/south-africa-lose-duo-to-injury-on-eve-of-india-t20i-series",
+      "feed": "google_trends",
+      "trend": "south africa vs india",
+      "traffic": 200000
+    },
+    "source_url": "https://www.icc-cricket.com/news/south-africa-lose-duo-to-injury-on-eve-of-india-t20i-series",
+    "why_relevant": "High search volume on google trends for india cricket series\nGoogle trend: south africa vs india (200,000+ searches)\nHeadline: South Africa lose duo to injury on eve of India T20I series\nTemplate: Gareeb ki majburi nahi samajhte ye log\nSource: https://www.icc-cricket.com/news/south-africa-lose-duo-to-injury-on-eve-of-india-t20i-series",
+    "status": "pending",
+    "angle": null,
+    "media_path": "generated/meme_20261226_12.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261226_12.jpg",
+    "telegram_message_id": 464
   }
 ]
