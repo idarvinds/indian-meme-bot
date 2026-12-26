@@ -8636,6 +8636,15 @@
       "saved": 0,
       "views": 124,
       "score": 0.0
+    },
+    "insights_72h": {
+      "reach": 108,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 124,
+      "score": 0.0
     }
   },
   {
@@ -9769,6 +9778,15 @@
       "facebook": {
         "id": "1182222281065595"
       }
+    },
+    "insights_24h": {
+      "reach": 108,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 126,
+      "score": 0.0
     }
   },
   {
@@ -9888,12 +9906,20 @@
     },
     "source_url": "https://www.aajkaal.in/business/stock-markets-banks-closed-due-to-christmas-stock-market-banks-mcx-will-be-closed-for-three-days-525340",
     "why_relevant": "Everyone is searching for year end holidays and long weekend break details\nGoogle trend: ছুটির দিন (200+ searches)\nHeadline: স্টক মার্কেট থেকে ব্যাঙ্ক, বড়দিন উপলক্ষে টানা কতদিন বন্ধ থাকবে? লম্বা ছুটির তালিকা প্রকাশ, দেখে নিন একনজরে\nTemplate: Merry Christmas Happy Holidays by funimagesvip\nSource: https://www.aajkaal.in/business/stock-markets-banks-closed-due-to-christmas-stock-market-banks-mcx-will-be-closed-for-three-days-525340",
-    "status": "approved",
+    "status": "posted",
     "angle": null,
     "media_path": "generated/meme_20261225_9.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261225_9.mp4",
     "telegram_message_id": 436,
-    "approved_at": "2026-12-25T15:18:23+00:00"
+    "approved_at": "2026-12-25T15:18:23+00:00",
+    "posted_at": "2026-12-26T07:31:59+00:00",
+    "ig_media_id": "18103341437470791",
+    "post_now": false,
+    "crossposts": {
+      "facebook": {
+        "id": "1197764586094096"
+      }
+    }
   },
   {
     "id": "meme_20261225_10",

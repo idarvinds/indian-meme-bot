@@ -4,7 +4,9 @@
     "generated": 6,
     "errors": 0,
     "breaking": 0,
-    "slots_done": [],
+    "slots_done": [
+      "13:00"
+    ],
     "batch_done": true,
     "notices": []
   },
@@ -103,15 +105,15 @@
     "शीत लहर"
   ],
   "learned_pillars": {
-    "viral_trend": 1.03,
-    "office": 1.0,
-    "tech_money": 0.88,
+    "tech_money": 0.9,
+    "viral_trend": 1.05,
     "festivals_seasons": 0.6,
-    "bollywood_ott": 1.38,
-    "family": 0.8,
-    "regional": 0.8,
     "college": 1.8,
-    "food": 0.63
+    "bollywood_ott": 1.24,
+    "family": 0.8,
+    "food": 0.64,
+    "regional": 0.8,
+    "office": 1.02
   },
   "learned_reel_factor": 1.0,
   "previous_day": {
