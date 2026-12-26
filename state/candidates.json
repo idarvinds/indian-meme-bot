@@ -10218,11 +10218,12 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Evergreen relatable desi family experience focusing on PTM season terror and homework dread.\nEvergreen joke\nTemplate: Gujarati Gujju by Parle Patel",
-    "status": "pending",
+    "status": "superseded",
     "angle": "kids homework and PTMs",
     "media_path": "generated/meme_20261226_2.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261226_2.mp4",
-    "telegram_message_id": 449
+    "telegram_message_id": 449,
+    "decided_at": "2026-12-26T07:57:28+00:00"
   },
   {
     "id": "meme_20261226_3",
@@ -10369,5 +10370,41 @@
     "media_path": "generated/meme_20261226_6.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261226_6.mp4",
     "telegram_message_id": 453
+  },
+  {
+    "id": "meme_20261226_7",
+    "date": "2026-12-26",
+    "created_at": "2026-12-26T07:58:08+00:00",
+    "kind": "reel",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "Desi parents comparing report cards or life choices with Sharma ji ka beta",
+    "caption": "Padosi ki taarif sunn ke humara mental balance hhil jata hai! Tag your childhood rival.\n\n#DesiMemes #SharmaJiKaBeta #Relatable #FamilyLife\n\n#DesiMemes #SharmaJiKaBeta #Relatable #FamilyLife",
+    "panel_text": [
+      "Jab mummy bolti hai ki sharma ji ka beta toh videsh me settle ho gaya"
+    ],
+    "hashtags": [
+      "#DesiMemes",
+      "#SharmaJiKaBeta",
+      "#Relatable",
+      "#FamilyLife"
+    ],
+    "template": {
+      "id": "giphy-wM9KFK7R9bnNMPWAps",
+      "name": "Gujarati Gujju by Parle Patel",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media1.giphy.com/media/v1.Y2lkPTk4NTFiMGRkazFmN3E2ZTlycTJzY3JnNmp5aDhoaW9qcWZzOXljdWxxbmRqbmt2ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/wM9KFK7R9bnNMPWAps/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Evergreen relatable family dynamic where every Indian household compares achievements with neighbours.\nEvergreen joke\nTemplate: Gujarati Gujju by Parle Patel",
+    "status": "pending",
+    "angle": null,
+    "media_path": "generated/meme_20261226_7.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261226_7.mp4",
+    "telegram_message_id": 454
   }
 ]
