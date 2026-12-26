@@ -8790,6 +8790,15 @@
       "saved": 0,
       "views": 131,
       "score": 9.01
+    },
+    "insights_72h": {
+      "reach": 111,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 131,
+      "score": 9.01
     }
   },
   {
@@ -9742,6 +9751,15 @@
       "facebook": {
         "id": "2159321064700298"
       }
+    },
+    "insights_24h": {
+      "reach": 105,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 119,
+      "score": 0.0
     }
   },
   {
@@ -10415,5 +10433,112 @@
     "media_path": "generated/meme_20261226_7.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261226_7.mp4",
     "telegram_message_id": 454
+  },
+  {
+    "id": "meme_20261226_8",
+    "date": "2026-12-26",
+    "created_at": "2026-12-26T14:02:14+00:00",
+    "kind": "reel",
+    "pillar": "office",
+    "urgent": false,
+    "timely": false,
+    "topic": "Office team outing attendance and HR pressure",
+    "caption": "HR: Team bonding is compulsory! \nMe on weekend: Pplease let me live in peace...\n\n#officelife #corporate #corporatememes #relatable",
+    "panel_text": [
+      "Me trying to escape the mandatory office team outing on Saturday"
+    ],
+    "hashtags": [
+      "#officelife",
+      "#corporate",
+      "#corporatememes",
+      "#relatable"
+    ],
+    "template": {
+      "id": "giphy-3otPoHINw8vEfRNBJu",
+      "name": "Jolly Llb Bollywood",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media3.giphy.com/media/v1.Y2lkPTk4NTFiMGRkZTRha3A3bWl1ZzFtNzc3MHUxcmM5c2I0YWVyNDM3cWh3MjQ1eDZqaCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3otPoHINw8vEfRNBJu/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to office team building events where HR forces everyone to attend mandatory fun activities.\nEvergreen joke\nTemplate: Jolly Llb Bollywood",
+    "status": "pending",
+    "angle": "team outings and office parties",
+    "media_path": "generated/meme_20261226_8.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261226_8.mp4",
+    "telegram_message_id": 459
+  },
+  {
+    "id": "meme_20261226_9",
+    "date": "2026-12-26",
+    "created_at": "2026-12-26T14:02:21+00:00",
+    "kind": "reel",
+    "pillar": "food",
+    "urgent": false,
+    "timely": false,
+    "topic": "Regional food rivalry between Mumbai Vada Pav and Delhi Chole Bhature",
+    "caption": "Bhai emotion alag hai par taste ki baat mat karo! Tag that one friend who starts this debate daily. #StreetFood #FoodFight #DesiMemes\n\n#StreetFood #FoodFight #DesiMemes",
+    "panel_text": [
+      "When a Mumbaikar tries to explain why Vada Pav beats Delhi Chole Bhature"
+    ],
+    "hashtags": [
+      "#StreetFood",
+      "#FoodFight",
+      "#DesiMemes"
+    ],
+    "template": {
+      "id": "giphy-qOcEtX4M3qjzYAh5Y2",
+      "name": "India Indian Food",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media3.giphy.com/media/v1.Y2lkPTk4NTFiMGRkb25zaTVsdmV3bDUzNmFubWtzazNwMm1rMG1sMmI0enZ6dmZ2MDdibSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/qOcEtX4M3qjzYAh5Y2/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the eternal desi debate on whose street food reigns supreme.\nEvergreen joke\nTemplate: India Indian Food",
+    "status": "pending",
+    "angle": "regional food rivalries",
+    "media_path": "generated/meme_20261226_9.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261226_9.mp4",
+    "telegram_message_id": 460
+  },
+  {
+    "id": "meme_20261226_10",
+    "date": "2026-12-26",
+    "created_at": "2026-12-26T14:02:29+00:00",
+    "kind": "reel",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": false,
+    "topic": "Bollywood casting actors in biopics who look nothing like the original legend",
+    "caption": "Audience: Thoda toh resemblance rakh lete bhai! \nBollywood casting department: No logic, only vibes.\n\n#bollywood #mumbai #filmy #memes",
+    "panel_text": [
+      "Directors casting a tall, fit star to play a quiet scientist or a historical poet"
+    ],
+    "hashtags": [
+      "#bollywood",
+      "#mumbai",
+      "#filmy",
+      "#memes"
+    ],
+    "template": {
+      "id": "giphy-l2YWxmumMFiRq8isM",
+      "name": "deepika padukone bollywood",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkeHh3aDF0MnM1cDVmaWdmendnYmp0eWI1eHlqbDM0bG94cGIweGo2cCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l2YWxmumMFiRq8isM/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Evergreen meme about Bollywood's obsession with random casting choices for biopics and historical dramas.\nEvergreen joke\nTemplate: deepika padukone bollywood",
+    "status": "pending",
+    "angle": "remakes and sequels nobody asked for",
+    "media_path": "generated/meme_20261226_10.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261226_10.mp4",
+    "telegram_message_id": 461
   }
 ]
