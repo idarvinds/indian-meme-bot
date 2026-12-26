@@ -97,7 +97,7 @@
     711578868,
     711578869
   ],
-  "breaking_checked_at": "2026-12-26T11:10:40+00:00",
+  "breaking_checked_at": "2026-12-26T12:20:38+00:00",
   "breaking_terms": [
     "south africa vs bangladesh",
     "india women's national cricket team vs south africa women's national cricket team",
@@ -106,15 +106,15 @@
     "शीत लहर"
   ],
   "learned_pillars": {
+    "family": 0.8,
+    "office": 1.02,
+    "college": 1.8,
     "tech_money": 0.9,
+    "food": 0.64,
     "viral_trend": 1.05,
     "festivals_seasons": 0.6,
-    "college": 1.8,
     "bollywood_ott": 1.24,
-    "family": 0.8,
-    "food": 0.64,
-    "regional": 0.8,
-    "office": 1.02
+    "regional": 0.8
   },
   "learned_reel_factor": 1.0,
   "previous_day": {
