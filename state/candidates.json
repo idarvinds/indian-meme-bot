@@ -10658,5 +10658,227 @@
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261226_12.jpg",
     "telegram_message_id": 464,
     "approved_at": "2026-12-26T18:08:16+00:00"
+  },
+  {
+    "id": "meme_20261227_1",
+    "date": "2026-12-27",
+    "created_at": "2026-12-27T02:30:37+00:00",
+    "kind": "reel",
+    "pillar": "tech_money",
+    "urgent": false,
+    "timely": false,
+    "topic": "Salary day excitement turning to zero balance at month end",
+    "caption": "Paisa aaya aur kab gaya pata hi nahi chala!\n\n#salary #relatable #memes #money",
+    "panel_text": [
+      "Bank balance on salary day vs three days later"
+    ],
+    "hashtags": [
+      "#salary",
+      "#relatable",
+      "#memes",
+      "#money"
+    ],
+    "template": {
+      "id": "giphy-l2YWxEf0mKb77jcWc",
+      "name": "Jolly Llb Money",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media4.giphy.com/media/v1.Y2lkPTk4NTFiMGRkdXYxempscmxqanhpd3BpdTJrMjlndmxjc3lhMXZ0Z3pzaGhvczBmdCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l2YWxEf0mKb77jcWc/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates directly to the universal desi office-goer and student experience of receiving salary and watching bank balance vanish instantly.\nEvergreen joke\nTemplate: Jolly Llb Money",
+    "status": "pending",
+    "angle": "salary day vs month end",
+    "media_path": "generated/meme_20261227_1.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261227_1.mp4",
+    "telegram_message_id": 466
+  },
+  {
+    "id": "meme_20261227_2",
+    "date": "2026-12-27",
+    "created_at": "2026-12-27T02:30:43+00:00",
+    "kind": "reel",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "Desi parents turning the phone volume to maximum while watching WhatsApp videos in public",
+    "caption": "Pure panic mode trying to mute it before everyone looks. Tag that tech-expert dad!\n\n#relatable #desi #parents #whatsapp",
+    "panel_text": [
+      "When papa plays a WhatsApp forward in full volume at a family dinner"
+    ],
+    "hashtags": [
+      "#relatable",
+      "#desi",
+      "#parents",
+      "#whatsapp"
+    ],
+    "template": {
+      "id": "giphy-CjmNTZKKRTXBznqu7f",
+      "name": "Family Smiling by CstoneToledo",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media1.giphy.com/media/v1.Y2lkPTk4NTFiMGRkczlic3VuYTVreHdpZDVhaXFmcWE5eDEwamc3cDB1N3Eybms0cnNxZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/CjmNTZKKRTXBznqu7f/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Parents using smartphones at full volume in public is a universal Indian household experience across generations.\nEvergreen joke\nTemplate: Family Smiling by CstoneToledo",
+    "status": "pending",
+    "angle": "parents vs technology",
+    "media_path": "generated/meme_20261227_2.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261227_2.mp4",
+    "telegram_message_id": 467
+  },
+  {
+    "id": "meme_20261227_3",
+    "date": "2026-12-27",
+    "created_at": "2026-12-27T02:30:49+00:00",
+    "kind": "reel",
+    "pillar": "regional",
+    "urgent": false,
+    "timely": false,
+    "topic": "Trying to order South Indian food in North India and getting completely lost in translation",
+    "caption": "Pols aa gyi pols... dosa ke naam pe kuch aur hi mil gaya bhai!\n\n#relatable #desi #foodie #humor",
+    "panel_text": [
+      "Jab aap North me dosa mangte ho aur wo puchte hain 'kaun sa masala?'"
+    ],
+    "hashtags": [
+      "#relatable",
+      "#desi",
+      "#foodie",
+      "#humor"
+    ],
+    "template": {
+      "id": "giphy-GdPA2AtCNjKCMz9nuk",
+      "name": "Sunny Deol Dance by Zee Studios",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media3.giphy.com/media/v1.Y2lkPTk4NTFiMGRkOGpreWgxZmI0Z2EwaHRpZHdpaGgzaTYzYXBxZjN5eWZhMjg1Y3BzZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/GdPA2AtCNjKCMz9nuk/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable and affectionate regional humor highlighting cute language mix-ups across states.\nEvergreen joke\nTemplate: Sunny Deol Dance by Zee Studios",
+    "status": "pending",
+    "angle": "language mix-ups",
+    "media_path": "generated/meme_20261227_3.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261227_3.mp4",
+    "telegram_message_id": 468
+  },
+  {
+    "id": "meme_20261227_4",
+    "date": "2026-12-27",
+    "created_at": "2026-12-27T02:30:56+00:00",
+    "kind": "reel",
+    "pillar": "viral_trend",
+    "urgent": false,
+    "timely": true,
+    "topic": "Shah Rukh Khan King movie scene controversy and explanation",
+    "caption": "Only intention was to entertain you guys, pr salary slip dekh ke mummy ka reaction kuch aur hi tha! 💀\n\n#srk #king #relatable #desimeme",
+    "panel_text": [
+      "Me explaining to mummy why I accidentally spent entire pocket money on weekend movies"
+    ],
+    "hashtags": [
+      "#srk",
+      "#king",
+      "#relatable",
+      "#desimeme"
+    ],
+    "template": {
+      "id": "giphy-UIWBwzMYNaJAQ7hrsb",
+      "name": "Stressed Oh No by Amazon MX Player",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media0.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMGcwMm53MWRhNXJzb2hmNHZkMjFkdXNqazFpYmNpbGFkZmpmd2FncSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/UIWBwzMYNaJAQ7hrsb/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": {
+      "title": "Durga Puja pandal scene cut from King after controversy, SRK says, ‘Only intention was to entertain you’",
+      "link": "https://indianexpress.com/article/entertainment/bollywood/durga-puja-pandal-scene-cut-from-srk-starrer-king-after-controversy-11022220/",
+      "feed": "google_trends",
+      "trend": "shah rukh khan king movie",
+      "traffic": 2000
+    },
+    "source_url": "https://indianexpress.com/article/entertainment/bollywood/durga-puja-pandal-scene-cut-from-srk-starrer-king-after-controversy-11022220/",
+    "why_relevant": "SRK's movie King and its scene controversy is trending high across search trends in India.\nGoogle trend: shah rukh khan king movie (2,000+ searches)\nHeadline: Durga Puja pandal scene cut from King after controversy, SRK says, ‘Only intention was to entertain you’\nTemplate: Stressed Oh No by Amazon MX Player\nSource: https://indianexpress.com/article/entertainment/bollywood/durga-puja-pandal-scene-cut-from-srk-starrer-king-after-controversy-11022220/",
+    "status": "pending",
+    "angle": null,
+    "media_path": "generated/meme_20261227_4.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261227_4.mp4",
+    "telegram_message_id": 469
+  },
+  {
+    "id": "meme_20261227_5",
+    "date": "2026-12-27",
+    "created_at": "2026-12-27T02:31:01+00:00",
+    "kind": "reel",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "College semester results and marks comparison with friends",
+    "caption": "Aise doston pe bharosa karna hi sabse badi galti hai\n\n#collegelife #engineering #hosteldiaries #exams",
+    "panel_text": [
+      "Jab dost bol raha tha kuch nahi padha aur GPA tera hi top aa gaya"
+    ],
+    "hashtags": [
+      "#collegelife",
+      "#engineering",
+      "#hosteldiaries",
+      "#exams"
+    ],
+    "template": {
+      "id": "giphy-l3fZIzK6O77li4Tew",
+      "name": "Student Of The Year Bollywood by bypriyashah",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media0.giphy.com/media/v1.Y2lkPTk4NTFiMGRkOXpydDUwN3Nsb2x1cjNxOGhzd213dHVsams2MGhycW9venhveno2dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l3fZIzK6O77li4Tew/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates directly to the student experience of comparing exam results and GPA with hostel friends.\nEvergreen joke\nTemplate: Student Of The Year Bollywood by bypriyashah",
+    "status": "pending",
+    "angle": "results and marks comparison",
+    "media_path": "generated/meme_20261227_5.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261227_5.mp4",
+    "telegram_message_id": 470
+  },
+  {
+    "id": "meme_20261227_6",
+    "date": "2026-12-27",
+    "created_at": "2026-12-27T02:31:08+00:00",
+    "kind": "reel",
+    "pillar": "food",
+    "urgent": false,
+    "timely": false,
+    "topic": "Gym bros discussing daily protein intake and ghar ka khana",
+    "caption": "Mummy ka response hamesha egg bhurji ya paneer pe hi aake rukta hai bhai\n\n#gymlife #protein #desimemes #foodie",
+    "panel_text": [
+      "Me explaining to mom why dal chawal wont hit my daily protein goals"
+    ],
+    "hashtags": [
+      "#gymlife",
+      "#protein",
+      "#desimemes",
+      "#foodie"
+    ],
+    "template": {
+      "id": "giphy-UwG6QMgfV26cyafNGy",
+      "name": "Saurabh Shukla Coffee by JollyLLB3",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media4.giphy.com/media/v1.Y2lkPTk4NTFiMGRkeWFia3gxZWI1bTV1OXpyYmV5eXFyNWR5aDVkeXpod2p0cTN2MmJnYSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/UwG6QMgfV26cyafNGy/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable take on gym culture colliding with traditional desi household food\nEvergreen joke\nTemplate: Saurabh Shukla Coffee by JollyLLB3",
+    "status": "pending",
+    "angle": "gym and protein culture",
+    "media_path": "generated/meme_20261227_6.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261227_6.mp4",
+    "telegram_message_id": 471
   }
 ]
