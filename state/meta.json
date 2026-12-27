@@ -111,16 +111,16 @@
     "south africa vs india"
   ],
   "learned_pillars": {
-    "viral_trend": 1.08,
-    "regional": 0.8,
     "college": 1.8,
-    "food": 0.66,
-    "bollywood_ott": 1.29,
+    "regional": 0.8,
+    "office": 0.75,
+    "viral_trend": 1.01,
     "cricket": 0.96,
-    "tech_money": 0.93,
+    "tech_money": 0.94,
     "family": 0.8,
+    "food": 0.67,
     "festivals_seasons": 0.6,
-    "office": 0.74
+    "bollywood_ott": 1.3
   },
   "learned_reel_factor": 1.0,
   "previous_day": {
