@@ -6,11 +6,13 @@
     "breaking": 1,
     "slots_done": [
       "13:00",
-      "19:30"
+      "19:30",
+      "21:30"
     ],
     "batch_done": true,
     "notices": [
-      "queue_low"
+      "queue_low",
+      "empty_21:30"
     ]
   },
   "seen_updates": [
@@ -103,7 +105,7 @@
     711578871,
     711578872
   ],
-  "breaking_checked_at": "2026-12-27T14:50:36+00:00",
+  "breaking_checked_at": "2026-12-27T16:00:41+00:00",
   "breaking_terms": [
     "south africa vs bangladesh",
     "india women's national cricket team vs south africa women's national cricket team",
