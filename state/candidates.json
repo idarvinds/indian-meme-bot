@@ -10915,5 +10915,48 @@
     "media_path": "generated/meme_20261227_6.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261227_6.mp4",
     "telegram_message_id": 471
+  },
+  {
+    "id": "meme_20261227_7",
+    "date": "2026-12-27",
+    "created_at": "2026-12-27T13:40:45+00:00",
+    "kind": "image",
+    "pillar": "viral_trend",
+    "urgent": true,
+    "timely": true,
+    "topic": "India vs Sri Lanka T20 match live score tracking during office hours",
+    "caption": "Boss ko lagta hai excel sheet chal rahi hai, par asli tension toh powerplay mein hai! Tag that friend who does this.\n\n#cricket #indvsl #office #memes",
+    "panel_text": [
+      "Pretending to work seriously while checking live match score every ten seconds"
+    ],
+    "hashtags": [
+      "#cricket",
+      "#indvsl",
+      "#office",
+      "#memes"
+    ],
+    "template": {
+      "id": "imt-30166",
+      "name": "Baat to sahi hai",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Baat-toh-sahi-hai.jpg",
+      "added": "2023-06-07",
+      "source": "indianmemetemplates.com, added 2023-06-07"
+    },
+    "source": {
+      "title": "Cricbuzz Live: India vs Sri Lanka, 3rd T20I | Pre-match show",
+      "link": "https://www.cricbuzz.com/cricket-videos/226453/cricbuzz-live-india-vs-sri-lanka-3rd-t20i-pre-match-show",
+      "feed": "google_trends",
+      "trend": "india national cricket team vs sri lanka national cricket team match scorecard",
+      "traffic": 200000
+    },
+    "source_url": "https://www.cricbuzz.com/cricket-videos/226453/cricbuzz-live-india-vs-sri-lanka-3rd-t20i-pre-match-show",
+    "why_relevant": "Massive Google search spike for India vs Sri Lanka cricket match scorecard today across the country.\nGoogle trend: india national cricket team vs sri lanka national cricket team match scorecard (200,000+ searches)\nHeadline: Cricbuzz Live: India vs Sri Lanka, 3rd T20I | Pre-match show\nTemplate: Baat to sahi hai\nSource: https://www.cricbuzz.com/cricket-videos/226453/cricbuzz-live-india-vs-sri-lanka-3rd-t20i-pre-match-show",
+    "status": "pending",
+    "angle": null,
+    "media_path": "generated/meme_20261227_7.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261227_7.jpg",
+    "telegram_message_id": 473
   }
 ]

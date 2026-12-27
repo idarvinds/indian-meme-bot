@@ -1,9 +1,9 @@
 {
   "day": {
     "date": "2026-12-27",
-    "generated": 6,
+    "generated": 7,
     "errors": 0,
-    "breaking": 0,
+    "breaking": 1,
     "slots_done": [
       "13:00"
     ],
@@ -102,7 +102,7 @@
     711578871,
     711578872
   ],
-  "breaking_checked_at": "2026-12-27T12:40:34+00:00",
+  "breaking_checked_at": "2026-12-27T13:40:40+00:00",
   "breaking_terms": [
     "south africa vs bangladesh",
     "india women's national cricket team vs south africa women's national cricket team",
@@ -110,7 +110,8 @@
     "कल का मौसम",
     "शीत लहर",
     "weather tomorrow",
-    "south africa vs india"
+    "south africa vs india",
+    "india national cricket team vs sri lanka national cricket team match scorecard"
   ],
   "learned_pillars": {
     "tech_money": 0.94,
