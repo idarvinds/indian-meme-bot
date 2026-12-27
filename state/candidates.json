@@ -10984,5 +10984,48 @@
     "media_path": "generated/meme_20261227_7.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261227_7.jpg",
     "telegram_message_id": 473
+  },
+  {
+    "id": "meme_20261227_8",
+    "date": "2026-12-27",
+    "created_at": "2026-12-27T17:10:57+00:00",
+    "kind": "image",
+    "pillar": "viral_trend",
+    "urgent": true,
+    "timely": true,
+    "topic": "Dasun Shanaka and IND vs SL match excitement",
+    "caption": "Pata nahi kab ye overtime wali aafat khatam hogi! Tag that friend who always disappears during crucial match overs.\n\n#cricket #officelife #matchday #relatable",
+    "panel_text": [
+      "Jab boss office mein around match time bole ki sabko rukna padega"
+    ],
+    "hashtags": [
+      "#cricket",
+      "#officelife",
+      "#matchday",
+      "#relatable"
+    ],
+    "template": {
+      "id": "imt-42177",
+      "name": "Phone utha le mera bohot jaruri baat karni hai.",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/phone-utha-le-mera-bohot-jaruri-baat-karni-hai.webp",
+      "added": "2025-05-20",
+      "source": "indianmemetemplates.com, added 2025-05-20"
+    },
+    "source": {
+      "title": "IND vs SL 2026, 3rd T20I: Janith Liyanage Wicket",
+      "link": "https://www.bcci.tv/videos/s-ind-vs-sl-2026-3rd-t20i-janith-liyanage-wicket-2j4wl",
+      "feed": "google_trends",
+      "trend": "dasun shanaka",
+      "traffic": 1000000
+    },
+    "source_url": "https://www.bcci.tv/videos/s-ind-vs-sl-2026-3rd-t20i-janith-liyanage-wicket-2j4wl",
+    "why_relevant": "High search volume on Google Trends for match day cricket excitement\nGoogle trend: dasun shanaka (1,000,000+ searches)\nHeadline: IND vs SL 2026, 3rd T20I: Janith Liyanage Wicket\nTemplate: Phone utha le mera bohot jaruri baat karni hai.\nSource: https://www.bcci.tv/videos/s-ind-vs-sl-2026-3rd-t20i-janith-liyanage-wicket-2j4wl",
+    "status": "pending",
+    "angle": null,
+    "media_path": "generated/meme_20261227_8.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261227_8.jpg",
+    "telegram_message_id": 475
   }
 ]
