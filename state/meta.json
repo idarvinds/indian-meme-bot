@@ -4,7 +4,9 @@
     "generated": 6,
     "errors": 0,
     "breaking": 0,
-    "slots_done": [],
+    "slots_done": [
+      "13:00"
+    ],
     "batch_done": true,
     "notices": []
   },
@@ -113,16 +115,16 @@
     "dasun shanaka"
   ],
   "learned_pillars": {
-    "bollywood_ott": 1.3,
-    "food": 0.67,
-    "cricket": 0.96,
-    "festivals_seasons": 0.6,
     "viral_trend": 1.01,
+    "festivals_seasons": 0.6,
     "office": 0.75,
+    "regional": 0.8,
+    "cricket": 0.96,
     "tech_money": 0.94,
-    "college": 1.8,
+    "food": 0.67,
     "family": 0.8,
-    "regional": 0.8
+    "bollywood_ott": 1.3,
+    "college": 1.8
   },
   "learned_reel_factor": 1.0,
   "previous_day": {
