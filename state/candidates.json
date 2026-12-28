@@ -9808,6 +9808,15 @@
       "saved": 0,
       "views": 119,
       "score": 0.0
+    },
+    "insights_72h": {
+      "reach": 105,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 119,
+      "score": 0.0
     }
   },
   {
@@ -10632,6 +10641,15 @@
       "facebook": {
         "id": "1047833537687932"
       }
+    },
+    "insights_24h": {
+      "reach": 109,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 134,
+      "score": 0.0
     }
   },
   {
@@ -10840,12 +10858,20 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relatable and affectionate regional humor highlighting cute language mix-ups across states.\nEvergreen joke\nTemplate: Sunny Deol Dance by Zee Studios",
-    "status": "approved",
+    "status": "posted",
     "angle": "language mix-ups",
     "media_path": "generated/meme_20261227_3.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261227_3.mp4",
     "telegram_message_id": 468,
-    "approved_at": "2026-12-28T01:02:21+00:00"
+    "approved_at": "2026-12-28T01:02:21+00:00",
+    "posted_at": "2026-12-28T14:01:36+00:00",
+    "ig_media_id": "18018688550764930",
+    "post_now": false,
+    "crossposts": {
+      "facebook": {
+        "id": "1195470252936503"
+      }
+    }
   },
   {
     "id": "meme_20261227_4",
