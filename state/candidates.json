@@ -11029,5 +11029,230 @@
     "media_path": "generated/meme_20261227_8.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261227_8.jpg",
     "telegram_message_id": 475
+  },
+  {
+    "id": "meme_20261228_1",
+    "date": "2026-12-28",
+    "created_at": "2026-12-28T02:30:40+00:00",
+    "kind": "reel",
+    "pillar": "cricket",
+    "urgent": false,
+    "timely": false,
+    "topic": "that one friend who only watches the highlights",
+    "caption": "Pura match dekhne ka stress kyu lena jab highlights me sab excitement free me milta hai\n\n#cricket #highlights #memes #ipl",
+    "panel_text": [
+      "Me explaining the whole match strategy after watching a ten minute summary video"
+    ],
+    "hashtags": [
+      "#cricket",
+      "#highlights",
+      "#memes",
+      "#ipl"
+    ],
+    "template": {
+      "id": "giphy-UNsr3qloBTahVzsJsZ",
+      "name": "I Got It Cheering by Zee Studios",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media3.giphy.com/media/v1.Y2lkPTk4NTFiMGRkZTBnbHB1N3BhdGprZWRuOHFueXl2MDN1cTg4ZXlwY2pwc3BuMXo0ZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/UNsr3qloBTahVzsJsZ/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "captures the universal cricket fan experience of discussing matches based purely on youtube highlights without watching live\nEvergreen joke\nTemplate: I Got It Cheering by Zee Studios",
+    "status": "pending",
+    "angle": "that one friend who only watches the highlights",
+    "media_path": "generated/meme_20261228_1.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261228_1.mp4",
+    "telegram_message_id": 477
+  },
+  {
+    "id": "meme_20261228_2",
+    "date": "2026-12-28",
+    "created_at": "2026-12-28T02:30:47+00:00",
+    "kind": "reel",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": false,
+    "topic": "binge-watching a thriller series in one night and realizing morning has arrived",
+    "caption": "Chala tha ek episode dekhne, ab direct birds chirp kar rahe hain! 😭☕\n\n#BingeWatch #WebSeries #Relatable #Bollywood",
+    "panel_text": [
+      "Me starting a new web series at night and promising just one episode before sleep"
+    ],
+    "hashtags": [
+      "#BingeWatch",
+      "#WebSeries",
+      "#Relatable",
+      "#Bollywood"
+    ],
+    "template": {
+      "id": "giphy-r5LIqdtu5nwNa",
+      "name": "Shah Rukh Khan Bollywood",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media3.giphy.com/media/v1.Y2lkPTk4NTFiMGRkeHh3aDF0MnM1cDVmaWdmendnYmp0eWI1eHlqbDM0bG94cGIweGo2cCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/r5LIqdtu5nwNa/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates directly to the universal OTT binge culture where viewers start a series at night and finish it by sunrise.\nEvergreen joke\nTemplate: Shah Rukh Khan Bollywood",
+    "status": "pending",
+    "angle": "binge-watching a series in one night",
+    "media_path": "generated/meme_20261228_2.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261228_2.mp4",
+    "telegram_message_id": 478
+  },
+  {
+    "id": "meme_20261228_3",
+    "date": "2026-12-28",
+    "created_at": "2026-12-28T02:30:53+00:00",
+    "kind": "reel",
+    "pillar": "festivals_seasons",
+    "urgent": false,
+    "timely": false,
+    "topic": "monsoon road waterlogging and daily commute struggle",
+    "caption": "Pehle laga paani kam hai, phir scooty band ho gayi!\n\n#monsoon #mumbai #relatable #desi",
+    "panel_text": [
+      "Me trying to cross the flooded gali without drowning my shoes"
+    ],
+    "hashtags": [
+      "#monsoon",
+      "#mumbai",
+      "#relatable",
+      "#desi"
+    ],
+    "template": {
+      "id": "giphy-Zl7u48zLVFgLpRwq6f",
+      "name": "Love You Cat",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media1.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMXIzbnk5NGdiczVrMmZ5NXk3cGU3cjA3a3FubXJxZjQwdHVqNTdpdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/Zl7u48zLVFgLpRwq6f/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Monsoon chaos is a universal and relatable seasonal struggle across India.\nEvergreen joke\nTemplate: Love You Cat",
+    "status": "pending",
+    "angle": "monsoon chaos",
+    "media_path": "generated/meme_20261228_3.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261228_3.mp4",
+    "telegram_message_id": 479
+  },
+  {
+    "id": "meme_20261228_4",
+    "date": "2026-12-28",
+    "created_at": "2026-12-28T02:30:58+00:00",
+    "kind": "image",
+    "pillar": "viral_trend",
+    "urgent": false,
+    "timely": true,
+    "topic": "Horoscope Career Predictions",
+    "caption": "Monday motivation is literally just trusting zodiac signs blindly\n\n#astrology #corporate #monday #relatable",
+    "panel_text": [
+      "Me waiting for astrologer to say career mein bad news will turn into good news automatically"
+    ],
+    "hashtags": [
+      "#astrology",
+      "#corporate",
+      "#monday",
+      "#relatable"
+    ],
+    "template": {
+      "id": "imt-30331",
+      "name": "What would you do for love?",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/What-would-you-do-for-love.jpg",
+      "added": "2023-06-21",
+      "source": "indianmemetemplates.com, added 2023-06-21"
+    },
+    "source": {
+      "title": "સોમવારનું રાશિફળ: વૃશ્ચિક રાશિને કરિયરમાં સારા સમાચાર મળશે, વૃષભ રાશિના લોકોએ મુસાફરી ટાળવી",
+      "link": "https://www.divyabhaskar.co.in/dharm-darshan/news/daily-horoscope-28-december-2026-astrology-predictions-140117144.html",
+      "feed": "google_trends",
+      "trend": "ડિસેમ્બર ૨૮",
+      "traffic": 1000
+    },
+    "source_url": "https://www.divyabhaskar.co.in/dharm-darshan/news/daily-horoscope-28-december-2026-astrology-predictions-140117144.html",
+    "why_relevant": "Daily horoscope predictions are heavily trending as people look for career guidance and good news for the upcoming year.\nGoogle trend: ડિસેમ્બર ૨૮ (1,000+ searches)\nHeadline: સોમવારનું રાશિફળ: વૃશ્ચિક રાશિને કરિયરમાં સારા સમાચાર મળશે, વૃષભ રાશિના લોકોએ મુસાફરી ટાળવી\nTemplate: What would you do for love?\nSource: https://www.divyabhaskar.co.in/dharm-darshan/news/daily-horoscope-28-december-2026-astrology-predictions-140117144.html",
+    "status": "pending",
+    "angle": null,
+    "media_path": "generated/meme_20261228_4.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261228_4.jpg",
+    "telegram_message_id": 480
+  },
+  {
+    "id": "meme_20261228_5",
+    "date": "2026-12-28",
+    "created_at": "2026-12-28T02:31:03+00:00",
+    "kind": "reel",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "group project free loader",
+    "caption": "Pura project tune akelay kiya aur woh banda PPT ke time aake hero ban gaya. Tag that teammate right now!\n\n#collegelife #groupproject #engineering #relatable #hostel",
+    "panel_text": [
+      "That one teammate who did zero work but explains the final slide like a professor."
+    ],
+    "hashtags": [
+      "#collegelife",
+      "#groupproject",
+      "#engineering",
+      "#relatable",
+      "#hostel"
+    ],
+    "template": {
+      "id": "giphy-3owzWnZy24arFoZo1G",
+      "name": "Student Of The Year Bollywood by bypriyashah",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkOXpydDUwN3Nsb2x1cjNxOGhzd213dHVsams2MGhycW9venhveno2dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3owzWnZy24arFoZo1G/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Every Indian student relates to the struggle of doing all the work in a group project while the free rider takes credit on presentation day.\nEvergreen joke\nTemplate: Student Of The Year Bollywood by bypriyashah",
+    "status": "pending",
+    "angle": "group projects and assignments",
+    "media_path": "generated/meme_20261228_5.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261228_5.mp4",
+    "telegram_message_id": 481
+  },
+  {
+    "id": "meme_20261228_6",
+    "date": "2026-12-28",
+    "created_at": "2026-12-28T02:31:10+00:00",
+    "kind": "reel",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "Rishta aunties asking about marriage status",
+    "caption": "Beta abhi toh career set kar rahe hain, aap batao aunty bache kaise hain! 💀\n\n#rishta #desi #relatives #funny #meme",
+    "panel_text": [
+      "Me eating snacks quietly when rishta aunty spots me across the room."
+    ],
+    "hashtags": [
+      "#rishta",
+      "#desi",
+      "#relatives",
+      "#funny",
+      "#meme"
+    ],
+    "template": {
+      "id": "giphy-QIoenlXRW94E2I2s90",
+      "name": "Gujarati Planet Parle by Parle Patel",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkazFmN3E2ZTlycTJzY3JnNmp5aDhoaW9qcWZzOXljdWxxbmRqbmt2ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/QIoenlXRW94E2I2s90/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Evergreen desi family joke focusing on rishta aunties at every social gathering asking the same marriage question.\nEvergreen joke\nTemplate: Gujarati Planet Parle by Parle Patel",
+    "status": "pending",
+    "angle": "rishta aunties and marriage questions",
+    "media_path": "generated/meme_20261228_6.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261228_6.mp4",
+    "telegram_message_id": 482
   }
 ]
