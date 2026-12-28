@@ -10768,7 +10768,7 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relates directly to the universal desi office-goer and student experience of receiving salary and watching bank balance vanish instantly.\nEvergreen joke\nTemplate: Jolly Llb Money",
-    "status": "pending",
+    "status": "expired",
     "angle": "salary day vs month end",
     "media_path": "generated/meme_20261227_1.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261227_1.mp4",
@@ -10804,7 +10804,7 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Parents using smartphones at full volume in public is a universal Indian household experience across generations.\nEvergreen joke\nTemplate: Family Smiling by CstoneToledo",
-    "status": "pending",
+    "status": "expired",
     "angle": "parents vs technology",
     "media_path": "generated/meme_20261227_2.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261227_2.mp4",
@@ -10883,7 +10883,7 @@
     },
     "source_url": "https://indianexpress.com/article/entertainment/bollywood/durga-puja-pandal-scene-cut-from-srk-starrer-king-after-controversy-11022220/",
     "why_relevant": "SRK's movie King and its scene controversy is trending high across search trends in India.\nGoogle trend: shah rukh khan king movie (2,000+ searches)\nHeadline: Durga Puja pandal scene cut from King after controversy, SRK says, ‘Only intention was to entertain you’\nTemplate: Stressed Oh No by Amazon MX Player\nSource: https://indianexpress.com/article/entertainment/bollywood/durga-puja-pandal-scene-cut-from-srk-starrer-king-after-controversy-11022220/",
-    "status": "pending",
+    "status": "expired",
     "angle": null,
     "media_path": "generated/meme_20261227_4.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261227_4.mp4",
@@ -10919,7 +10919,7 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relates directly to the student experience of comparing exam results and GPA with hostel friends.\nEvergreen joke\nTemplate: Student Of The Year Bollywood by bypriyashah",
-    "status": "pending",
+    "status": "expired",
     "angle": "results and marks comparison",
     "media_path": "generated/meme_20261227_5.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261227_5.mp4",
@@ -11280,5 +11280,119 @@
     "media_path": "generated/meme_20261228_6.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261228_6.mp4",
     "telegram_message_id": 482
+  },
+  {
+    "id": "meme_20261228_7",
+    "date": "2026-12-28",
+    "created_at": "2026-12-28T08:39:22+00:00",
+    "kind": "image",
+    "pillar": "tech_money",
+    "urgent": false,
+    "timely": false,
+    "topic": "Salary credited and instant EMI debit",
+    "caption": "Bank account to salary: aisi khatti meethi baatein humein kahan aata hai?\n\n#salary #emi #creditcard #relatable #memes",
+    "panel_text": [
+      "Salary credited for precisely two minutes before bank auto-debits all EMIs"
+    ],
+    "hashtags": [
+      "#salary",
+      "#emi",
+      "#creditcard",
+      "#relatable",
+      "#memes"
+    ],
+    "template": {
+      "id": "imt-29088",
+      "name": "Ae gaadi start kar",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/ae-gaadi-start-kar.jpg",
+      "added": "2023-03-06",
+      "source": "indianmemetemplates.com, added 2023-03-06"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable universal desi middle class struggle of salary vanishing instantly due to EMIs and credit card bills\nEvergreen joke\nTemplate: Ae gaadi start kar",
+    "status": "pending",
+    "angle": "EMI and credit card bills",
+    "media_path": "generated/meme_20261228_7.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261228_7.jpg",
+    "telegram_message_id": 485
+  },
+  {
+    "id": "meme_20261228_8",
+    "date": "2026-12-28",
+    "created_at": "2026-12-28T08:39:28+00:00",
+    "kind": "reel",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "distant relatives judging the food plate at family weddings",
+    "caption": "Pehle khud teen plates paneer khaenge aur phir aapke raita dekh ke gyan denge.\n\n#shaadiseason #desiwedding #relatives #humour",
+    "panel_text": [
+      "Me hiding behind the salad counter when Sharma uncle spots my plate"
+    ],
+    "hashtags": [
+      "#shaadiseason",
+      "#desiwedding",
+      "#relatives",
+      "#humour"
+    ],
+    "template": {
+      "id": "giphy-XPYaZrv715g4IwRfjE",
+      "name": "A Little Late With Lilly Singh Mom by Lilly Singh",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkazFmN3E2ZTlycTJzY3JnNmp5aDhoaW9qcWZzOXljdWxxbmRqbmt2ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/XPYaZrv715g4IwRfjE/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Evergreen desi wedding experience where Sharma types judge what others are eating.\nEvergreen joke\nTemplate: A Little Late With Lilly Singh Mom by Lilly Singh",
+    "status": "pending",
+    "angle": "relatives at weddings",
+    "media_path": "generated/meme_20261228_8.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261228_8.mp4",
+    "telegram_message_id": 486
+  },
+  {
+    "id": "meme_20261228_9",
+    "date": "2026-12-28",
+    "created_at": "2026-12-28T08:39:34+00:00",
+    "kind": "reel",
+    "pillar": "viral_trend",
+    "urgent": false,
+    "timely": true,
+    "topic": "Gautam Gambhir faces Kohli chants at Pune stadium",
+    "caption": "Pehle laga tha shanti se match dekh lenge, par stadium ka mahol hi alag hai bhai!\n\n#cricket #stadium #memes #trending",
+    "panel_text": [
+      "Jab friends bole ki match dekhne chalte hain aur stadium me pahunchte hi chant shuru ho jaye"
+    ],
+    "hashtags": [
+      "#cricket",
+      "#stadium",
+      "#memes",
+      "#trending"
+    ],
+    "template": {
+      "id": "giphy-hVaWPT66drJaxDIqTB",
+      "name": "Cbs No by Paramount+",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media0.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMGcwMm53MWRhNXJzb2hmNHZkMjFkdXNqazFpYmNpbGFkZmpmd2FncSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/hVaWPT66drJaxDIqTB/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": {
+      "title": "Gautam Gambhir faces Kohli chants at Pune stadium, India coach's reaction goes viral - India Today",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeXJhQkpOdGlSWGpsSWFMQThPZEU5SVd5RXRJWmVsdWZ0RWpTQnhDczFWdHBLQjBEUUtpQ1Z6UVQtMDVBT3NEWmtONno5a2l2TlVBTVV2LXFwemROTXpUdnNtYUl0RjlwVndIT1lfRjBiazJxekIyb2dZOHZFRHhkWTJCQk1YemRlSDRGWGZTeU85YTZxaTFJUVBJUWx4TlNKaGxsV1M5SGlHZ3ltakp1cTJ1Wm0zMHRpekJydFNVQmoxc1pyYjhsVdIBzgFBVV95cUxPekE2S3dFMDF1bWozRzZpNTJQTS02TTk4M1ZoTEE5dVIyem1WMHBOWERCeHNNQUtZVUNOZEV4Nm1pWjhwR3JpaUhnX05uS3YxVVduQkdJWlNGcHZDMVlkZlI0R2RJZ1FxNVdmMGNzQ2dMZk55R05nU2Z6bGdYSDhjZlc3eG5rTjRVczJobmRNeUJkd0JvREJiNkY4U0lwbHNlSTdGdmNlbUdFZEJkNnpKbWd0Sm9zekt0amJXbUhQaU1BWVFqazZmVXdyZlp6UQ?oc=5",
+      "feed": "viral_news"
+    },
+    "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeXJhQkpOdGlSWGpsSWFMQThPZEU5SVd5RXRJWmVsdWZ0RWpTQnhDczFWdHBLQjBEUUtpQ1Z6UVQtMDVBT3NEWmtONno5a2l2TlVBTVV2LXFwemROTXpUdnNtYUl0RjlwVndIT1lfRjBiazJxekIyb2dZOHZFRHhkWTJCQk1YemRlSDRGWGZTeU85YTZxaTFJUVBJUWx4TlNKaGxsV1M5SGlHZ3ltakp1cTJ1Wm0zMHRpekJydFNVQmoxc1pyYjhsVdIBzgFBVV95cUxPekE2S3dFMDF1bWozRzZpNTJQTS02TTk4M1ZoTEE5dVIyem1WMHBOWERCeHNNQUtZVUNOZEV4Nm1pWjhwR3JpaUhnX05uS3YxVVduQkdJWlNGcHZDMVlkZlI0R2RJZ1FxNVdmMGNzQ2dMZk55R05nU2Z6bGdYSDhjZlc3eG5rTjRVczJobmRNeUJkd0JvREJiNkY4U0lwbHNlSTdGdmNlbUdFZEJkNnpKbWd0Sm9zekt0amJXbUhQaU1BWVFqazZmVXdyZlp6UQ?oc=5",
+    "why_relevant": "Massive viral cricket trend dominating social media feeds today with stadium chants and viral reactions.\nHeadline: Gautam Gambhir faces Kohli chants at Pune stadium, India coach's reaction goes viral - India Today\nTemplate: Cbs No by Paramount+\nSource: https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeXJhQkpOdGlSWGpsSWFMQThPZEU5SVd5RXRJWmVsdWZ0RWpTQnhDczFWdHBLQjBEUUtpQ1Z6UVQtMDVBT3NEWmtONno5a2l2TlVBTVV2LXFwemROTXpUdnNtYUl0RjlwVndIT1lfRjBiazJxekIyb2dZOHZFRHhkWTJCQk1YemRlSDRGWGZTeU85YTZxaTFJUVBJUWx4TlNKaGxsV1M5SGlHZ3ltakp1cTJ1Wm0zMHRpekJydFNVQmoxc1pyYjhsVdIBzgFBVV95cUxPekE2S3dFMDF1bWozRzZpNTJQTS02TTk4M1ZoTEE5dVIyem1WMHBOWERCeHNNQUtZVUNOZEV4Nm1pWjhwR3JpaUhnX05uS3YxVVduQkdJWlNGcHZDMVlkZlI0R2RJZ1FxNVdmMGNzQ2dMZk55R05nU2Z6bGdYSDhjZlc3eG5rTjRVczJobmRNeUJkd0JvREJiNkY4U0lwbHNlSTdGdmNlbUdFZEJkNnpKbWd0Sm9zekt0amJXbUhQaU1BWVFqazZmVXdyZlp6UQ?oc=5",
+    "status": "pending",
+    "angle": null,
+    "media_path": "generated/meme_20261228_9.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261228_9.mp4",
+    "telegram_message_id": 487
   }
 ]
