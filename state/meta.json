@@ -109,7 +109,7 @@
     711578877,
     711578878
   ],
-  "breaking_checked_at": "2026-12-28T14:20:34+00:00",
+  "breaking_checked_at": "2026-12-28T15:20:39+00:00",
   "breaking_terms": [
     "south africa vs bangladesh",
     "india women's national cricket team vs south africa women's national cricket team",
@@ -122,15 +122,15 @@
     "dasun shanaka"
   ],
   "learned_pillars": {
-    "bollywood_ott": 1.13,
-    "festivals_seasons": 0.6,
-    "regional": 0.8,
-    "office": 0.77,
     "cricket": 0.96,
     "tech_money": 0.96,
-    "college": 1.8,
-    "viral_trend": 1.03,
+    "bollywood_ott": 1.13,
+    "regional": 0.8,
     "food": 0.68,
+    "college": 1.8,
+    "festivals_seasons": 0.6,
+    "viral_trend": 1.03,
+    "office": 0.77,
     "family": 0.8
   },
   "learned_reel_factor": 1.0,
