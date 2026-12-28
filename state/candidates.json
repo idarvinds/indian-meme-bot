@@ -11403,5 +11403,114 @@
     "media_path": "generated/meme_20261228_9.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261228_9.mp4",
     "telegram_message_id": 487
+  },
+  {
+    "id": "meme_20261228_10",
+    "date": "2026-12-28",
+    "created_at": "2026-12-28T13:53:59+00:00",
+    "kind": "reel",
+    "pillar": "festivals_seasons",
+    "urgent": false,
+    "timely": false,
+    "topic": "Long weekend travel plan vs staying in bed",
+    "caption": "Plan banta hai Goa ka, end mein booking jaati hai kambal tak! Tag that lazy friend.\n\n#longweekend #travelplans #relatable #weekendvibes",
+    "panel_text": [
+      "Me planning Goa trip for every single long weekend"
+    ],
+    "hashtags": [
+      "#longweekend",
+      "#travelplans",
+      "#relatable",
+      "#weekendvibes"
+    ],
+    "template": {
+      "id": "giphy-3cxIRklN44cpA7C12A",
+      "name": "Lumine Kiss",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media1.giphy.com/media/v1.Y2lkPTk4NTFiMGRkYWluY3NnMTgza3RhaWRsenhxZDgwOHp6aTBlejloemRnZW1wb25jZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3cxIRklN44cpA7C12A/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Captures the eternal desi struggle of making elaborate long weekend travel group plans that ultimately result in sleeping the whole holiday away.\nEvergreen joke\nTemplate: Lumine Kiss",
+    "status": "pending",
+    "angle": "long weekends and travel plans",
+    "media_path": "generated/meme_20261228_10.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261228_10.mp4",
+    "telegram_message_id": 491
+  },
+  {
+    "id": "meme_20261228_11",
+    "date": "2026-12-28",
+    "created_at": "2026-12-28T13:54:06+00:00",
+    "kind": "reel",
+    "pillar": "tech_money",
+    "urgent": false,
+    "timely": false,
+    "topic": "online sale cart addiction and empty bank account",
+    "caption": "Sale dekh ke order kar diya, ab rona aa raha hai.\n\n#onlineshopping #sale #relatable #meme",
+    "panel_text": [
+      "Me adding items to cart at midnight during sale vs seeing bank balance next morning"
+    ],
+    "hashtags": [
+      "#onlineshopping",
+      "#sale",
+      "#relatable",
+      "#meme"
+    ],
+    "template": {
+      "id": "giphy-3ohfFmbDF2yzr5YpUY",
+      "name": "Seeta Aur Geeta Money",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media0.giphy.com/media/v1.Y2lkPTk4NTFiMGRkOGM0ZDVmbWxtc2c1OXEwdXBnOGE3OWJvOGJjOHd2cDhrZzBwbHc5eSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3ohfFmbDF2yzr5YpUY/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the universal desi struggle of online shopping cart addiction during midnight sales leading to regret.\nEvergreen joke\nTemplate: Seeta Aur Geeta Money",
+    "status": "pending",
+    "angle": "online sale and cart addiction",
+    "media_path": "generated/meme_20261228_11.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261228_11.mp4",
+    "telegram_message_id": 492
+  },
+  {
+    "id": "meme_20261228_12",
+    "date": "2026-12-28",
+    "created_at": "2026-12-28T13:54:18+00:00",
+    "kind": "image",
+    "pillar": "food",
+    "urgent": false,
+    "timely": false,
+    "topic": "Chai addiction and emotional dependency on tea",
+    "caption": "No chai means total system crash. Tag a true chai lover right now.\n\n#chailovers #desimemes #relatable #chai",
+    "panel_text": [
+      "Me explaining to the doctor why skipping morning chai is a serious health hazard"
+    ],
+    "hashtags": [
+      "#chailovers",
+      "#desimemes",
+      "#relatable",
+      "#chai"
+    ],
+    "template": {
+      "id": "imt-29951",
+      "name": "Sabki izzat karenge to lootenge kiski",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Sabki-izzat-karenge-to-lootenge-kiski.jpg",
+      "added": "2023-05-17",
+      "source": "indianmemetemplates.com, added 2023-05-17"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Chai is an all-time emotional anchor for every desi office-goer and student facing daily stress.\nEvergreen joke\nTemplate: Sabki izzat karenge to lootenge kiski",
+    "status": "pending",
+    "angle": "chai and its lovers",
+    "media_path": "generated/meme_20261228_12.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261228_12.jpg",
+    "telegram_message_id": 493
   }
 ]
