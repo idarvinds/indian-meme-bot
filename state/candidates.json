@@ -11287,7 +11287,7 @@
     "created_at": "2026-12-28T08:39:22+00:00",
     "kind": "image",
     "pillar": "tech_money",
-    "urgent": false,
+    "urgent": true,
     "timely": false,
     "topic": "Salary credited and instant EMI debit",
     "caption": "Bank account to salary: aisi khatti meethi baatein humein kahan aata hai?\n\n#salary #emi #creditcard #relatable #memes",
@@ -11313,11 +11313,20 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relatable universal desi middle class struggle of salary vanishing instantly due to EMIs and credit card bills\nEvergreen joke\nTemplate: Ae gaadi start kar",
-    "status": "pending",
+    "status": "posted",
     "angle": "EMI and credit card bills",
     "media_path": "generated/meme_20261228_7.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261228_7.jpg",
-    "telegram_message_id": 485
+    "telegram_message_id": 485,
+    "approved_at": "2026-12-28T10:44:55+00:00",
+    "post_now": false,
+    "posted_at": "2026-12-28T10:45:06+00:00",
+    "ig_media_id": "17920195275473966",
+    "crossposts": {
+      "facebook": {
+        "id": "1518721721321682_122108727303585822"
+      }
+    }
   },
   {
     "id": "meme_20261228_8",
