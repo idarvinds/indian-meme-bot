@@ -10822,11 +10822,12 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relatable and affectionate regional humor highlighting cute language mix-ups across states.\nEvergreen joke\nTemplate: Sunny Deol Dance by Zee Studios",
-    "status": "pending",
+    "status": "approved",
     "angle": "language mix-ups",
     "media_path": "generated/meme_20261227_3.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261227_3.mp4",
-    "telegram_message_id": 468
+    "telegram_message_id": 468,
+    "approved_at": "2026-12-28T01:02:21+00:00"
   },
   {
     "id": "meme_20261227_4",
