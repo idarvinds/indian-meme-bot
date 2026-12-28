@@ -11565,5 +11565,117 @@
         "id": "1518721721321682_122108818515585822"
       }
     }
+  },
+  {
+    "id": "meme_20261229_1",
+    "date": "2026-12-29",
+    "created_at": "2026-12-28T20:30:32+00:00",
+    "kind": "image",
+    "pillar": "office",
+    "urgent": false,
+    "timely": false,
+    "topic": "work from home vs return to office",
+    "caption": "Bed se cab tak ka safar kisi tragedy se kam nahi hai bhai!\n\n#corporatelife #wfh #officememes #relatable",
+    "panel_text": [
+      "HR sending mail for mandatory return to office after two years of WFH"
+    ],
+    "hashtags": [
+      "#corporatelife",
+      "#wfh",
+      "#officememes",
+      "#relatable"
+    ],
+    "template": {
+      "id": "imt-41807",
+      "name": "Monkey dancing on a beach wearing bikini",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Monkey-dancing-on-a-beach-wearing-bikini.webp",
+      "added": "2025-05-14",
+      "source": "indianmemetemplates.com, added 2025-05-14"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable corporate struggle of leaving bed for office travel.\nEvergreen joke\nTemplate: Monkey dancing on a beach wearing bikini",
+    "status": "pending",
+    "angle": "work from home vs return to office",
+    "media_path": "generated/meme_20261229_1.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_1.jpg",
+    "telegram_message_id": 496
+  },
+  {
+    "id": "meme_20261229_2",
+    "date": "2026-12-29",
+    "created_at": "2026-12-28T20:30:36+00:00",
+    "kind": "image",
+    "pillar": "festivals_seasons",
+    "urgent": false,
+    "timely": false,
+    "topic": "winter wedding shopping budget reality",
+    "caption": "Simple bolo ya heavy, bill aate hi dil ki dhadkan ruk jati hai! Tag your shopping partner.\n\n#weddingseason #shaadivibes #desiromance #relatablememes",
+    "panel_text": [
+      "When mummy says 'bas ek simple suit hi toh lena hai' for cousin's winter wedding"
+    ],
+    "hashtags": [
+      "#weddingseason",
+      "#shaadivibes",
+      "#desiromance",
+      "#relatablememes"
+    ],
+    "template": {
+      "id": "imt-42086",
+      "name": "Ronaldo Wishing Happy Birthday",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Cristiano-Ronaldo-saying-happy-birthday.webp",
+      "added": "2025-05-19",
+      "source": "indianmemetemplates.com, added 2025-05-19"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Winter brings wedding season in India, and shopping for family functions always burns a hole in the pocket.\nEvergreen joke\nTemplate: Ronaldo Wishing Happy Birthday",
+    "status": "pending",
+    "angle": "festival shopping",
+    "media_path": "generated/meme_20261229_2.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_2.jpg",
+    "telegram_message_id": 497
+  },
+  {
+    "id": "meme_20261229_3",
+    "date": "2026-12-29",
+    "created_at": "2026-12-28T20:30:39+00:00",
+    "kind": "image",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "younger sibling taking credit for remote control fight victory",
+    "caption": "Real ID se aao chote bhai, asli mastermind toh tum hi ho! Tag that dramatic sibling.\n\n#desi #siblings #family #relatable #memes",
+    "panel_text": [
+      "When mummy walks in and younger sibling says 'Hum dono pyaar se dekh rahe the TV'"
+    ],
+    "hashtags": [
+      "#desi",
+      "#siblings",
+      "#family",
+      "#relatable",
+      "#memes"
+    ],
+    "template": {
+      "id": "imt-42039",
+      "name": "Nana Patekar worshiping himself",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Nana-Patekar-worshiping-himself.webp",
+      "added": "2025-05-18",
+      "source": "indianmemetemplates.com, added 2025-05-18"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable sibling dynamics during TV time are evergreen across all Indian households.\nEvergreen joke\nTemplate: Nana Patekar worshiping himself",
+    "status": "pending",
+    "angle": "siblings fighting",
+    "media_path": "generated/meme_20261229_3.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_3.jpg",
+    "telegram_message_id": 498
   }
 ]
