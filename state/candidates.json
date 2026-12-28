@@ -11542,11 +11542,19 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Chai is an all-time emotional anchor for every desi office-goer and student facing daily stress.\nEvergreen joke\nTemplate: Sabki izzat karenge to lootenge kiski",
-    "status": "approved",
+    "status": "posted",
     "angle": "chai and its lovers",
     "media_path": "generated/meme_20261228_12.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261228_12.jpg",
     "telegram_message_id": 493,
-    "approved_at": "2026-12-28T15:08:14+00:00"
+    "approved_at": "2026-12-28T15:08:14+00:00",
+    "posted_at": "2026-12-28T16:01:12+00:00",
+    "ig_media_id": "18141306397807999",
+    "post_now": false,
+    "crossposts": {
+      "facebook": {
+        "id": "1518721721321682_122108818515585822"
+      }
+    }
   }
 ]
