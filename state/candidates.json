@@ -10898,6 +10898,15 @@
       "facebook": {
         "id": "1195470252936503"
       }
+    },
+    "insights_24h": {
+      "reach": 103,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "views": 122,
+      "score": 0.0
     }
   },
   {
@@ -12277,12 +12286,20 @@
     },
     "source_url": "https://www.shiksha.com/news/engineering-jee-main-city-intimation-slip-2027-live-city-date-allotment-at-jeemain-nta-nic-in-blogId-250598",
     "why_relevant": "JEE Main city slip release is trending heavily among students across India, making exam centre anxiety super relatable.\nGoogle trend: jee main city slip release (2,000+ searches)\nHeadline: JEE Main City Intimation Slip 2027 LIVE: Download Link, How to Check Exam Date & City\nTemplate: Vikram Vedha Wtf by Hrithik Roshan\nSource: https://www.shiksha.com/news/engineering-jee-main-city-intimation-slip-2027-live-city-date-allotment-at-jeemain-nta-nic-in-blogId-250598",
-    "status": "approved",
+    "status": "posted",
     "angle": null,
     "media_path": "generated/meme_20261229_18.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_18.mp4",
     "telegram_message_id": 525,
-    "approved_at": "2026-12-29T12:39:58+00:00"
+    "approved_at": "2026-12-29T12:39:58+00:00",
+    "posted_at": "2026-12-29T14:01:14+00:00",
+    "ig_media_id": "17895424560468430",
+    "post_now": false,
+    "crossposts": {
+      "facebook": {
+        "id": "1174593685487402"
+      }
+    }
   },
   {
     "id": "meme_20261229_19",
