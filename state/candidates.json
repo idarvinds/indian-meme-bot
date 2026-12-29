@@ -11869,5 +11869,230 @@
     "media_path": "generated/meme_20261229_8.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_8.jpg",
     "telegram_message_id": 508
+  },
+  {
+    "id": "meme_20261229_9",
+    "date": "2026-12-29",
+    "created_at": "2026-12-29T02:30:42+00:00",
+    "kind": "reel",
+    "pillar": "regional",
+    "urgent": false,
+    "timely": false,
+    "topic": "Mumbai locals and traffic",
+    "caption": "Physics teachers can never explain how physics actually works inside a Mumbai local train at five pm.\n\n#mumbailocal #mumbailife #localtrain #mumbaikar",
+    "panel_text": [
+      "Me entering the Virar fast local during office peak hours"
+    ],
+    "hashtags": [
+      "#mumbailocal",
+      "#mumbailife",
+      "#localtrain",
+      "#mumbaikar"
+    ],
+    "template": {
+      "id": "giphy-T5aSD9OI0xxjLYVSXq",
+      "name": "Leave Me Alone",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media0.giphy.com/media/v1.Y2lkPTk4NTFiMGRkbDNseGx5cDQ4YXZuNnVrdGk1MDR2azhqbWc1ZnM3YWkxZDF4ZTdlaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/T5aSD9OI0xxjLYVSXq/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Mumbai local train rush and peak hour crowd is a universally loved, relatable, and affectionate regional experience across India.\nEvergreen joke\nTemplate: Leave Me Alone",
+    "status": "pending",
+    "angle": "Mumbai locals and traffic",
+    "media_path": "generated/meme_20261229_9.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_9.mp4",
+    "telegram_message_id": 510
+  },
+  {
+    "id": "meme_20261229_10",
+    "date": "2026-12-29",
+    "created_at": "2026-12-29T02:30:53+00:00",
+    "kind": "reel",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "college attendance and proxy",
+    "caption": "Heart rate goes faster than final exam results. Tag that legend who always saves your attendance.\n\n#college #proxy #collegelife #students",
+    "panel_text": [
+      "When friend gives proxy but professor calls your full name"
+    ],
+    "hashtags": [
+      "#college",
+      "#proxy",
+      "#collegelife",
+      "#students"
+    ],
+    "template": {
+      "id": "giphy-zj2tLbOuiWInK",
+      "name": "Exam",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media4.giphy.com/media/v1.Y2lkPTk4NTFiMGRkbGFvZ2x5NnVjanFvMzZjOHlxeWF1ZnY5Z2h3ZTVhcjVha3ViMnpndyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/zj2tLbOuiWInK/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the universal college student hustle of managing low attendance using friend proxies before semester exams.\nEvergreen joke\nTemplate: Exam",
+    "status": "pending",
+    "angle": "attendance and proxy",
+    "media_path": "generated/meme_20261229_10.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_10.mp4",
+    "telegram_message_id": 511
+  },
+  {
+    "id": "meme_20261229_11",
+    "date": "2026-12-29",
+    "created_at": "2026-12-29T02:31:04+00:00",
+    "kind": "image",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": false,
+    "topic": "OTT subscription password sharing",
+    "caption": "Jab bhi naya show dekhna ho, cousin hi yaad aata hai! Tag that one friend who never buys a subscription.\n\n#ott #bollywood #relatable #memes",
+    "panel_text": [
+      "Me asking cousin for his OTT password"
+    ],
+    "hashtags": [
+      "#ott",
+      "#bollywood",
+      "#relatable",
+      "#memes"
+    ],
+    "template": {
+      "id": "imt-44033",
+      "name": "Arjun Kapoor Angry",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/arjun-kapoor-angry.webp",
+      "added": "2025-08-31",
+      "source": "indianmemetemplates.com, added 2025-08-31"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable desi habit of sharing streaming logins with extended family members.\nEvergreen joke\nTemplate: Arjun Kapoor Angry",
+    "status": "pending",
+    "angle": "OTT subscriptions and password sharing",
+    "media_path": "generated/meme_20261229_11.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_11.jpg",
+    "telegram_message_id": 512
+  },
+  {
+    "id": "meme_20261229_12",
+    "date": "2026-12-29",
+    "created_at": "2026-12-29T02:31:25+00:00",
+    "kind": "reel",
+    "pillar": "office",
+    "urgent": false,
+    "timely": false,
+    "topic": "Notice period and knowledge transfer drama in corporate offices",
+    "caption": "Notice period mein boss ka pyar achanak se badh jata hai\n\n#corporatelife #noticeperiod #officememes #relatable",
+    "panel_text": [
+      "Manager asking you to document five years of work in two days"
+    ],
+    "hashtags": [
+      "#corporatelife",
+      "#noticeperiod",
+      "#officememes",
+      "#relatable"
+    ],
+    "template": {
+      "id": "giphy-2hgct38yNUsk80L2oG",
+      "name": "Sad Office by Zee Bollywood",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media0.giphy.com/media/v1.Y2lkPTk4NTFiMGRkZTRha3A3bWl1ZzFtNzc3MHUxcmM5c2I0YWVyNDM3cWh3MjQ1eDZqaCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2hgct38yNUsk80L2oG/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the universal corporate experience of serving notice period while managers scramble for handover.\nEvergreen joke\nTemplate: Sad Office by Zee Bollywood",
+    "status": "pending",
+    "angle": "notice period and job switching",
+    "media_path": "generated/meme_20261229_12.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_12.mp4",
+    "telegram_message_id": 513
+  },
+  {
+    "id": "meme_20261229_13",
+    "date": "2026-12-29",
+    "created_at": "2026-12-29T02:31:29+00:00",
+    "kind": "image",
+    "pillar": "cricket",
+    "urgent": false,
+    "timely": false,
+    "topic": "Cricket fantasy league team selection before match deadline",
+    "caption": "Pehle lagta tha match hum jeetenge, ab lagta hai fantasy points se ghar chalega! Tag that friend who changes team at the last minute.\n\n#cricket #fantasycricket #ipl #memes",
+    "panel_text": [
+      "Me changing captain and vice-captain for the fourth time at midnight because my gut feeling said so"
+    ],
+    "hashtags": [
+      "#cricket",
+      "#fantasycricket",
+      "#ipl",
+      "#memes"
+    ],
+    "template": {
+      "id": "imt-42368",
+      "name": "Samay Raina Dancing",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/samay-raina-dancing.webp",
+      "added": "2025-05-26",
+      "source": "indianmemetemplates.com, added 2025-05-26"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable situation for millions of cricket fans in India who obsess over fantasy team selections and captain choices just minutes before the toss.\nEvergreen joke\nTemplate: Samay Raina Dancing",
+    "status": "pending",
+    "angle": "fan reactions and group-chat predictions",
+    "media_path": "generated/meme_20261229_13.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_13.jpg",
+    "telegram_message_id": 514
+  },
+  {
+    "id": "meme_20261229_14",
+    "date": "2026-12-29",
+    "created_at": "2026-12-29T02:31:33+00:00",
+    "kind": "image",
+    "pillar": "viral_trend",
+    "urgent": false,
+    "timely": true,
+    "topic": "Vaibhav Suryavanshi",
+    "caption": "Bina lunch box ke hi field pe utarna padega ab toh! Tag a friend who feels old.\n\n#cricket #ipl #relatable #desi",
+    "panel_text": [
+      "Me at age fifteen trying to wake up for school while Sharma ji's son is buying land and playing IPL"
+    ],
+    "hashtags": [
+      "#cricket",
+      "#ipl",
+      "#relatable",
+      "#desi"
+    ],
+    "template": {
+      "id": "imt-37804",
+      "name": "Kis colour ki chaddi pehne ho",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Kis-colour-ki-chaddi-pehne-ho.webp",
+      "added": "2024-11-27",
+      "source": "indianmemetemplates.com, added 2024-11-27"
+    },
+    "source": {
+      "title": "15 साल के वैभव सूर्यवंशी ने पटना में खरीदी ₹31.5 करोड़ की जमीन! सोशल मीडिया पर चर्चा तेज",
+      "link": "https://www.jagran.com/business/biz-vaibhav-suryavanshi-15-year-old-cricketer-buys-315crore-land-in-patna-report-40484398.html",
+      "feed": "google_trends",
+      "trend": "राजस्थान रॉयल्स",
+      "traffic": 500
+    },
+    "source_url": "https://www.jagran.com/business/biz-vaibhav-suryavanshi-15-year-old-cricketer-buys-315crore-land-in-patna-report-40484398.html",
+    "why_relevant": "Vaibhav Suryavanshi is trending for big auction discussions and youth achievements, making it a hot topic for desi cricket fans.\nGoogle trend: राजस्थान रॉयल्स (500+ searches)\nHeadline: 15 साल के वैभव सूर्यवंशी ने पटना में खरीदी ₹31.5 करोड़ की जमीन! सोशल मीडिया पर चर्चा तेज\nTemplate: Kis colour ki chaddi pehne ho\nSource: https://www.jagran.com/business/biz-vaibhav-suryavanshi-15-year-old-cricketer-buys-315crore-land-in-patna-report-40484398.html",
+    "status": "pending",
+    "angle": null,
+    "media_path": "generated/meme_20261229_14.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_14.jpg",
+    "telegram_message_id": 515
   }
 ]
