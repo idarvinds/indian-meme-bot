@@ -11795,5 +11795,79 @@
     "media_path": "generated/meme_20261229_6.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_6.jpg",
     "telegram_message_id": 503
+  },
+  {
+    "id": "meme_20261229_7",
+    "date": "2026-12-29",
+    "created_at": "2026-12-29T00:32:24+00:00",
+    "kind": "image",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": false,
+    "topic": "reality show contestants fighting for camera time",
+    "caption": "Screen time ke liye kuch bhi karega! 😭🔥\n\n#realityshows #biggboss #ott #memes",
+    "panel_text": [
+      "When a contestant creates fake footage and fights in every scene just to survive the weekly eviction"
+    ],
+    "hashtags": [
+      "#realityshows",
+      "#biggboss",
+      "#ott",
+      "#memes"
+    ],
+    "template": {
+      "id": "imt-42063",
+      "name": "Tum logo ne darasal mujhe gelchod samajh liya tha",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Tum-logo-ne-darasal-mujhe-gelchod-samajh-liya-tha.webp",
+      "added": "2025-05-19",
+      "source": "indianmemetemplates.com, added 2025-05-19"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Fits the reality show drama angle under the bollywood_ott pillar, mocking over-the-top fights for footage.\nEvergreen joke\nTemplate: Tum logo ne darasal mujhe gelchod samajh liya tha",
+    "status": "pending",
+    "angle": "reality show drama",
+    "media_path": "generated/meme_20261229_7.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_7.jpg",
+    "telegram_message_id": 506
+  },
+  {
+    "id": "meme_20261229_8",
+    "date": "2026-12-29",
+    "created_at": "2026-12-29T00:33:38+00:00",
+    "kind": "image",
+    "pillar": "tech_money",
+    "urgent": false,
+    "timely": false,
+    "topic": "startup jargon",
+    "caption": "Pivoting my career path to a new synergy model soon!\n\n#startup #corporate #relatable #office",
+    "panel_text": [
+      "Me explaining to relatives why I have no savings yet"
+    ],
+    "hashtags": [
+      "#startup",
+      "#corporate",
+      "#relatable",
+      "#office"
+    ],
+    "template": {
+      "id": "imt-35692",
+      "name": "Aap log mujhe galat samajh rahe hai",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Aap-log-mujhe-galat-samajh-rahe-hai.webp",
+      "added": "2024-08-27",
+      "source": "indianmemetemplates.com, added 2024-08-27"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable corporate startup lingo used during casual family events.\nEvergreen joke\nTemplate: Aap log mujhe galat samajh rahe hai",
+    "status": "pending",
+    "angle": "startup jargon",
+    "media_path": "generated/meme_20261229_8.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_8.jpg",
+    "telegram_message_id": 508
   }
 ]
