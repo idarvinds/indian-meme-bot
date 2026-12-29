@@ -12121,5 +12121,114 @@
     "media_path": "generated/meme_20261229_14.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_14.jpg",
     "telegram_message_id": 515
+  },
+  {
+    "id": "meme_20261229_15",
+    "date": "2026-12-29",
+    "created_at": "2026-12-29T12:38:06+00:00",
+    "kind": "reel",
+    "pillar": "office",
+    "urgent": false,
+    "timely": false,
+    "topic": "Meetings that could be an email in corporate offices",
+    "caption": "Pure pain. Yeh meeting sach mein ek email ho sakti thi bhai! 😭\n\n#corporatelife #officememes #corporatehumor #relatable",
+    "panel_text": [
+      "When manager schedules a hour meeting for a simple update"
+    ],
+    "hashtags": [
+      "#corporatelife",
+      "#officememes",
+      "#corporatehumor",
+      "#relatable"
+    ],
+    "template": {
+      "id": "giphy-fq6xyKgDC0eAE2ezxV",
+      "name": "Angry Work by Robert E Blackmon",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMG41M2s5dTJlNXBuM2xlcXB2MjRwNnlwZXltZXlhcHI1aDU4b29vYSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/fq6xyKgDC0eAE2ezxV/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable corporate humor about endless meetings that waste time and could easily be a simple email, highly engaging for the Indian workforce.\nEvergreen joke\nTemplate: Angry Work by Robert E Blackmon",
+    "status": "pending",
+    "angle": "meetings that could be an email",
+    "media_path": "generated/meme_20261229_15.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_15.mp4",
+    "telegram_message_id": 520
+  },
+  {
+    "id": "meme_20261229_16",
+    "date": "2026-12-29",
+    "created_at": "2026-12-29T12:38:11+00:00",
+    "kind": "image",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": false,
+    "topic": "Old Bollywood logic where heroes hide their identity with just a pair of spectacles",
+    "caption": "Clark Kent se bhi fast disguise hai bhai ka! 🤓🎬\n\n#bollywood #logic #memes #desi",
+    "panel_text": [
+      "When hero takes off his glasses and villain fails to recognize him"
+    ],
+    "hashtags": [
+      "#bollywood",
+      "#logic",
+      "#memes",
+      "#desi"
+    ],
+    "template": {
+      "id": "imt-34858",
+      "name": "Turkish Shooter Yusuf Dikec at Olympics",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Turkish-shooter-Yusuf-Dikec-at-olympics.jpg",
+      "added": "2024-08-09",
+      "source": "indianmemetemplates.com, added 2024-08-09"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Old Bollywood trope of secret identities using cheap disguises is a timeless relatable joke for all movie buffs.\nEvergreen joke\nTemplate: Turkish Shooter Yusuf Dikec at Olympics",
+    "status": "pending",
+    "angle": "old Bollywood logic",
+    "media_path": "generated/meme_20261229_16.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_16.jpg",
+    "telegram_message_id": 521
+  },
+  {
+    "id": "meme_20261229_17",
+    "date": "2026-12-29",
+    "created_at": "2026-12-29T12:38:31+00:00",
+    "kind": "reel",
+    "pillar": "festivals_seasons",
+    "urgent": false,
+    "timely": false,
+    "topic": "Winter mornings and blanket struggle",
+    "caption": "Releasing this blanket grip requires more willpower than passing final exams.\n\n#winter #relatable #morning #memes",
+    "panel_text": [
+      "Me trying to leave my warm blanket on a freezing winter morning"
+    ],
+    "hashtags": [
+      "#winter",
+      "#relatable",
+      "#morning",
+      "#memes"
+    ],
+    "template": {
+      "id": "giphy-3otPoDrIP1k8Kkqk00",
+      "name": "Yeh Jawaani Hai Deewani Bollywood",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media4.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMW15eGxqaGkxem0yOGhmdmthN3pjMWt0a3MxYWM5aGhmOWpiZ2tvOCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3otPoDrIP1k8Kkqk00/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Winter mornings make leaving the warm blanket feel like an impossible emotional and physical task for everyone in India.\nEvergreen joke\nTemplate: Yeh Jawaani Hai Deewani Bollywood",
+    "status": "pending",
+    "angle": "winter mornings and blankets",
+    "media_path": "generated/meme_20261229_17.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_17.mp4",
+    "telegram_message_id": 522
   }
 ]
