@@ -11677,5 +11677,123 @@
     "media_path": "generated/meme_20261229_3.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_3.jpg",
     "telegram_message_id": 498
+  },
+  {
+    "id": "meme_20261229_4",
+    "date": "2026-12-29",
+    "created_at": "2026-12-29T00:30:38+00:00",
+    "kind": "image",
+    "pillar": "cricket",
+    "urgent": false,
+    "timely": false,
+    "topic": "last over cricket tension and nail biting fan reactions",
+    "caption": "Pols aa gayi pols... dil ki dhadkan ruk gayi hai bhai log! 💀🏏\n\n#cricket #lastover #maahol #relatable",
+    "panel_text": [
+      "Jab last over me chahiye run aur non-striker pe tailender ho"
+    ],
+    "hashtags": [
+      "#cricket",
+      "#lastover",
+      "#maahol",
+      "#relatable"
+    ],
+    "template": {
+      "id": "imt-29014",
+      "name": "Oye pols aagi pols pols",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Oye-pols-aagi-pols-pols.jpg",
+      "added": "2023-03-03",
+      "source": "indianmemetemplates.com, added 2023-03-03"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Fits the evergreen cricket angle focusing on nail-biting last over finishes in close matches.\nEvergreen joke\nTemplate: Oye pols aagi pols pols",
+    "status": "pending",
+    "angle": "last-over tension and nail-biting",
+    "media_path": "generated/meme_20261229_4.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_4.jpg",
+    "telegram_message_id": 501
+  },
+  {
+    "id": "meme_20261229_5",
+    "date": "2026-12-29",
+    "created_at": "2026-12-29T00:30:41+00:00",
+    "kind": "image",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "family whatsapp group good morning messages",
+    "caption": "Mummy papa forwarding flowers and sunrise to kickstart the day.\n\n#family #whatsapp #desi #relatable #mumbaikar",
+    "panel_text": [
+      "Opening family group at am and seeing good morning sunrise pics"
+    ],
+    "hashtags": [
+      "#family",
+      "#whatsapp",
+      "#desi",
+      "#relatable",
+      "#mumbaikar"
+    ],
+    "template": {
+      "id": "imt-28797",
+      "name": "A few moments later",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/a-few-moments-later.jpg",
+      "added": "2023-02-28",
+      "source": "indianmemetemplates.com, added 2023-02-28"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "The family WhatsApp group is a universal desi experience, filled with daily high-resolution good morning forwards by elders.\nEvergreen joke\nTemplate: A few moments later",
+    "status": "pending",
+    "angle": "the family WhatsApp group",
+    "media_path": "generated/meme_20261229_5.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_5.jpg",
+    "telegram_message_id": 502
+  },
+  {
+    "id": "meme_20261229_6",
+    "date": "2026-12-29",
+    "created_at": "2026-12-29T00:31:00+00:00",
+    "kind": "image",
+    "pillar": "viral_trend",
+    "urgent": false,
+    "timely": true,
+    "topic": "lottery sangbad",
+    "caption": "Ab direct Goa trip aur naya iPhone book hone wala hai guys! 💸\n\n#lottery #relatable #dream #memes",
+    "panel_text": [
+      "Me after buying a single lottery ticket worth twenty rupees:"
+    ],
+    "hashtags": [
+      "#lottery",
+      "#relatable",
+      "#dream",
+      "#memes"
+    ],
+    "template": {
+      "id": "imt-41940",
+      "name": "Absolute Cinema",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Absolute-Cinema.jpg",
+      "added": "2025-05-17",
+      "source": "indianmemetemplates.com, added 2025-05-17"
+    },
+    "source": {
+      "title": "Sikkim State Dear X-MAS Bumper Result 2026 LIVE, 26 December; Rs 3 Cr Prize Winner, Full Result & How To Claim",
+      "link": "https://www.goodreturns.in/news/sikkim-state-dear-x-mas-bumper-result-2026-live-26-december-rs-3-crore-winner-results-how-to-claim-1556585.html",
+      "feed": "google_trends",
+      "trend": "lottery sangbad",
+      "traffic": 50000
+    },
+    "source_url": "https://www.goodreturns.in/news/sikkim-state-dear-x-mas-bumper-result-2026-live-26-december-rs-3-crore-winner-results-how-to-claim-1556585.html",
+    "why_relevant": "The Sikkim State Lottery results have massive search volume and working class dreaming big every single day.\nGoogle trend: lottery sangbad (50,000+ searches)\nHeadline: Sikkim State Dear X-MAS Bumper Result 2026 LIVE, 26 December; Rs 3 Cr Prize Winner, Full Result & How To Claim\nTemplate: Absolute Cinema\nSource: https://www.goodreturns.in/news/sikkim-state-dear-x-mas-bumper-result-2026-live-26-december-rs-3-crore-winner-results-how-to-claim-1556585.html",
+    "status": "pending",
+    "angle": null,
+    "media_path": "generated/meme_20261229_6.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_6.jpg",
+    "telegram_message_id": 503
   }
 ]
