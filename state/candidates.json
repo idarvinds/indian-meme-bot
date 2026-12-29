@@ -12164,7 +12164,7 @@
     "created_at": "2026-12-29T12:38:11+00:00",
     "kind": "image",
     "pillar": "bollywood_ott",
-    "urgent": false,
+    "urgent": true,
     "timely": false,
     "topic": "Old Bollywood logic where heroes hide their identity with just a pair of spectacles",
     "caption": "Clark Kent se bhi fast disguise hai bhai ka! 🤓🎬\n\n#bollywood #logic #memes #desi",
@@ -12189,11 +12189,20 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Old Bollywood trope of secret identities using cheap disguises is a timeless relatable joke for all movie buffs.\nEvergreen joke\nTemplate: Turkish Shooter Yusuf Dikec at Olympics",
-    "status": "pending",
+    "status": "posted",
     "angle": "old Bollywood logic",
     "media_path": "generated/meme_20261229_16.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_16.jpg",
-    "telegram_message_id": 521
+    "telegram_message_id": 521,
+    "approved_at": "2026-12-29T12:38:59+00:00",
+    "post_now": false,
+    "posted_at": "2026-12-29T12:39:26+00:00",
+    "ig_media_id": "18008240180809710",
+    "crossposts": {
+      "facebook": {
+        "id": "1518721721321682_122109089229585822"
+      }
+    }
   },
   {
     "id": "meme_20261229_17",
@@ -12230,5 +12239,122 @@
     "media_path": "generated/meme_20261229_17.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_17.mp4",
     "telegram_message_id": 522
+  },
+  {
+    "id": "meme_20261229_18",
+    "date": "2026-12-29",
+    "created_at": "2026-12-29T12:39:05+00:00",
+    "kind": "reel",
+    "pillar": "viral_trend",
+    "urgent": false,
+    "timely": true,
+    "topic": "JEE Main City Intimation Slip",
+    "caption": "Sharma ji ka beta getting home district centre while you get a resort in a different state.\n\n#jeemain #engineering #examstress #relatable #students",
+    "panel_text": [
+      "When you check your JEE city slip and the exam centre is in another solar system"
+    ],
+    "hashtags": [
+      "#jeemain",
+      "#engineering",
+      "#examstress",
+      "#relatable",
+      "#students"
+    ],
+    "template": {
+      "id": "giphy-0FWwHmXo13ZIfGLu3u",
+      "name": "Vikram Vedha Wtf by Hrithik Roshan",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkZzNoYnQybXlpdGJ2d2tqOGJrNGl4aHRpMDYycXcwajRtaTV6bjdicCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/0FWwHmXo13ZIfGLu3u/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": {
+      "title": "JEE Main City Intimation Slip 2027 LIVE: Download Link, How to Check Exam Date & City",
+      "link": "https://www.shiksha.com/news/engineering-jee-main-city-intimation-slip-2027-live-city-date-allotment-at-jeemain-nta-nic-in-blogId-250598",
+      "feed": "google_trends",
+      "trend": "jee main city slip release",
+      "traffic": 2000
+    },
+    "source_url": "https://www.shiksha.com/news/engineering-jee-main-city-intimation-slip-2027-live-city-date-allotment-at-jeemain-nta-nic-in-blogId-250598",
+    "why_relevant": "JEE Main city slip release is trending heavily among students across India, making exam centre anxiety super relatable.\nGoogle trend: jee main city slip release (2,000+ searches)\nHeadline: JEE Main City Intimation Slip 2027 LIVE: Download Link, How to Check Exam Date & City\nTemplate: Vikram Vedha Wtf by Hrithik Roshan\nSource: https://www.shiksha.com/news/engineering-jee-main-city-intimation-slip-2027-live-city-date-allotment-at-jeemain-nta-nic-in-blogId-250598",
+    "status": "pending",
+    "angle": null,
+    "media_path": "generated/meme_20261229_18.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_18.mp4",
+    "telegram_message_id": 525
+  },
+  {
+    "id": "meme_20261229_19",
+    "date": "2026-12-29",
+    "created_at": "2026-12-29T12:39:08+00:00",
+    "kind": "image",
+    "pillar": "tech_money",
+    "urgent": false,
+    "timely": false,
+    "topic": "UPI payment fails at the worst moment during street shopping",
+    "caption": "Bhai ek bar aur scan karke dekh lo, network ka hi issue hoga! 💀\n\n#upi #relatable #comedy #memes",
+    "panel_text": [
+      "Jab pani puri khane ke baad QR code scan karo aur net gayab ho jaye"
+    ],
+    "hashtags": [
+      "#upi",
+      "#relatable",
+      "#comedy",
+      "#memes"
+    ],
+    "template": {
+      "id": "imt-43307",
+      "name": "Ghum phir kar ke phir tanav aa gaya",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Ghum-phir-kar-ke-phir-tanav-aa-gaya.webp",
+      "added": "2025-07-26",
+      "source": "indianmemetemplates.com, added 2025-07-26"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "UPI is a universal Indian experience, and payment failing right when the auto-wallah or pani puri seller is staring at you creates instant panic and relatability across all demographics.\nEvergreen joke\nTemplate: Ghum phir kar ke phir tanav aa gaya",
+    "status": "pending",
+    "angle": "UPI payment fails at the worst moment",
+    "media_path": "generated/meme_20261229_19.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_19.jpg",
+    "telegram_message_id": 526
+  },
+  {
+    "id": "meme_20261229_20",
+    "date": "2026-12-29",
+    "created_at": "2026-12-29T12:39:13+00:00",
+    "kind": "image",
+    "pillar": "regional",
+    "urgent": false,
+    "timely": false,
+    "topic": "State-wise Indian wedding styles and food culture",
+    "caption": "Pehle pankt mein baithna hai ya buffet lootna hai? Decide karo!\n\n#desi #wedding #food #humour",
+    "panel_text": [
+      "South Indian weddings: Filter coffee & banana leaf meals",
+      "North Indian weddings: Butter chicken & buffet chaos"
+    ],
+    "hashtags": [
+      "#desi",
+      "#wedding",
+      "#food",
+      "#humour"
+    ],
+    "template": {
+      "id": "110163934",
+      "name": "I Bet He's Thinking About Other Women",
+      "group": "global",
+      "panels": 2,
+      "image_url": "https://i.imgflip.com/1tl71a.jpg",
+      "source": "Imgflip popularity feed"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Captures the unique and affectionate differences between North and South Indian wedding food and rituals.\nEvergreen joke\nTemplate: I Bet He's Thinking About Other Women",
+    "status": "pending",
+    "angle": "state-wise wedding styles",
+    "media_path": "generated/meme_20261229_20.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_20.jpg",
+    "telegram_message_id": 527
   }
 ]
