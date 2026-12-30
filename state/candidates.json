@@ -12808,5 +12808,48 @@
     "media_path": "generated/meme_20261230_6.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261230_6.jpg",
     "telegram_message_id": 544
+  },
+  {
+    "id": "meme_20261230_7",
+    "date": "2026-12-30",
+    "created_at": "2026-12-30T16:50:41+00:00",
+    "kind": "image",
+    "pillar": "viral_trend",
+    "urgent": true,
+    "timely": true,
+    "topic": "India vs South Africa T20 match ending winning streak",
+    "caption": "Winning streak ka aisi taisi ho gaya bhai. Tag that friend jo match start hone se pehle hi party maang raha tha!\n\n#indvsa #cricketmemes #teamindia #memesdaily",
+    "panel_text": [
+      "Jab aapko laga tha ki team easily series jeet jayegi"
+    ],
+    "hashtags": [
+      "#indvsa",
+      "#cricketmemes",
+      "#teamindia",
+      "#memesdaily"
+    ],
+    "template": {
+      "id": "imt-29009",
+      "name": "Directed by Robert B. Weide",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Directed-by-Robert-B-Weide.jpg",
+      "added": "2023-03-03",
+      "source": "indianmemetemplates.com, added 2023-03-03"
+    },
+    "source": {
+      "title": "Kapp, Tryon turn on the style as South Africa square T20I series",
+      "link": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-2nd-t20i-1548869/match-report",
+      "feed": "google_trends",
+      "trend": "india vs south africa",
+      "traffic": 200000
+    },
+    "source_url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-2nd-t20i-1548869/match-report",
+    "why_relevant": "India vs South Africa cricket series is trending heavily on Google searches in India with over two hundred thousand searches after the winning streak ended.\nGoogle trend: india vs south africa (200,000+ searches)\nHeadline: Kapp, Tryon turn on the style as South Africa square T20I series\nTemplate: Directed by Robert B. Weide\nSource: https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-2nd-t20i-1548869/match-report",
+    "status": "pending",
+    "angle": null,
+    "media_path": "generated/meme_20261230_7.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261230_7.jpg",
+    "telegram_message_id": 548
   }
 ]
