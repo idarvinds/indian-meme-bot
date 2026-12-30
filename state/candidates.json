@@ -11642,7 +11642,7 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relatable corporate struggle of leaving bed for office travel.\nEvergreen joke\nTemplate: Monkey dancing on a beach wearing bikini",
-    "status": "pending",
+    "status": "expired",
     "angle": "work from home vs return to office",
     "media_path": "generated/meme_20261229_1.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_1.jpg",
@@ -12535,5 +12535,233 @@
     "media_path": "generated/meme_20261229_24.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261229_24.mp4",
     "telegram_message_id": 535
+  },
+  {
+    "id": "meme_20261230_1",
+    "date": "2026-12-30",
+    "created_at": "2026-12-30T02:30:43+00:00",
+    "kind": "image",
+    "pillar": "food",
+    "urgent": false,
+    "timely": false,
+    "topic": "Swiggy and Zomato late nights",
+    "caption": "No judgement please, midnight cravings are a legal right of every desi human.\n\n#swiggy #zomato #foodie #midnightcravings",
+    "panel_text": [
+      "Me ordering biryani at two in the morning after saying kal se diet start karunga"
+    ],
+    "hashtags": [
+      "#swiggy",
+      "#zomato",
+      "#foodie",
+      "#midnightcravings"
+    ],
+    "template": {
+      "id": "imt-41918",
+      "name": "Rizwan Ya To Win Hai Ya To Learn Hai",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Rizwan-Ya-To-Win-Hai-Ya-To-Learn-Hai.webp",
+      "added": "2025-05-17",
+      "source": "indianmemetemplates.com, added 2025-05-17"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable late night food cravings and delivery app usage common among all desi youth and working professionals.\nEvergreen joke\nTemplate: Rizwan Ya To Win Hai Ya To Learn Hai",
+    "status": "pending",
+    "angle": "Swiggy and Zomato late nights",
+    "media_path": "generated/meme_20261230_1.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261230_1.jpg",
+    "telegram_message_id": 539
+  },
+  {
+    "id": "meme_20261230_2",
+    "date": "2026-12-30",
+    "created_at": "2026-12-30T02:30:54+00:00",
+    "kind": "image",
+    "pillar": "cricket",
+    "urgent": false,
+    "timely": false,
+    "topic": "fantasy league heartbreak",
+    "caption": "Har baar ka dukh, fantasy team ne phir se dil tod diya! 😭🏏\n\n#cricket #fantasy #ipl #memes",
+    "panel_text": [
+      "Jab aapne apna sabse bharosemand khiladi captain banaya ho aur woh pehli hi ball par out ho jaye"
+    ],
+    "hashtags": [
+      "#cricket",
+      "#fantasy",
+      "#ipl",
+      "#memes"
+    ],
+    "template": {
+      "id": "imt-42507",
+      "name": "Aap lesbian hai",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/aap-lesbian-hai.webp",
+      "added": "2025-06-02",
+      "source": "indianmemetemplates.com, added 2025-06-02"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "The universal pain of fantasy team captains failing right when you need them most is a timeless fan experience.\nEvergreen joke\nTemplate: Aap lesbian hai",
+    "status": "pending",
+    "angle": "fantasy league heartbreak",
+    "media_path": "generated/meme_20261230_2.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261230_2.jpg",
+    "telegram_message_id": 540
+  },
+  {
+    "id": "meme_20261230_3",
+    "date": "2026-12-30",
+    "created_at": "2026-12-30T02:30:57+00:00",
+    "kind": "image",
+    "pillar": "office",
+    "urgent": false,
+    "timely": false,
+    "topic": "HR asking expected salary in interview",
+    "caption": "Culture strong hai par salary ke naam pe chai biscuit milega! Tag that friend.\n\n#corporatelife #officememes #jobinterviews #relatable",
+    "panel_text": [
+      "HR asking your expected CTC after telling you the company has a great culture"
+    ],
+    "hashtags": [
+      "#corporatelife",
+      "#officememes",
+      "#jobinterviews",
+      "#relatable"
+    ],
+    "template": {
+      "id": "imt-44096",
+      "name": "James McAvoy laughing in the toilet",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/james-mcavoy-laughing-in-toilet.webp",
+      "added": "2025-09-02",
+      "source": "indianmemetemplates.com, added 2025-09-02"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Evergreen corporate struggle during job switch negotiations and lowballing.\nEvergreen joke\nTemplate: James McAvoy laughing in the toilet",
+    "status": "pending",
+    "angle": "interview and HR rounds",
+    "media_path": "generated/meme_20261230_3.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261230_3.jpg",
+    "telegram_message_id": 541
+  },
+  {
+    "id": "meme_20261230_4",
+    "date": "2026-12-30",
+    "created_at": "2026-12-30T02:31:05+00:00",
+    "kind": "image",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "hostel mess food survival",
+    "caption": "Mom ko lagta hai beta diet follow kar raha hai, par asli diet toh hostel ka hidden stock hai.\n\n#hostellife #collegememories #desihumor #relatable",
+    "panel_text": [
+      "Mom sending video call to check if you are eating healthy",
+      "You hiding the packet of local bhujia and stale bread"
+    ],
+    "hashtags": [
+      "#hostellife",
+      "#collegememories",
+      "#desihumor",
+      "#relatable"
+    ],
+    "template": {
+      "id": "224514655",
+      "name": "Anime Girl Hiding from Terminator",
+      "group": "global",
+      "panels": 2,
+      "image_url": "https://i.imgflip.com/3po4m7.jpg",
+      "source": "Imgflip popularity feed"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Hostel and PG life is an evergreen college experience that every student across India relates to deeply, especially surviving the legendary mess food.\nEvergreen joke\nTemplate: Anime Girl Hiding from Terminator",
+    "status": "pending",
+    "angle": "hostel and PG life",
+    "media_path": "generated/meme_20261230_4.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261230_4.jpg",
+    "telegram_message_id": 542
+  },
+  {
+    "id": "meme_20261230_5",
+    "date": "2026-12-30",
+    "created_at": "2026-12-30T02:31:11+00:00",
+    "kind": "image",
+    "pillar": "regional",
+    "urgent": false,
+    "timely": false,
+    "topic": "Bengaluru traffic and weather",
+    "caption": "Only in Namma Bengaluru can you experience all seasons before reaching office! Tag your IT buddy.\n\n#bengalurutraffic #nammabengaluru #weather #relatable",
+    "panel_text": [
+      "Leaving home early for office but getting stuck in traffic while weather changes four times."
+    ],
+    "hashtags": [
+      "#bengalurutraffic",
+      "#nammabengaluru",
+      "#weather",
+      "#relatable"
+    ],
+    "template": {
+      "id": "imt-29052",
+      "name": "What are meme templates?",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Distracted-Boyfriend.jpg",
+      "added": "2023-03-04",
+      "source": "indianmemetemplates.com, added 2023-03-04"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Captures the daily struggle of Bengaluru weather changing while stuck in Silk Board traffic.\nEvergreen joke\nTemplate: What are meme templates?",
+    "status": "pending",
+    "angle": "Bengaluru traffic and weather",
+    "media_path": "generated/meme_20261230_5.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261230_5.jpg",
+    "telegram_message_id": 543
+  },
+  {
+    "id": "meme_20261230_6",
+    "date": "2026-12-30",
+    "created_at": "2026-12-30T02:31:18+00:00",
+    "kind": "image",
+    "pillar": "viral_trend",
+    "urgent": false,
+    "timely": true,
+    "topic": "Ration Card Complaint on WhatsApp",
+    "caption": "Mummy ka naya tech era shuru ho gaya hai bhai log! Tag that friend who becomes family IT support.\n\n#RationCard #WhatsApp #DesiHumor #Relatable",
+    "panel_text": [
+      "Jab mummy bole ki ration wale ne chawal kam diye hain aur complaint WhatsApp pe karni hai"
+    ],
+    "hashtags": [
+      "#RationCard",
+      "#WhatsApp",
+      "#DesiHumor",
+      "#Relatable"
+    ],
+    "template": {
+      "id": "imt-34702",
+      "name": "Chin Tapak Dum Dum",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/chin-tapak-dum-dum.jpg",
+      "added": "2024-07-30",
+      "source": "indianmemetemplates.com, added 2024-07-30"
+    },
+    "source": {
+      "title": "Ration Card Complaint on WhatsApp: राशन कम मिले या वितरण में हो गड़बड़ी, घर बैठे WhatsApp से ऐसे करें शिकायत",
+      "link": "https://navbharatlive.com/utility-news/ration-card-complaint-whatsapp-number-process-kns18",
+      "feed": "google_trends",
+      "trend": "राशन कार्ड",
+      "traffic": 500
+    },
+    "source_url": "https://navbharatlive.com/utility-news/ration-card-complaint-whatsapp-number-process-kns18",
+    "why_relevant": "Ration card grievances via WhatsApp is trending on Google search as people look for digital ways to complain about ration distribution issues.\nGoogle trend: राशन कार्ड (500+ searches)\nHeadline: Ration Card Complaint on WhatsApp: राशन कम मिले या वितरण में हो गड़बड़ी, घर बैठे WhatsApp से ऐसे करें शिकायत\nTemplate: Chin Tapak Dum Dum\nSource: https://navbharatlive.com/utility-news/ration-card-complaint-whatsapp-number-process-kns18",
+    "status": "pending",
+    "angle": null,
+    "media_path": "generated/meme_20261230_6.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261230_6.jpg",
+    "telegram_message_id": 544
   }
 ]
