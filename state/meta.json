@@ -132,16 +132,16 @@
     "south africa women's national cricket team vs india women's national cricket team match scorecard"
   ],
   "learned_pillars": {
-    "food": 0.68,
     "office": 0.79,
-    "college": 1.8,
+    "tech_money": 0.98,
     "festivals_seasons": 0.6,
     "bollywood_ott": 1.16,
     "cricket": 0.97,
-    "viral_trend": 1.05,
+    "regional": 0.6,
     "family": 0.8,
-    "tech_money": 0.98,
-    "regional": 0.6
+    "college": 1.8,
+    "viral_trend": 1.05,
+    "food": 0.68
   },
   "learned_reel_factor": 1.0,
   "previous_day": {
