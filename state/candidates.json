@@ -13348,5 +13348,120 @@
     "media_path": "generated/meme_20261231_12.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261231_12.jpg",
     "telegram_message_id": 567
+  },
+  {
+    "id": "meme_20270101_1",
+    "date": "2027-01-01",
+    "created_at": "2026-12-31T19:54:22+00:00",
+    "kind": "reel",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": false,
+    "topic": "movie trailer vs actual movie plot disappointment",
+    "caption": "Director ne trailer mein saara budget aur plot khatam kar diya tha kya! 💀\n\n#Bollywood #Movies #Relatable #Memes",
+    "panel_text": [
+      "Teaser mein minute action vs movie ke baaki ghante boring gyaan"
+    ],
+    "hashtags": [
+      "#Bollywood",
+      "#Movies",
+      "#Relatable",
+      "#Memes"
+    ],
+    "template": {
+      "id": "giphy-7Gr9aOdEAVFrb7112Z",
+      "name": "Shah Rukh Khan Bollywood by ISHQ",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkbjBpZDB1OW1pdWpzamNwajFyMHBpYm4wbzA4emdvNG5iYWxvN2ozbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7Gr9aOdEAVFrb7112Z/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the universal movie-goer experience of getting hyped by a action-packed two-minute teaser only to watch a three-hour boring film.\nEvergreen joke\nTemplate: Shah Rukh Khan Bollywood by ISHQ",
+    "status": "pending",
+    "angle": "trailer vs actual movie",
+    "media_path": "generated/meme_20270101_1.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20270101_1.mp4",
+    "telegram_message_id": 571
+  },
+  {
+    "id": "meme_20270101_2",
+    "date": "2027-01-01",
+    "created_at": "2026-12-31T19:54:30+00:00",
+    "kind": "reel",
+    "pillar": "tech_money",
+    "urgent": false,
+    "timely": false,
+    "topic": "stock market and crypto gurus giving unsolicited advice",
+    "caption": "Bhai pehle Rs ka recharge toh dhang se kara le, Warren Buffett ka chhota bhai.\n\n#stockmarket #crypto #desi #relatable #humour",
+    "panel_text": [
+      "When the guy who lost all his pocket money in crypto starts explaining macro economics and bull runs"
+    ],
+    "hashtags": [
+      "#stockmarket",
+      "#crypto",
+      "#desi",
+      "#relatable",
+      "#humour"
+    ],
+    "template": {
+      "id": "giphy-73jOvSbfYFXhHjhzjB",
+      "name": "Matka King by Prime Video India",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media4.giphy.com/media/v1.Y2lkPTk4NTFiMGRkOGM0ZDVmbWxtc2c1OXEwdXBnOGE3OWJvOGJjOHd2cDhrZzBwbHc5eSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/73jOvSbfYFXhHjhzjB/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the ubiquitous phenomenon of self-proclaimed financial influencers and friends giving heavy stock market gyaan after one lucky trade.\nEvergreen joke\nTemplate: Matka King by Prime Video India",
+    "status": "pending",
+    "angle": "stock market and crypto gurus",
+    "media_path": "generated/meme_20270101_2.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20270101_2.mp4",
+    "telegram_message_id": 572
+  },
+  {
+    "id": "meme_20270101_3",
+    "date": "2027-01-01",
+    "created_at": "2026-12-31T19:54:55+00:00",
+    "kind": "reel",
+    "pillar": "viral_trend",
+    "urgent": false,
+    "timely": true,
+    "topic": "Prabhas Spirit movie announcement hype",
+    "caption": "Patience level: waiting for Sandeep Reddy Vanga to drop one single poster of Spirit.\n\n#spirit #prabhas #movielovers #trending",
+    "panel_text": [
+      "Me waiting for any small update about Prabhas in Spirit movie"
+    ],
+    "hashtags": [
+      "#spirit",
+      "#prabhas",
+      "#movielovers",
+      "#trending"
+    ],
+    "template": {
+      "id": "giphy-IHuF78peMmj3G",
+      "name": "Shahrukh Khan Flirting",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media1.giphy.com/media/v1.Y2lkPTk4NTFiMGRkZzNoYnQybXlpdGJ2d2tqOGJrNGl4aHRpMDYycXcwajRtaTV6bjdicCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/IHuF78peMmj3G/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": {
+      "title": "Spirit Pre-Teaser: Prabhas In Sandeep Reddy Vanga's Wildest Cop-Saga With Triptii Dimri",
+      "link": "https://www.mensxp.com/entertainment/bollywood/187538-spirit-pre-teaser-prabhas-sandeep-reddy-vanga-triptii-dimri.html?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR92Jl1mZymzqFCvk42vg9_6URnqi2waOYJghG-aRzCrjRK7mTkgR2i78JAfiQ_aem_T_cyh1aH3USPZ2heMZ2a4A",
+      "feed": "google_trends",
+      "trend": "spirit movie sandeep reddy vanga",
+      "traffic": 2000
+    },
+    "source_url": "https://www.mensxp.com/entertainment/bollywood/187538-spirit-pre-teaser-prabhas-sandeep-reddy-vanga-triptii-dimri.html?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR92Jl1mZymzqFCvk42vg9_6URnqi2waOYJghG-aRzCrjRK7mTkgR2i78JAfiQ_aem_T_cyh1aH3USPZ2heMZ2a4A",
+    "why_relevant": "Prabhas and Sandeep Reddy Vanga's upcoming action film Spirit is trending heavily on Google search with massive fan anticipation.\nGoogle trend: spirit movie sandeep reddy vanga (2,000+ searches)\nHeadline: Spirit Pre-Teaser: Prabhas In Sandeep Reddy Vanga's Wildest Cop-Saga With Triptii Dimri\nTemplate: Shahrukh Khan Flirting\nSource: https://www.mensxp.com/entertainment/bollywood/187538-spirit-pre-teaser-prabhas-sandeep-reddy-vanga-triptii-dimri.html?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR92Jl1mZymzqFCvk42vg9_6URnqi2waOYJghG-aRzCrjRK7mTkgR2i78JAfiQ_aem_T_cyh1aH3USPZ2heMZ2a4A",
+    "status": "pending",
+    "angle": null,
+    "media_path": "generated/meme_20270101_3.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20270101_3.mp4",
+    "telegram_message_id": 573
   }
 ]
