@@ -12851,5 +12851,230 @@
     "media_path": "generated/meme_20261230_7.jpg",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261230_7.jpg",
     "telegram_message_id": 548
+  },
+  {
+    "id": "meme_20261231_1",
+    "date": "2026-12-31",
+    "created_at": "2026-12-31T02:30:44+00:00",
+    "kind": "image",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "Desi family in-laws visiting home",
+    "caption": "Pura vibe hi change ho gaya ek minute mein! Relatable hai toh share karo.\n\n#desifamily #relatives #funny #memes",
+    "panel_text": [
+      "Jab sasural wale achanak bole ki hum ghar aa rahe hain aur mummy-papa pura ghar badal dein"
+    ],
+    "hashtags": [
+      "#desifamily",
+      "#relatives",
+      "#funny",
+      "#memes"
+    ],
+    "template": {
+      "id": "imt-41800",
+      "name": "Puneet Superstar maine apna dharam parivartan kar liya hai",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Puneet-Superstar-maine-apna-dharam-parivartan-kar-liya-hai.webp",
+      "added": "2025-05-14",
+      "source": "indianmemetemplates.com, added 2025-05-14"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Evergreen relatable humor about the sudden transformation of a house when strict in-laws arrive for a visit.\nEvergreen joke\nTemplate: Puneet Superstar maine apna dharam parivartan kar liya hai",
+    "status": "pending",
+    "angle": "in-laws",
+    "media_path": "generated/meme_20261231_1.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261231_1.jpg",
+    "telegram_message_id": 550
+  },
+  {
+    "id": "meme_20261231_2",
+    "date": "2026-12-31",
+    "created_at": "2026-12-31T02:30:50+00:00",
+    "kind": "reel",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "exam night before preparation",
+    "caption": "Pura saal maza kiya, ab raat ko back-benchers wale astronaut ban rahe hain. Pass kara de bhagwan!\n\n#engineering #students #collegelife #exams",
+    "panel_text": [
+      "Me trying to finish the entire semester syllabus at three AM."
+    ],
+    "hashtags": [
+      "#engineering",
+      "#students",
+      "#collegelife",
+      "#exams"
+    ],
+    "template": {
+      "id": "giphy-yFHkrrbfITemc",
+      "name": "Exams Mr Bean Exam",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkbGFvZ2x5NnVjanFvMzZjOHlxeWF1ZnY5Z2h3ZTVhcjVha3ViMnpndyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/yFHkrrbfITemc/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable eternal student struggle of opening the textbook for the first time on the night before the exam.\nEvergreen joke\nTemplate: Exams Mr Bean Exam",
+    "status": "pending",
+    "angle": "exam night before",
+    "media_path": "generated/meme_20261231_2.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261231_2.mp4",
+    "telegram_message_id": 551
+  },
+  {
+    "id": "meme_20261231_3",
+    "date": "2026-12-31",
+    "created_at": "2026-12-31T02:31:02+00:00",
+    "kind": "image",
+    "pillar": "festivals_seasons",
+    "urgent": false,
+    "timely": false,
+    "topic": "Summer heat and AC remote wars at home",
+    "caption": "Pata nahi kab bill bharna aur sweater pehenna band hoga. Tag that friend who sleeps in a blanket during peak summer!\n\n#summer #desi #relatable #family",
+    "panel_text": [
+      "Me asking papa for AC temperature below twenty four degrees"
+    ],
+    "hashtags": [
+      "#summer",
+      "#desi",
+      "#relatable",
+      "#family"
+    ],
+    "template": {
+      "id": "imt-41749",
+      "name": "Emraan Hashmi showing money",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Emraan-Hashmi-jannat-showing-money.webp",
+      "added": "2025-05-12",
+      "source": "indianmemetemplates.com, added 2025-05-12"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the extreme weather and the everyday family drama over AC temperatures\nEvergreen joke\nTemplate: Emraan Hashmi showing money",
+    "status": "pending",
+    "angle": "summer heat and AC",
+    "media_path": "generated/meme_20261231_3.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261231_3.jpg",
+    "telegram_message_id": 552
+  },
+  {
+    "id": "meme_20261231_4",
+    "date": "2026-12-31",
+    "created_at": "2026-12-31T02:31:12+00:00",
+    "kind": "image",
+    "pillar": "office",
+    "urgent": false,
+    "timely": false,
+    "topic": "manager calls after work hours",
+    "caption": "Work life balance kahan gaya yaar? Har roz ka drama hai ye! Tag that friend who never picks up after shift.\n\n#corporatelife #officememes #relatable #mondayblues",
+    "panel_text": [
+      "Jab raat ke baje manager ka call aaye aur wo bole 'ek chhota sa kaam hai'"
+    ],
+    "hashtags": [
+      "#corporatelife",
+      "#officememes",
+      "#relatable",
+      "#mondayblues"
+    ],
+    "template": {
+      "id": "imt-30278",
+      "name": "Great Khali Beating Puneet Superstar",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Khali-beating-puneet-kumar.jpg",
+      "added": "2023-06-17",
+      "source": "indianmemetemplates.com, added 2023-06-17"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable corporate struggle of receiving work calls long after office hours end\nEvergreen joke\nTemplate: Great Khali Beating Puneet Superstar",
+    "status": "pending",
+    "angle": "manager calls after work hours",
+    "media_path": "generated/meme_20261231_4.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261231_4.jpg",
+    "telegram_message_id": 553
+  },
+  {
+    "id": "meme_20261231_5",
+    "date": "2026-12-31",
+    "created_at": "2026-12-31T02:31:21+00:00",
+    "kind": "image",
+    "pillar": "food",
+    "urgent": false,
+    "timely": false,
+    "topic": "mummy ka khana vs hostel food",
+    "caption": "Mummy ka pyaar and khana has no competition! Tag a friend who misses home food.\n\n#mummykhana #desi #relatable #foodie",
+    "panel_text": [
+      "When you visit home for just one day and mummy asks what you want to eat"
+    ],
+    "hashtags": [
+      "#mummykhana",
+      "#desi",
+      "#relatable",
+      "#foodie"
+    ],
+    "template": {
+      "id": "imt-43230",
+      "name": "Aura Farming Kid",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/aura-farming-kid.webp",
+      "added": "2025-07-20",
+      "source": "indianmemetemplates.com, added 2025-07-20"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Every student or working professional living away from home emotionally craves mummy ke haath ka khana.\nEvergreen joke\nTemplate: Aura Farming Kid",
+    "status": "pending",
+    "angle": "mummy ka khana",
+    "media_path": "generated/meme_20261231_5.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261231_5.jpg",
+    "telegram_message_id": 554
+  },
+  {
+    "id": "meme_20261231_6",
+    "date": "2026-12-31",
+    "created_at": "2026-12-31T02:31:29+00:00",
+    "kind": "reel",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": true,
+    "topic": "box office numbers and fan wars",
+    "caption": "Padosi actor ke collection se match karne ke liye khud hi crore rupaye add kar dete hain! 😭📉\n\n#Bollywood #BoxOffice #FanWars #Meme #DesiHumor",
+    "panel_text": [
+      "Fan clubs inventing new box office numbers every morning like:"
+    ],
+    "hashtags": [
+      "#Bollywood",
+      "#BoxOffice",
+      "#FanWars",
+      "#Meme",
+      "#DesiHumor"
+    ],
+    "template": {
+      "id": "giphy-rSMa0TpXokmwHaAyBX",
+      "name": "Shah Rukh Khan King",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media0.giphy.com/media/v1.Y2lkPTk4NTFiMGRkbjBpZDB1OW1pdWpzamNwajFyMHBpYm4wbzA4emdvNG5iYWxvN2ozbiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/rSMa0TpXokmwHaAyBX/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": {
+      "title": "Bollywood Box Office Collection & Verdicts 2026 - Koimoi",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZGc2S3FXZVRlWDJ0cTgwUmowVlJBTHV1VlZjdDhvQ3J6b2VNS0syUHBGTVZFTEtieHhVV193dlJDcHY1Q3hFeHMzWXNyeWZkSURXbjdnWk5fLTJBeDQtWmlZVGE0LUZfUDdrSXA3N3JxX3RONzg4QU8wVXdLT1ZRRDFUV1BzVEJydXBXQXJTbw?oc=5",
+      "feed": "entertainment_news"
+    },
+    "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZGc2S3FXZVRlWDJ0cTgwUmowVlJBTHV1VlZjdDhvQ3J6b2VNS0syUHBGTVZFTEtieHhVV193dlJDcHY1Q3hFeHMzWXNyeWZkSURXbjdnWk5fLTJBeDQtWmlZVGE0LUZfUDdrSXA3N3JxX3RONzg4QU8wVXdLT1ZRRDFUV1BzVEJydXBXQXJTbw?oc=5",
+    "why_relevant": "Captures the perpetual fan wars on social media where fan clubs inflate box office numbers and collections to prove their favorite star is number one.\nHeadline: Bollywood Box Office Collection & Verdicts 2026 - Koimoi\nTemplate: Shah Rukh Khan King\nSource: https://news.google.com/rss/articles/CBMijwFBVV95cUxQZGc2S3FXZVRlWDJ0cTgwUmowVlJBTHV1VlZjdDhvQ3J6b2VNS0syUHBGTVZFTEtieHhVV193dlJDcHY1Q3hFeHMzWXNyeWZkSURXbjdnWk5fLTJBeDQtWmlZVGE0LUZfUDdrSXA3N3JxX3RONzg4QU8wVXdLT1ZRRDFUV1BzVEJydXBXQXJTbw?oc=5",
+    "status": "pending",
+    "angle": "box office numbers and fan wars",
+    "media_path": "generated/meme_20261231_6.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261231_6.mp4",
+    "telegram_message_id": 555
   }
 ]
