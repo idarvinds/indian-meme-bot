@@ -13221,5 +13221,114 @@
     "media_path": "generated/meme_20261231_9.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261231_9.mp4",
     "telegram_message_id": 562
+  },
+  {
+    "id": "meme_20261231_10",
+    "date": "2026-12-31",
+    "created_at": "2026-12-31T15:04:15+00:00",
+    "kind": "reel",
+    "pillar": "family",
+    "urgent": false,
+    "timely": false,
+    "topic": "diwali festival cleaning emotional trauma",
+    "caption": "Jab mummy ko saaf-saffai mein bachpan ka tuta hua khilona mil jaye aur emotional blackmail shuru ho jaye!\n\n#DiwaliCleaning #DesiMom #Relatable #IndianMemes",
+    "panel_text": [
+      "Mummy finding a school project from ten years ago during Diwali cleaning"
+    ],
+    "hashtags": [
+      "#DiwaliCleaning",
+      "#DesiMom",
+      "#Relatable",
+      "#IndianMemes"
+    ],
+    "template": {
+      "id": "giphy-UnpLiBKbPiCe1UDToU",
+      "name": "A Little Late With Lilly Singh Mom by Lilly Singh",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media4.giphy.com/media/v1.Y2lkPTk4NTFiMGRkazFmN3E2ZTlycTJzY3JnNmp5aDhoaW9qcWZzOXljdWxxbmRqbmt2ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/UnpLiBKbPiCe1UDToU/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the universal desi household trauma of deep cleaning during festive seasons where family members unearth weird vintage items.\nEvergreen joke\nTemplate: A Little Late With Lilly Singh Mom by Lilly Singh",
+    "status": "pending",
+    "angle": "Diwali and festival cleaning",
+    "media_path": "generated/meme_20261231_10.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261231_10.mp4",
+    "telegram_message_id": 565
+  },
+  {
+    "id": "meme_20261231_11",
+    "date": "2026-12-31",
+    "created_at": "2026-12-31T15:04:37+00:00",
+    "kind": "reel",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "placement interview technical round anxiety",
+    "caption": "Placement season ka asli darr toh interview room mein hi shuru hota hai.\n\n#placement #engineering #collegelife #relatable",
+    "panel_text": [
+      "Me after writing hello world and interviewer asking advanced system design questions"
+    ],
+    "hashtags": [
+      "#placement",
+      "#engineering",
+      "#collegelife",
+      "#relatable"
+    ],
+    "template": {
+      "id": "giphy-82SkjxpjEuySEaOVGw",
+      "name": "Screaming Season 5 by Broad City",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkbGFvZ2x5NnVjanFvMzZjOHlxeWF1ZnY5Z2h3ZTVhcjVha3ViMnpndyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/82SkjxpjEuySEaOVGw/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the eternal student panic during campus placements when asked unexpected coding questions.\nEvergreen joke\nTemplate: Screaming Season 5 by Broad City",
+    "status": "pending",
+    "angle": "placements and internships",
+    "media_path": "generated/meme_20261231_11.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261231_11.mp4",
+    "telegram_message_id": 566
+  },
+  {
+    "id": "meme_20261231_12",
+    "date": "2026-12-31",
+    "created_at": "2026-12-31T15:04:41+00:00",
+    "kind": "image",
+    "pillar": "office",
+    "urgent": false,
+    "timely": false,
+    "topic": "appraisal and hike season disappointment",
+    "caption": "Pura saal gadhon ki tarah kaam karke mila sirf chai-samosa budget hike!\n\n#corporatelife #appraisal #hike #officememes",
+    "panel_text": [
+      "Manager explaining why percent hike is enough after record profit"
+    ],
+    "hashtags": [
+      "#corporatelife",
+      "#appraisal",
+      "#hike",
+      "#officememes"
+    ],
+    "template": {
+      "id": "imt-42457",
+      "name": "Shahid Kapoor Wedding Amrita Rao In Vivah",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Shahid-Kapoor-Amrita-Rao-In-Vivah.webp",
+      "added": "2025-05-29",
+      "source": "indianmemetemplates.com, added 2025-05-29"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Appraisal season brings universal corporate anxiety over meager hikes.\nEvergreen joke\nTemplate: Shahid Kapoor Wedding Amrita Rao In Vivah",
+    "status": "pending",
+    "angle": "appraisal and hike season",
+    "media_path": "generated/meme_20261231_12.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261231_12.jpg",
+    "telegram_message_id": 567
   }
 ]
