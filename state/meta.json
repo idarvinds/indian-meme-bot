@@ -132,16 +132,16 @@
     "india vs south africa"
   ],
   "learned_pillars": {
-    "cricket": 0.98,
-    "bollywood_ott": 1.17,
-    "festivals_seasons": 0.6,
-    "regional": 0.6,
-    "tech_money": 1.0,
     "food": 0.69,
-    "viral_trend": 0.88,
+    "family": 0.8,
+    "tech_money": 1.0,
+    "cricket": 0.98,
     "office": 0.81,
+    "viral_trend": 0.88,
+    "regional": 0.6,
     "college": 1.8,
-    "family": 0.8
+    "festivals_seasons": 0.6,
+    "bollywood_ott": 1.17
   },
   "learned_reel_factor": 1.0,
   "previous_day": {
