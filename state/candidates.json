@@ -13071,10 +13071,11 @@
     },
     "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZGc2S3FXZVRlWDJ0cTgwUmowVlJBTHV1VlZjdDhvQ3J6b2VNS0syUHBGTVZFTEtieHhVV193dlJDcHY1Q3hFeHMzWXNyeWZkSURXbjdnWk5fLTJBeDQtWmlZVGE0LUZfUDdrSXA3N3JxX3RONzg4QU8wVXdLT1ZRRDFUV1BzVEJydXBXQXJTbw?oc=5",
     "why_relevant": "Captures the perpetual fan wars on social media where fan clubs inflate box office numbers and collections to prove their favorite star is number one.\nHeadline: Bollywood Box Office Collection & Verdicts 2026 - Koimoi\nTemplate: Shah Rukh Khan King\nSource: https://news.google.com/rss/articles/CBMijwFBVV95cUxQZGc2S3FXZVRlWDJ0cTgwUmowVlJBTHV1VlZjdDhvQ3J6b2VNS0syUHBGTVZFTEtieHhVV193dlJDcHY1Q3hFeHMzWXNyeWZkSURXbjdnWk5fLTJBeDQtWmlZVGE0LUZfUDdrSXA3N3JxX3RONzg4QU8wVXdLT1ZRRDFUV1BzVEJydXBXQXJTbw?oc=5",
-    "status": "pending",
+    "status": "approved",
     "angle": "box office numbers and fan wars",
     "media_path": "generated/meme_20261231_6.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261231_6.mp4",
-    "telegram_message_id": 555
+    "telegram_message_id": 555,
+    "approved_at": "2026-12-31T06:19:26+00:00"
   }
 ]
