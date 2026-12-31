@@ -13112,5 +13112,114 @@
         "id": "1825570525410749"
       }
     }
+  },
+  {
+    "id": "meme_20261231_7",
+    "date": "2026-12-31",
+    "created_at": "2026-12-31T14:43:03+00:00",
+    "kind": "reel",
+    "pillar": "cricket",
+    "urgent": false,
+    "timely": false,
+    "topic": "cricket post-match expert panel analysis on TV",
+    "caption": "Every single living room cricket expert after we lose a close match. True legends of the game.\n\n#cricket #maatchday #desimemes #expert",
+    "panel_text": [
+      "Dad and uncle explaining how they could have won the match better than the actual coach"
+    ],
+    "hashtags": [
+      "#cricket",
+      "#maatchday",
+      "#desimemes",
+      "#expert"
+    ],
+    "template": {
+      "id": "giphy-UOC3PXGn0tZTiE9pvl",
+      "name": "Indian Cricket Team Bcci",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media3.giphy.com/media/v1.Y2lkPTk4NTFiMGRkdndidzlvMzZnMTgzYTFkeXB5dnIzaWZra2c2N3cxNGtycjM5eHdwaiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/UOC3PXGn0tZTiE9pvl/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Evergreen cricket meme on sports news studio debates after an unexpected loss\nEvergreen joke\nTemplate: Indian Cricket Team Bcci",
+    "status": "pending",
+    "angle": "commentary and post-match analysis",
+    "media_path": "generated/meme_20261231_7.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261231_7.mp4",
+    "telegram_message_id": 560
+  },
+  {
+    "id": "meme_20261231_8",
+    "date": "2026-12-31",
+    "created_at": "2026-12-31T14:43:08+00:00",
+    "kind": "image",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": false,
+    "topic": "item songs and wedding dance practice",
+    "caption": "Pados wali aunty after watching one item song on YouTube and signing up for the family sangeet group dance.\n\n#wedding #dance #bollywood #relatable",
+    "panel_text": [
+      "Aunty trying to do professional item song steps during sangeet practice"
+    ],
+    "hashtags": [
+      "#wedding",
+      "#dance",
+      "#bollywood",
+      "#relatable"
+    ],
+    "template": {
+      "id": "imt-34596",
+      "name": "Dog Riding on a Donkey in Cowboy Costume",
+      "group": "desi",
+      "panels": 1,
+      "image_url": "https://indianmemetemplates.com/wp-content/uploads/Dog-Riding-on-a-Donkey-in-Cowboy-Costume.jpg",
+      "added": "2024-07-23",
+      "source": "indianmemetemplates.com, added 2024-07-23"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the universal desi wedding sangeet practice struggle where uncle and aunty try to dance to item songs\nEvergreen joke\nTemplate: Dog Riding on a Donkey in Cowboy Costume",
+    "status": "pending",
+    "angle": "item songs and wedding dance practice",
+    "media_path": "generated/meme_20261231_8.jpg",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261231_8.jpg",
+    "telegram_message_id": 561
+  },
+  {
+    "id": "meme_20261231_9",
+    "date": "2026-12-31",
+    "created_at": "2026-12-31T14:43:13+00:00",
+    "kind": "reel",
+    "pillar": "festivals_seasons",
+    "urgent": false,
+    "timely": false,
+    "topic": "exam season result day panic among students",
+    "caption": "Pados waale uncle is already warming up his loudspeaker for the neighborhood celebration.\n\n#exam #students #relatable #desi",
+    "panel_text": [
+      "Me waiting for my exam results while Sharma ji ka beta scores ninety percent."
+    ],
+    "hashtags": [
+      "#exam",
+      "#students",
+      "#relatable",
+      "#desi"
+    ],
+    "template": {
+      "id": "giphy-txlOHD5DSCcrMADLye",
+      "name": "Star Wars Love by BuzzFeed",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media0.giphy.com/media/v1.Y2lkPTk4NTFiMGRkYWluY3NnMTgza3RhaWRsenhxZDgwOHp6aTBlejloemRnZW1wb25jZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/txlOHD5DSCcrMADLye/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "It targets the universal student anxiety and family drama during exam results time without touching any generic night-before tropes.\nEvergreen joke\nTemplate: Star Wars Love by BuzzFeed",
+    "status": "pending",
+    "angle": "exam season",
+    "media_path": "generated/meme_20261231_9.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20261231_9.mp4",
+    "telegram_message_id": 562
   }
 ]
