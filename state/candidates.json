@@ -13570,11 +13570,12 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relates to everyday secure banking interactions and fraud alerts that every digital banking user in India encounters.\nEvergreen joke\nTemplate: Looney Tunes Money by GrowthX",
-    "status": "pending",
+    "status": "approved",
     "angle": "OTP and bank call drama",
     "media_path": "generated/meme_20270101_6.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20270101_6.mp4",
-    "telegram_message_id": 577
+    "telegram_message_id": 577,
+    "approved_at": "2027-01-01T04:47:28+00:00"
   },
   {
     "id": "meme_20270101_7",
