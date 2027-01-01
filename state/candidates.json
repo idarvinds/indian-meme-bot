@@ -13464,5 +13464,228 @@
     "media_path": "generated/meme_20270101_3.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20270101_3.mp4",
     "telegram_message_id": 573
+  },
+  {
+    "id": "meme_20270101_4",
+    "date": "2027-01-01",
+    "created_at": "2027-01-01T02:30:39+00:00",
+    "kind": "reel",
+    "pillar": "regional",
+    "urgent": false,
+    "timely": false,
+    "topic": "metro city rents and deposit struggles",
+    "caption": "Bangalore and Mumbai landlords asking for deposit like they are selling the actual moon to you!\n\n#relatable #mumbai #bangalore #rent #humour",
+    "panel_text": [
+      "When landlord asks half salary as deposit for a BHK matchbox"
+    ],
+    "hashtags": [
+      "#relatable",
+      "#mumbai",
+      "#bangalore",
+      "#rent",
+      "#humour"
+    ],
+    "template": {
+      "id": "giphy-ZquLR9xxjmImfMtjh6",
+      "name": "Tamil What",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media3.giphy.com/media/v1.Y2lkPTk4NTFiMGRkbDNseGx5cDQ4YXZuNnVrdGk1MDR2azhqbWc1ZnM3YWkxZDF4ZTdlaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ZquLR9xxjmImfMtjh6/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the universal struggle of paying sky-high metro rents and security deposits in cities like Mumbai and Bengaluru, resonating with students and working professionals alike.\nEvergreen joke\nTemplate: Tamil What",
+    "status": "pending",
+    "angle": "metro city rents",
+    "media_path": "generated/meme_20270101_4.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20270101_4.mp4",
+    "telegram_message_id": 575
+  },
+  {
+    "id": "meme_20270101_5",
+    "date": "2027-01-01",
+    "created_at": "2027-01-01T02:30:45+00:00",
+    "kind": "reel",
+    "pillar": "office",
+    "urgent": false,
+    "timely": false,
+    "topic": "office team building party awkwardness",
+    "caption": "Mandatory fun is the scariest part of corporate life. Tag that colleague who hides behind the buffet!\n\n#officelife #corporatememes #teamouting #relatable",
+    "panel_text": [
+      "Me trying to look busy at the team dinner so HR doesn't force me to dance"
+    ],
+    "hashtags": [
+      "#officelife",
+      "#corporatememes",
+      "#teamouting",
+      "#relatable"
+    ],
+    "template": {
+      "id": "giphy-76Nahzjx4Y6WXP2APE",
+      "name": "Stressed Season 3 by Parks and Recreation",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media4.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMG41M2s5dTJlNXBuM2xlcXB2MjRwNnlwZXltZXlhcHI1aDU4b29vYSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/76Nahzjx4Y6WXP2APE/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relatable situation where introverts try to survive mandatory office parties and team outings.\nEvergreen joke\nTemplate: Stressed Season 3 by Parks and Recreation",
+    "status": "pending",
+    "angle": "team outings and office parties",
+    "media_path": "generated/meme_20270101_5.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20270101_5.mp4",
+    "telegram_message_id": 576
+  },
+  {
+    "id": "meme_20270101_6",
+    "date": "2027-01-01",
+    "created_at": "2027-01-01T02:30:54+00:00",
+    "kind": "reel",
+    "pillar": "tech_money",
+    "urgent": false,
+    "timely": false,
+    "topic": "Bank customer care call and OTP verification drama",
+    "caption": "Jab bank wale bole 'sir ek OTP aayega', par account me pehle se hi zero balance ho! 😂📉\n\n#banking #money #relatable #comedy",
+    "panel_text": [
+      "When bank says 'share OTP' and you realize your savings balance is safe"
+    ],
+    "hashtags": [
+      "#banking",
+      "#money",
+      "#relatable",
+      "#comedy"
+    ],
+    "template": {
+      "id": "giphy-ootHFlzpa7coxHqNny",
+      "name": "Looney Tunes Money by GrowthX",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkOGM0ZDVmbWxtc2c1OXEwdXBnOGE3OWJvOGJjOHd2cDhrZzBwbHc5eSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ootHFlzpa7coxHqNny/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to everyday secure banking interactions and fraud alerts that every digital banking user in India encounters.\nEvergreen joke\nTemplate: Looney Tunes Money by GrowthX",
+    "status": "pending",
+    "angle": "OTP and bank call drama",
+    "media_path": "generated/meme_20270101_6.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20270101_6.mp4",
+    "telegram_message_id": 577
+  },
+  {
+    "id": "meme_20270101_7",
+    "date": "2027-01-01",
+    "created_at": "2027-01-01T02:31:01+00:00",
+    "kind": "reel",
+    "pillar": "bollywood_ott",
+    "urgent": false,
+    "timely": false,
+    "topic": "Bollywood directors announcing unnecessary sequels and remakes of classic cult movies",
+    "caption": "Aur fir wo sabhi ko bina baat ke trailer dekhne par majboor kar dete hain!\n\n#Bollywood #Sequels #Memes #DesiHumor",
+    "panel_text": [
+      "When Bollywood announces part two of a movie that ended perfectly in part one"
+    ],
+    "hashtags": [
+      "#Bollywood",
+      "#Sequels",
+      "#Memes",
+      "#DesiHumor"
+    ],
+    "template": {
+      "id": "giphy-Csy66BP1k15zq",
+      "name": "Shah Rukh Khan Bollywood",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkeHh3aDF0MnM1cDVmaWdmendnYmp0eWI1eHlqbDM0bG94cGIweGo2cCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Csy66BP1k15zq/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the constant wave of unwanted sequels and remakes hitting cinemas and OTT platforms without public demand.\nEvergreen joke\nTemplate: Shah Rukh Khan Bollywood",
+    "status": "pending",
+    "angle": "remakes and sequels nobody asked for",
+    "media_path": "generated/meme_20270101_7.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20270101_7.mp4",
+    "telegram_message_id": 578
+  },
+  {
+    "id": "meme_20270101_8",
+    "date": "2027-01-01",
+    "created_at": "2027-01-01T02:31:06+00:00",
+    "kind": "reel",
+    "pillar": "viral_trend",
+    "urgent": false,
+    "timely": true,
+    "topic": "ATM se paisa kata par cash nahi mila aur bank ka chakkar",
+    "caption": "Jab bank bolega technical verification ke baad refund aayega\n\n#banking #relatable #desimemes #atm",
+    "panel_text": [
+      "ATM se message aaya account debited par cash machine se bahar nahi aaya"
+    ],
+    "hashtags": [
+      "#banking",
+      "#relatable",
+      "#desimemes",
+      "#atm"
+    ],
+    "template": {
+      "id": "giphy-EIzlcxzGuqjhBVcnbD",
+      "name": "Aamir Khan Reaction by GrowthX",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media1.giphy.com/media/v1.Y2lkPTk4NTFiMGRkZzNoYnQybXlpdGJ2d2tqOGJrNGl4aHRpMDYycXcwajRtaTV6bjdicCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/EIzlcxzGuqjhBVcnbD/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": {
+      "title": "എ.ടി.എമ്മിൽനിന്ന് പണം വന്നില്ല, അക്കൗണ്ടിൽനിന്ന് പോയി; ബാങ്കുകൾ 87,000 രൂപ നഷ്ടപരിഹാരം നൽകാൻ ഉത്തരവ്",
+      "link": "https://www.mathrubhumi.com/news/kerala/banks-ordered-to-pay-compensation-failed-atm-transaction-kottayam-ptimlnsu23gf3",
+      "feed": "google_trends",
+      "trend": "പണം",
+      "traffic": 200
+    },
+    "source_url": "https://www.mathrubhumi.com/news/kerala/banks-ordered-to-pay-compensation-failed-atm-transaction-kottayam-ptimlnsu23gf3",
+    "why_relevant": "ATM transaction failure and bank compensation news resonates with every Indian who has faced money debited without cash dispensing.\nGoogle trend: പണം (200+ searches)\nHeadline: എ.ടി.എമ്മിൽനിന്ന് പണം വന്നില്ല, അക്കൗണ്ടിൽനിന്ന് പോയി; ബാങ്കുകൾ 87,000 രൂപ നഷ്ടപരിഹാരം നൽകാൻ ഉത്തരവ്\nTemplate: Aamir Khan Reaction by GrowthX\nSource: https://www.mathrubhumi.com/news/kerala/banks-ordered-to-pay-compensation-failed-atm-transaction-kottayam-ptimlnsu23gf3",
+    "status": "pending",
+    "angle": null,
+    "media_path": "generated/meme_20270101_8.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20270101_8.mp4",
+    "telegram_message_id": 579
+  },
+  {
+    "id": "meme_20270101_9",
+    "date": "2027-01-01",
+    "created_at": "2027-01-01T02:31:14+00:00",
+    "kind": "reel",
+    "pillar": "cricket",
+    "urgent": false,
+    "timely": false,
+    "topic": "Gully cricket rules versus real international cricket standards",
+    "caption": "Jab gully cricket ke rules professional match me lagane ki koshish karo!\n\n#cricket #gullycricket #memes #desi",
+    "panel_text": [
+      "Jab gully cricket ka 'baalishia' rule international match me apply karne ki koshish karo"
+    ],
+    "hashtags": [
+      "#cricket",
+      "#gullycricket",
+      "#memes",
+      "#desi"
+    ],
+    "template": {
+      "id": "giphy-xjJ58r26O9GoOMJUGV",
+      "name": "Virat Kohli",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkdndidzlvMzZnMTgzYTFkeXB5dnIzaWZra2c2N3cxNGtycjM5eHdwaiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xjJ58r26O9GoOMJUGV/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to how every Indian grew up playing gully cricket with unique local rules compared to professional cricket.\nEvergreen joke\nTemplate: Virat Kohli",
+    "status": "pending",
+    "angle": "gully cricket vs the real thing",
+    "media_path": "generated/meme_20270101_9.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20270101_9.mp4",
+    "telegram_message_id": 580
   }
 ]

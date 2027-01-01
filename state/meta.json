@@ -1,11 +1,11 @@
 {
   "day": {
     "date": "2027-01-01",
-    "generated": 3,
+    "generated": 9,
     "errors": 0,
     "breaking": 0,
     "slots_done": [],
-    "batch_done": false,
+    "batch_done": true,
     "notices": []
   },
   "seen_updates": [
