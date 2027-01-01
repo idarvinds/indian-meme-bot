@@ -13780,11 +13780,12 @@
     },
     "source_url": "https://www.ap7am.com/en/142678/kohli-laxman-arrive-in-kolkata-as-india-gear-up-for-odis-against-zimbabwe",
     "why_relevant": "Cricket series excitement is peaking across India as top players arrive for the ODI series.\nGoogle trend: ind vs zim (5,000+ searches)\nHeadline: Virat Kohli: Kohli, Laxman arrive in Kolkata as India gear up for ODIs against Zimbabwe\nTemplate: Indian Yes by Hello All\nSource: https://www.ap7am.com/en/142678/kohli-laxman-arrive-in-kolkata-as-india-gear-up-for-odis-against-zimbabwe",
-    "status": "pending",
+    "status": "approved",
     "angle": null,
     "media_path": "generated/meme_20270101_11.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20270101_11.mp4",
-    "telegram_message_id": 584
+    "telegram_message_id": 584,
+    "approved_at": "2027-01-01T09:25:21+00:00"
   },
   {
     "id": "meme_20270101_12",
@@ -13816,10 +13817,11 @@
     "source": null,
     "source_url": "",
     "why_relevant": "Relates to the universal student experience of facing weekly mock test results at coaching centers and the anxiety of going home to parents.\nEvergreen joke\nTemplate: Stressed High School by 60 Second Docs",
-    "status": "pending",
+    "status": "approved",
     "angle": "coaching and entrance exams",
     "media_path": "generated/meme_20270101_12.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20270101_12.mp4",
-    "telegram_message_id": 585
+    "telegram_message_id": 585,
+    "approved_at": "2027-01-01T09:25:21+00:00"
   }
 ]
