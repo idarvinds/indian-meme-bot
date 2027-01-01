@@ -5,7 +5,8 @@
     "errors": 0,
     "breaking": 0,
     "slots_done": [
-      "13:00"
+      "13:00",
+      "19:30"
     ],
     "batch_done": true,
     "notices": []
@@ -142,16 +143,16 @@
     "india vs south africa"
   ],
   "learned_pillars": {
-    "cricket": 0.98,
-    "family": 0.8,
-    "office": 0.82,
-    "tech_money": 1.01,
-    "food": 0.7,
     "college": 1.8,
+    "food": 0.7,
+    "bollywood_ott": 1.12,
+    "office": 0.82,
+    "family": 0.8,
+    "viral_trend": 0.87,
+    "regional": 0.6,
+    "cricket": 0.98,
     "festivals_seasons": 0.6,
-    "bollywood_ott": 1.11,
-    "viral_trend": 0.89,
-    "regional": 0.6
+    "tech_money": 1.01
   },
   "learned_reel_factor": 1.0,
   "previous_day": {
