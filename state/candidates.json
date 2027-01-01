@@ -13707,5 +13707,119 @@
     "media_path": "generated/meme_20270101_9.mp4",
     "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20270101_9.mp4",
     "telegram_message_id": 580
+  },
+  {
+    "id": "meme_20270101_10",
+    "date": "2027-01-01",
+    "created_at": "2027-01-01T09:23:59+00:00",
+    "kind": "reel",
+    "pillar": "food",
+    "urgent": false,
+    "timely": false,
+    "topic": "Starting a strict diet on Monday but failing by evening because of cravings",
+    "caption": "Every Monday morning motivation vanishes the moment evening wali chai and snacks call out my name.\n\n#dietfail #foodie #relatable #desimemes",
+    "panel_text": [
+      "Me starting my strict new diet on Monday morning vs me seeing a nearby food stall by evening"
+    ],
+    "hashtags": [
+      "#dietfail",
+      "#foodie",
+      "#relatable",
+      "#desimemes"
+    ],
+    "template": {
+      "id": "giphy-LmC3pZCrt9FEBttZbp",
+      "name": "Man Eating Food by rukhs production",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media2.giphy.com/media/v1.Y2lkPTk4NTFiMGRkb25zaTVsdmV3bDUzNmFubWtzazNwMm1rMG1sMmI0enZ6dmZ2MDdibSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/LmC3pZCrt9FEBttZbp/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Diet plans failing is an evergreen desi struggle, highly relatable across all demographics who plan to eat healthy on Monday only to surrender to samosa or chai by evening.\nEvergreen joke\nTemplate: Man Eating Food by rukhs production",
+    "status": "pending",
+    "angle": "diet plans that fail",
+    "media_path": "generated/meme_20270101_10.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20270101_10.mp4",
+    "telegram_message_id": 583
+  },
+  {
+    "id": "meme_20270101_11",
+    "date": "2027-01-01",
+    "created_at": "2027-01-01T09:24:23+00:00",
+    "kind": "reel",
+    "pillar": "viral_trend",
+    "urgent": false,
+    "timely": true,
+    "topic": "India vs Zimbabwe match preparation in Kolkata",
+    "caption": "Priorities set correctly for the new year series!\n\n#cricket #indvszim #desimemes #relatable",
+    "panel_text": [
+      "Me explaining to mom why cricket match is more important than cleaning my room"
+    ],
+    "hashtags": [
+      "#cricket",
+      "#indvszim",
+      "#desimemes",
+      "#relatable"
+    ],
+    "template": {
+      "id": "giphy-ocxTRYyLM9K9cd1L8v",
+      "name": "Indian Yes by Hello All",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media3.giphy.com/media/v1.Y2lkPTk4NTFiMGRkMGcwMm53MWRhNXJzb2hmNHZkMjFkdXNqazFpYmNpbGFkZmpmd2FncSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ocxTRYyLM9K9cd1L8v/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": {
+      "title": "Virat Kohli: Kohli, Laxman arrive in Kolkata as India gear up for ODIs against Zimbabwe",
+      "link": "https://www.ap7am.com/en/142678/kohli-laxman-arrive-in-kolkata-as-india-gear-up-for-odis-against-zimbabwe",
+      "feed": "google_trends",
+      "trend": "ind vs zim",
+      "traffic": 5000
+    },
+    "source_url": "https://www.ap7am.com/en/142678/kohli-laxman-arrive-in-kolkata-as-india-gear-up-for-odis-against-zimbabwe",
+    "why_relevant": "Cricket series excitement is peaking across India as top players arrive for the ODI series.\nGoogle trend: ind vs zim (5,000+ searches)\nHeadline: Virat Kohli: Kohli, Laxman arrive in Kolkata as India gear up for ODIs against Zimbabwe\nTemplate: Indian Yes by Hello All\nSource: https://www.ap7am.com/en/142678/kohli-laxman-arrive-in-kolkata-as-india-gear-up-for-odis-against-zimbabwe",
+    "status": "pending",
+    "angle": null,
+    "media_path": "generated/meme_20270101_11.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20270101_11.mp4",
+    "telegram_message_id": 584
+  },
+  {
+    "id": "meme_20270101_12",
+    "date": "2027-01-01",
+    "created_at": "2027-01-01T09:24:29+00:00",
+    "kind": "reel",
+    "pillar": "college",
+    "urgent": false,
+    "timely": false,
+    "topic": "Coaching institute tests and parent pressure",
+    "caption": "Jab test paper me minus me number aaye aur mummy bole 'Sharma ji ke bete ka toh air aaya hai'.\n\n#coachinglife #students #examfever #relatable",
+    "panel_text": [
+      "Me looking at my negative marks in the coaching mock test"
+    ],
+    "hashtags": [
+      "#coachinglife",
+      "#students",
+      "#examfever",
+      "#relatable"
+    ],
+    "template": {
+      "id": "giphy-kAbUDLKucvb3P2JSmE",
+      "name": "Stressed High School by 60 Second Docs",
+      "group": "gif",
+      "panels": 1,
+      "video_url": "https://media1.giphy.com/media/v1.Y2lkPTk4NTFiMGRkbGFvZ2x5NnVjanFvMzZjOHlxeWF1ZnY5Z2h3ZTVhcjVha3ViMnpndyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/kAbUDLKucvb3P2JSmE/giphy.mp4",
+      "source": "GIPHY"
+    },
+    "source": null,
+    "source_url": "",
+    "why_relevant": "Relates to the universal student experience of facing weekly mock test results at coaching centers and the anxiety of going home to parents.\nEvergreen joke\nTemplate: Stressed High School by 60 Second Docs",
+    "status": "pending",
+    "angle": "coaching and entrance exams",
+    "media_path": "generated/meme_20270101_12.mp4",
+    "public_url": "https://idarvinds.github.io/indian-meme-bot/generated/meme_20270101_12.mp4",
+    "telegram_message_id": 585
   }
 ]
